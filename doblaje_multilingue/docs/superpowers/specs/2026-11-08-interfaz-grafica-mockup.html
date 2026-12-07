@@ -1,0 +1,123 @@
+<style>
+.wb{--txt:#111827;--mut:#6b7280;--line:#e5e7eb;--soft:#f8fafc;--acc:#2563eb;--acc2:#dbeafe;--red:#ef4444;font-family:"Segoe UI",system-ui,sans-serif;color:var(--txt)}
+.wb *{box-sizing:border-box}
+.wb .app{display:grid;grid-template-columns:240px 1fr;height:640px;background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;box-shadow:0 8px 30px rgba(0,0,0,.12)}
+.wb .side{background:var(--soft);border-right:1px solid var(--line);padding:20px 16px;display:flex;flex-direction:column;gap:10px}
+.wb .brand{display:block !important;font-weight:700;font-size:18px}
+.wb .brand .sub{display:block;font-weight:400;font-size:12px;color:var(--mut)}
+.wb .btn{border:1px solid var(--line);background:#fff;border-radius:8px;padding:9px 12px;font-size:14px;cursor:pointer;color:var(--txt);text-align:center}
+.wb .btn:hover{border-color:#cbd5e1}
+.wb .btn.pri{background:var(--acc);border-color:var(--acc);color:#fff;font-weight:600}
+.wb .lab{font-size:11px;letter-spacing:.08em;color:var(--mut);margin-top:10px}
+.wb .steps{display:flex;flex-direction:column;gap:2px}
+.wb .st{display:flex;align-items:center;gap:10px;padding:7px 8px;border-radius:8px;font-size:14px;color:var(--mut);cursor:pointer}
+.wb .st:hover{background:#eef2f7}
+.wb .st i{font-style:normal;width:22px;height:22px;border-radius:50%;border:1.5px solid #cbd5e1;display:grid;place-items:center;font-size:11px;flex:0 0 auto;background:#fff}
+.wb .st.done{color:var(--txt)}
+.wb .st.done i{border-color:var(--acc);color:var(--acc)}
+.wb .st.on{background:var(--acc2);color:var(--acc);font-weight:600}
+.wb .st.on i{background:var(--acc);border-color:var(--acc);color:#fff}
+.wb .foot{margin-top:auto;font-size:12px;color:var(--mut);display:flex;flex-direction:column;gap:8px}
+.wb .foot b{color:#10b981}
+.wb .seg{display:flex;border:1px solid var(--line);border-radius:8px;overflow:hidden;background:#fff}
+.wb .seg span{background:#fff;color:var(--txt);flex:1;text-align:center;padding:6px;cursor:pointer}
+.wb .seg span.on{background:var(--txt) !important;color:#fff !important}
+.wb .main{padding:28px 36px;display:flex;flex-direction:column;gap:12px;min-width:0;overflow-y:auto;scrollbar-width:thin;scrollbar-color:#cbd5e1 transparent}
+.wb .prog{display:flex;align-items:center;gap:12px;font-size:13px;color:var(--mut)}
+.wb .bar{flex:1;height:4px;background:var(--line);border-radius:4px;overflow:hidden}
+.wb .bar div{height:100%;background:var(--acc);transition:width .4s}
+.wb h1{margin:4px 0 0;font-size:26px;font-weight:700}
+.wb .desc{margin:0;color:var(--mut);font-size:15px}
+.wb .card{background:#fff;color:var(--txt);border:1px solid var(--line);border-radius:10px;padding:16px;flex:0 0 auto;display:flex;flex-direction:column}
+.wb canvas{display:block;width:100%}
+.wb .cap{font-size:13px;color:var(--mut);margin-top:10px;font-family:Consolas,monospace;min-height:18px}
+.wb .cap b{color:var(--acc)}
+.wb .acts{display:flex;align-items:center;gap:8px}
+.wb .acts .t{margin-left:auto;font-size:12px;color:var(--mut)}
+</style>
+
+<h2>Propuesta sencilla</h2>
+<p class="subtitle">Versión 4: en la etapa Micrófono ya puedes escuchar la grabación (aquí es un sonido de ejemplo). Los datos son de ejemplo.</p>
+
+<div class="wb"><div class="app">
+  <aside class="side">
+    <div class="brand">Voz a texto</div>
+    <div class="btn pri">● Grabar</div>
+    <div class="btn">Abrir grabación</div>
+    <div class="lab">ETAPAS</div>
+    <div class="steps" id="steps"></div>
+    <div class="foot">
+      <div><b>●</b> Modelo listo · GPU</div>
+    </div>
+  </aside>
+  <section class="main">
+    <div class="prog"><span id="num"></span><div class="bar"><div id="fill"></div></div></div>
+    <h1 id="tit"></h1>
+    <p class="desc" id="desc"></p>
+    <div class="card"><canvas id="cv" height="280"></canvas><div class="cap" id="cap"></div></div>
+    <div class="acts">
+      <div class="btn" id="oir">🔊 Escuchar</div>
+      <div class="btn" id="prev">← Atrás</div>
+      <div class="btn" id="play">⏸ Pausa</div>
+      <div class="btn pri" id="next">Siguiente →</div>
+      <span class="t" id="ms"></span>
+    </div>
+  </section>
+</div></div>
+
+<script>
+(function(){
+const C={acc:'#2563eb',soft:'#93c5fd',mut:'#9ca3af',red:'#ef4444',txt:'#111827',line:'#e5e7eb'};
+let seed=7;const rnd=()=>(seed=(seed*16807)%2147483647)/2147483647;
+const env=t=>{let e=.03;[[.12,.3],[.38,.6],[.68,.92]].forEach(([a,z])=>{if(t>a&&t<z)e=Math.max(e,Math.sin(Math.PI*(t-a)/(z-a))**.7)});return e};
+const onda=t=>env(t)*(Math.sin(t*420)*.6+Math.sin(t*980)*.3+Math.sin(t*1900)*.1);
+function line(g,w,y0,amp,col,n){g.strokeStyle=col;g.lineWidth=1.4;g.beginPath();for(let x=0;x<(n??w);x++){const y=y0-onda(x/w)*amp*(1+.2*Math.sin(x*1.7));x?g.lineTo(x,y):g.moveTo(x,y)}g.stroke()}
+function heat(g,x0,y0,W,H,c,r,fn,col){const cw=W/c,rh=H/r;g.fillStyle=col;for(let i=0;i<c;i++)for(let j=0;j<r;j++){g.globalAlpha=Math.max(.03,Math.min(1,fn(i,j)));g.fillRect(x0+i*cw+.5,y0+j*rh+.5,cw-1,rh-1)}g.globalAlpha=1}
+const camino='__hh_o_ll_aa__||_cc_óó_mm_oo_||__ee_ss_tt_áá_ss___'.split('');
+const filas=['ε','|','a','á','c','e','h','l','m','o','ó','s','t'];
+const colapso=k=>{let o='',p='';camino.slice(0,k).forEach(c=>{if(c!=p&&c!='_')o+=c=='|'?' ':c;p=c});return o};
+const E=[
+ {n:'Micrófono',t:'Micrófono: tu voz como números',d:'Tu grabación: la tarjeta de sonido midió la presión del aire 48 000 veces por segundo. Presiona Escuchar para oírla.',ms:'grabación de 2.4 s',anim:1,
+  draw(g,w,h){const p=pos();if(p<0){line(g,w,h/2,h*.42,C.acc);return}line(g,w,h/2,h*.42,'#cbd5e1');line(g,w,h/2,h*.42,C.acc,Math.floor(w*p));g.fillStyle=C.red;g.fillRect(w*p-1,0,2,h)},
+  cap:()=>'2.4 s · 115 200 muestras · 48 kHz'+(pos()<0?'':' · <b>reproduciendo '+(pos()*dur).toFixed(1)+' s</b>')},
+ {n:'Remuestreo',t:'Remuestreo a 16 kHz',d:'El modelo se entrenó con audio de 16 kHz, así que se conserva 1 de cada 3 puntos tras filtrar.',ms:'cálculo real: 41 ms',
+  draw(g,w,h){const f=x=>h/2-Math.sin(x*9)*h*.3-Math.sin(x*23)*h*.09;g.fillStyle=C.mut;for(let i=0;i<96;i++){const x=i/95;g.fillRect(x*w-1.5,f(x)-1.5,3,3)}g.fillStyle=C.acc;for(let i=0;i<32;i++){const x=i/31;g.beginPath();g.arc(x*w,f(x),4.5,0,7);g.fill()}},
+  cap:()=>'acercamiento a 2 ms · gris: 96 puntos a 48 kHz · <b>azul: 32 puntos a 16 kHz</b>'},
+ {n:'Detector de voz',t:'Detector de voz',d:'Mide la energía cada 10 ms. Si nada pasa el umbral, no se llama al modelo.',ms:'cálculo real: 6 ms',
+  draw(g,w,h){g.fillStyle=C.acc2||'#dbeafe';[[.12,.3],[.38,.6],[.68,.92]].forEach(([a,z])=>g.fillRect(a*w,0,(z-a)*w,h));g.strokeStyle=C.acc;g.lineWidth=2;g.beginPath();for(let x=0;x<w;x++){const y=h-14-env(x/w)*(h-40)-Math.sin(x*.6)*2;x?g.lineTo(x,y):g.moveTo(x,y)}g.stroke();g.strokeStyle=C.red;g.setLineDash([6,5]);g.beginPath();g.moveTo(0,h*.64);g.lineTo(w,h*.64);g.stroke();g.setLineDash([]);g.fillStyle=C.red;g.font='13px Segoe UI';g.fillText('umbral −42 dB',8,h*.64-6)},
+  cap:()=>'ruido de fondo −52 dB · umbral −42 dB · <b>voz en 71 % de los cuadros</b>'},
+ {n:'Normalización',t:'Normalización',d:'Se resta la media y se divide entre la desviación, para que hablar fuerte o bajito no cambie la entrada.',ms:'cálculo real: 1 ms',
+  draw(g,w,h){line(g,w,h*.25,h*.1,C.mut);line(g,w,h*.72,h*.32,C.acc);g.fillStyle=C.mut;g.font='12px Segoe UI';g.fillText('antes',4,14);g.fillText('después',4,h*.47)},
+  cap:()=>'antes: media 0.002, desviación 0.08 · <b>después: media 0, desviación 1</b>'},
+ {n:'Convolucionales',t:'7 capas convolucionales',d:'Cada capa resume el audio: 320 muestras (20 ms) terminan en un solo vector de 512 valores.',ms:'cálculo real: 9 ms',
+  draw(g,w,h){const v=[38400,7679,3839,1919,959,479,239,119],L=w*.4;g.font='12px Segoe UI';v.forEach((n,i)=>{const bw=L*Math.pow(.7,i);g.fillStyle=i?C.acc:C.mut;g.globalAlpha=1-.07*i;g.fillRect(0,8+i*33,bw,20);g.globalAlpha=1;g.fillStyle=C.txt;g.fillText(n.toLocaleString('es-MX'),bw+8,23+i*33)});seed=11;heat(g,w*.55,6,w*.45,h-12,46,18,(i)=>rnd()*env(i/46)*1.2+.05,C.acc)},
+  cap:()=>'38 400 muestras → <b>119 vectores de 512 valores</b>'},
+ {n:'Transformer',t:'24 capas Transformer',d:'Cada vector mira a todos los demás (atención) para usar el contexto de la frase.',ms:'cálculo real: 22 ms',
+  draw(g,w,h){for(let i=0;i<24;i++){g.fillStyle=i==11?C.acc:C.line;g.fillRect(0,4+i*11.3,w*.32,7)}g.fillStyle=C.mut;g.font='12px Segoe UI';g.fillText('capa 12',w*.32+8,4+11*11.3+8);const S=h-8;seed=5;heat(g,w*.5,4,Math.min(S,w*.48),S,40,40,(i,j)=>{const d=Math.abs(i-j);return Math.exp(-d*d/10)+(i%13==0?.35:0)+rnd()*.06},C.acc)},
+  cap:()=>'mapa de atención · capa 12, cabeza 3 de 16 · <b>vectores de 1 024 valores</b>'},
+ {n:'CTC',t:'CTC: de vectores a letras',d:'En cada vector, el modelo reparte su probabilidad entre 41 símbolos. Se juntan repetidos y se quitan los vacíos (ε).',ms:'cálculo real: 3 ms',anim:1,
+  draw(g,w,h,f){const p=Math.floor(f/6)%(camino.length+12),lm=24,cw=(w-lm)/camino.length,rh=h/filas.length;g.font='13px Consolas';filas.forEach((r,j)=>{g.fillStyle=C.mut;g.fillText(r,4,j*rh+rh*.7)});seed=3;camino.forEach((s,i)=>filas.forEach((r,j)=>{const hit=r==(s=='_'?'ε':s),v=rnd()*.1;g.fillStyle=hit?C.acc:C.soft;g.globalAlpha=i<=p?(hit?1:.08+v):.04;g.fillRect(lm+i*cw+.5,j*rh+.5,cw-1,rh-1)}));g.globalAlpha=1;g.fillStyle=C.red;g.fillRect(lm+Math.min(p,camino.length-1)*cw+cw/2-1,0,2,h);this.k=p+1},
+  cap(){const k=this.k||1;return camino.slice(0,k).join('')+'  →  <b>'+colapso(k)+'</b>'}},
+ {n:'Texto',t:'Texto final',d:'Se limpia la salida y se calcula la confianza promedio de las letras.',ms:'cálculo real: 1 ms',anim:1,
+  draw(g,w,h,f){const s='hola cómo estás',k=Math.min(s.length,Math.floor((f%200)/8));g.fillStyle=C.txt;g.font='600 40px Segoe UI';g.fillText(s.slice(0,k),4,h*.45);g.fillStyle=C.line;g.fillRect(4,h*.62,w*.6,10);g.fillStyle='#10b981';g.fillRect(4,h*.62,w*.6*.93*Math.min(1,k/s.length),10)},
+  cap:()=>'confianza 0.93 · <b>hola cómo estás</b>'}];
+C.acc2='#dbeafe';
+// Sonido de ejemplo con la misma forma que la onda dibujada; en la app sería tu WAV.
+let ac,src=null,t0=0;const dur=2.4;
+const pos=()=>src?Math.min(1,(ac.currentTime-t0)/dur):-1;
+function sonido(){const sr=ac.sampleRate,n=Math.floor(sr*dur),b=ac.createBuffer(1,n,sr),d=b.getChannelData(0);
+  for(let i=0;i<n;i++){const s=i/sr;d[i]=.5*env(s/dur)*(Math.sin(2*Math.PI*160*s)*.6+Math.sin(2*Math.PI*480*s)*.25+Math.sin(2*Math.PI*1100*s)*.1)}return b}
+let cur=6,playing=true,f=0,last=performance.now();
+const $=id=>document.getElementById(id);
+function side(){$('steps').innerHTML=E.map((e,i)=>`<div class="st ${i<cur?'done':i==cur?'on':''}" data-i="${i}"><i>${i<cur?'✓':i+1}</i>${e.n}</div>`).join('')}
+function go(i){cur=(i+E.length)%E.length;f=0;$('oir').style.display=cur==0?'':'none';if(src&&cur!=0)src.stop();last=performance.now();side();const e=E[cur];$('num').textContent=`Etapa ${cur+1} de 8`;$('fill').style.width=((cur+1)/8*100)+'%';$('tit').textContent=e.t;$('desc').textContent=e.d;$('ms').textContent=e.ms;draw()}
+function draw(){const c=$('cv'),r=devicePixelRatio||1,w=c.clientWidth,h=+(c.dataset.h||(c.dataset.h=c.getAttribute('height')));if(c.width!=w*r){c.style.height=h+'px';c.width=w*r;c.height=h*r}const g=c.getContext('2d');g.setTransform(r,0,0,r,0,0);g.clearRect(0,0,w,h);const e=E[cur];e.draw(g,w,h,f);$('cap').innerHTML=e.cap()}
+$('steps').onclick=ev=>{const s=ev.target.closest('.st');if(s)go(+s.dataset.i)};
+$('oir').onclick=()=>{if(src){src.stop();return}ac=ac||new AudioContext();src=ac.createBufferSource();src.buffer=sonido();src.connect(ac.destination);
+  src.onended=()=>{src=null;$('oir').textContent='🔊 Escuchar';draw()};t0=ac.currentTime;src.start();$('oir').textContent='⏹ Detener'};
+$('prev').onclick=()=>go(cur-1);$('next').onclick=()=>go(cur+1);
+$('play').onclick=()=>{playing=!playing;$('play').textContent=playing?'⏸ Pausa':'▶ Reanudar';last=performance.now()};
+function loop(now){if(playing){f++;if(E[cur].anim)draw();}requestAnimationFrame(loop)}
+go(cur);requestAnimationFrame(loop);addEventListener('resize',draw);
+})();
+</script>

@@ -1,0 +1,695 @@
+{
+ "metrics": {
+  "clips": 171,
+  "wer": 0.10979228486646884,
+  "cer": 0.02509124087591241,
+  "exactas": 149,
+  "minutos": 0.13
+ },
+ "predictions": [
+  {
+   "referencia": "diminutivo moni",
+   "hipotesis": "diminutivo moni"
+  },
+  {
+   "referencia": "manuel belgrano",
+   "hipotesis": "manuel belgrano"
+  },
+  {
+   "referencia": "masayuki omori",
+   "hipotesis": "masayuki omori"
+  },
+  {
+   "referencia": "segunda serie",
+   "hipotesis": "segunda serie"
+  },
+  {
+   "referencia": "sin bordón",
+   "hipotesis": "sin bordón"
+  },
+  {
+   "referencia": "torneos nacionales",
+   "hipotesis": "torneos nacionales"
+  },
+  {
+   "referencia": "école bot",
+   "hipotesis": "ecole bot"
+  },
+  {
+   "referencia": "mayo fr",
+   "hipotesis": "mayo uf ar"
+  },
+  {
+   "referencia": "louis st",
+   "hipotesis": "louis st"
+  },
+  {
+   "referencia": "nada",
+   "hipotesis": "nada"
+  },
+  {
+   "referencia": "parten",
+   "hipotesis": "parten"
+  },
+  {
+   "referencia": "no",
+   "hipotesis": "no"
+  },
+  {
+   "referencia": "tiraba lentamente",
+   "hipotesis": "tiraba lentamente"
+  },
+  {
+   "referencia": "eh joe",
+   "hipotesis": "eh joe"
+  },
+  {
+   "referencia": "rika matsumoto",
+   "hipotesis": "rika matsumoto"
+  },
+  {
+   "referencia": "gómez diana",
+   "hipotesis": "gómez diana"
+  },
+  {
+   "referencia": "cunningham i",
+   "hipotesis": "cunningham i"
+  },
+  {
+   "referencia": "luciano durón",
+   "hipotesis": "luciano durón"
+  },
+  {
+   "referencia": "pesca deportiva",
+   "hipotesis": "pesca deportiva"
+  },
+  {
+   "referencia": "ellos parten",
+   "hipotesis": "ellos parten"
+  },
+  {
+   "referencia": "capítulos pequeños",
+   "hipotesis": "capítulos pequeños"
+  },
+  {
+   "referencia": "capítulo diez",
+   "hipotesis": "capítulo diez"
+  },
+  {
+   "referencia": "orlando mora",
+   "hipotesis": "orlando mora"
+  },
+  {
+   "referencia": "esper dream",
+   "hipotesis": "esper dream"
+  },
+  {
+   "referencia": "manabu minami",
+   "hipotesis": "manabu minami"
+  },
+  {
+   "referencia": "rodrigo hernandez",
+   "hipotesis": "rodrigo hernandez"
+  },
+  {
+   "referencia": "the professional",
+   "hipotesis": "the professional"
+  },
+  {
+   "referencia": "airplane pt",
+   "hipotesis": "airplane pt"
+  },
+  {
+   "referencia": "grete mostny",
+   "hipotesis": "grete mostny"
+  },
+  {
+   "referencia": "plant breed",
+   "hipotesis": "plant breed"
+  },
+  {
+   "referencia": "raquel chan",
+   "hipotesis": "raquel chan"
+  },
+  {
+   "referencia": "craig pittman",
+   "hipotesis": "craig pittman"
+  },
+  {
+   "referencia": "triste error",
+   "hipotesis": "triste error"
+  },
+  {
+   "referencia": "el cerco",
+   "hipotesis": "el cerco"
+  },
+  {
+   "referencia": "la folie",
+   "hipotesis": "la folie"
+  },
+  {
+   "referencia": "la iglesia",
+   "hipotesis": "la iglesia"
+  },
+  {
+   "referencia": "arte militar",
+   "hipotesis": "arte militar"
+  },
+  {
+   "referencia": "baila tango",
+   "hipotesis": "baila tango"
+  },
+  {
+   "referencia": "conceptualmente simple",
+   "hipotesis": "conceptualmente simple"
+  },
+  {
+   "referencia": "inflorescencia axilar",
+   "hipotesis": "inflorescencia acilar"
+  },
+  {
+   "referencia": "kiki denis",
+   "hipotesis": "kiki denis"
+  },
+  {
+   "referencia": "son concurrentes",
+   "hipotesis": "son concurrentes"
+  },
+  {
+   "referencia": "kosuke uchida",
+   "hipotesis": "kosuke uchida"
+  },
+  {
+   "referencia": "las velas",
+   "hipotesis": "las velas"
+  },
+  {
+   "referencia": "ryota nakamura",
+   "hipotesis": "ryota nakamura"
+  },
+  {
+   "referencia": "valencia cano",
+   "hipotesis": "valencia cano"
+  },
+  {
+   "referencia": "víctor herrera",
+   "hipotesis": "víctor herrera"
+  },
+  {
+   "referencia": "ganador antofagasta",
+   "hipotesis": "ganador antofagasta"
+  },
+  {
+   "referencia": "come algas",
+   "hipotesis": "come algas"
+  },
+  {
+   "referencia": "es raro",
+   "hipotesis": "es raro"
+  },
+  {
+   "referencia": "conozcan",
+   "hipotesis": "conozcan"
+  },
+  {
+   "referencia": "nabonido huyó",
+   "hipotesis": "nabonido huyó"
+  },
+  {
+   "referencia": "tú partiste",
+   "hipotesis": "tú partiste"
+  },
+  {
+   "referencia": "hiroto mogi",
+   "hipotesis": "hiroto mogi"
+  },
+  {
+   "referencia": "yo también",
+   "hipotesis": "yo también"
+  },
+  {
+   "referencia": "son carnívoros",
+   "hipotesis": "son carnívoros"
+  },
+  {
+   "referencia": "kai miki",
+   "hipotesis": "kai miki"
+  },
+  {
+   "referencia": "droz ed",
+   "hipotesis": "droz ed"
+  },
+  {
+   "referencia": "venezuela cat",
+   "hipotesis": "venezuela cat"
+  },
+  {
+   "referencia": "cubiertas originales",
+   "hipotesis": "cubiertas originales"
+  },
+  {
+   "referencia": "shinya uehara",
+   "hipotesis": "shinya uehara"
+  },
+  {
+   "referencia": "ecuador tall",
+   "hipotesis": "ecuador tall"
+  },
+  {
+   "referencia": "sarah essen",
+   "hipotesis": "sara essn"
+  },
+  {
+   "referencia": "otros comics",
+   "hipotesis": "otros comics"
+  },
+  {
+   "referencia": "s novel",
+   "hipotesis": "s novel"
+  },
+  {
+   "referencia": "madame st",
+   "hipotesis": "madame st"
+  },
+  {
+   "referencia": "ryuji sugimoto",
+   "hipotesis": "ryuji sugimoto"
+  },
+  {
+   "referencia": "jorge velázquez",
+   "hipotesis": "jorge velázquez"
+  },
+  {
+   "referencia": "con chambao",
+   "hipotesis": "con chambao"
+  },
+  {
+   "referencia": "nuevo testamento",
+   "hipotesis": "nuevo testamento"
+  },
+  {
+   "referencia": "hispania citerior",
+   "hipotesis": "hispania citerior"
+  },
+  {
+   "referencia": "gobernador interino",
+   "hipotesis": "gobernador interino"
+  },
+  {
+   "referencia": "no no",
+   "hipotesis": "no no"
+  },
+  {
+   "referencia": "capítulo quince",
+   "hipotesis": "capítulo quince"
+  },
+  {
+   "referencia": "es fantástico",
+   "hipotesis": "es fantástico"
+  },
+  {
+   "referencia": "gabriel posada",
+   "hipotesis": "gabriel posada"
+  },
+  {
+   "referencia": "tercera edición",
+   "hipotesis": "tercera edición"
+  },
+  {
+   "referencia": "el gato",
+   "hipotesis": "el gato"
+  },
+  {
+   "referencia": "agapito vallmitjana",
+   "hipotesis": "agapito val mit chna"
+  },
+  {
+   "referencia": "dai sato",
+   "hipotesis": "dai sato"
+  },
+  {
+   "referencia": "santiago orígenes",
+   "hipotesis": "santiago orígenes"
+  },
+  {
+   "referencia": "sorbus subg",
+   "hipotesis": "sorbus subg"
+  },
+  {
+   "referencia": "mizuki hayashi",
+   "hipotesis": "mizuki hayashi"
+  },
+  {
+   "referencia": "órdenes fósiles",
+   "hipotesis": "órdenes fósiles"
+  },
+  {
+   "referencia": "sí",
+   "hipotesis": "sí"
+  },
+  {
+   "referencia": "hubieron partido",
+   "hipotesis": "hubieron partido"
+  },
+  {
+   "referencia": "toru yoshida",
+   "hipotesis": "toru yoshida"
+  },
+  {
+   "referencia": "hi mom",
+   "hipotesis": "hi mom"
+  },
+  {
+   "referencia": "capítulo uno",
+   "hipotesis": "capítulo uno"
+  },
+  {
+   "referencia": "por contra",
+   "hipotesis": "por contra"
+  },
+  {
+   "referencia": "magnolia subg",
+   "hipotesis": "magnolia subg"
+  },
+  {
+   "referencia": "semillas negras",
+   "hipotesis": "semillas negras"
+  },
+  {
+   "referencia": "morirían rápidamente",
+   "hipotesis": "morirían rápidamente"
+  },
+  {
+   "referencia": "fue no",
+   "hipotesis": "fue no"
+  },
+  {
+   "referencia": "a gould",
+   "hipotesis": "a gould"
+  },
+  {
+   "referencia": "especie invasora",
+   "hipotesis": "especie invasora"
+  },
+  {
+   "referencia": "estigma capitado",
+   "hipotesis": "estigma capitado"
+  },
+  {
+   "referencia": "ediciones omega",
+   "hipotesis": "ediciones omega"
+  },
+  {
+   "referencia": "roberto camacho",
+   "hipotesis": "roberto camacho"
+  },
+  {
+   "referencia": "shinya aikawa",
+   "hipotesis": "shinya aikawa"
+  },
+  {
+   "referencia": "e schulz",
+   "hipotesis": "e schulz"
+  },
+  {
+   "referencia": "capítulo dieciséis",
+   "hipotesis": "capítulo dieciséis"
+  },
+  {
+   "referencia": "hubieran partido",
+   "hipotesis": "hubieran partido"
+  },
+  {
+   "referencia": "editorial pirámide",
+   "hipotesis": "editorial pirámide"
+  },
+  {
+   "referencia": "no vivimos",
+   "hipotesis": "no vivimos"
+  },
+  {
+   "referencia": "ruíz goya",
+   "hipotesis": "ruiz goyha"
+  },
+  {
+   "referencia": "sin fragancia",
+   "hipotesis": "sin fragancia"
+  },
+  {
+   "referencia": "viola lyttelton",
+   "hipotesis": "viola littelton"
+  },
+  {
+   "referencia": "walt jr",
+   "hipotesis": "walt jr"
+  },
+  {
+   "referencia": "byakuya desaparece",
+   "hipotesis": "byakuya desaparece"
+  },
+  {
+   "referencia": "tallo rígido",
+   "hipotesis": "tallo rígido"
+  },
+  {
+   "referencia": "y humilde",
+   "hipotesis": "y humilde"
+  },
+  {
+   "referencia": "son beneficios",
+   "hipotesis": "son beneficios"
+  },
+  {
+   "referencia": "grietas ausentes",
+   "hipotesis": "grietas ausentes"
+  },
+  {
+   "referencia": "es católico",
+   "hipotesis": "es católico"
+  },
+  {
+   "referencia": "doll elements",
+   "hipotesis": "doll elements"
+  },
+  {
+   "referencia": "hotels international",
+   "hipotesis": "hotels international"
+  },
+  {
+   "referencia": "jódete alcaudón",
+   "hipotesis": "jódete alcaudón"
+  },
+  {
+   "referencia": "inmunidad celular",
+   "hipotesis": "inmunidad celular"
+  },
+  {
+   "referencia": "seychelles madagascar",
+   "hipotesis": "se chells madagascar"
+  },
+  {
+   "referencia": "parís francia",
+   "hipotesis": "parís francia"
+  },
+  {
+   "referencia": "nomenclator botanicus",
+   "hipotesis": "nomenclator botanicus"
+  },
+  {
+   "referencia": "selena live",
+   "hipotesis": "selena live"
+  },
+  {
+   "referencia": "escritora alemana",
+   "hipotesis": "escritora alemana"
+  },
+  {
+   "referencia": "eulalio garcía",
+   "hipotesis": "eulalio garcía"
+  },
+  {
+   "referencia": "kosuke matsuda",
+   "hipotesis": "kosuke matsuda"
+  },
+  {
+   "referencia": "semitono diatónico",
+   "hipotesis": "semitono diatónico"
+  },
+  {
+   "referencia": "trovador huasteco",
+   "hipotesis": "trovador huasteco"
+  },
+  {
+   "referencia": "banco industrial",
+   "hipotesis": "banco industrial"
+  },
+  {
+   "referencia": "lo sabremos",
+   "hipotesis": "lo sabremos"
+  },
+  {
+   "referencia": "primera ley",
+   "hipotesis": "primera ley"
+  },
+  {
+   "referencia": "hiroki bandai",
+   "hipotesis": "hiroki bandai"
+  },
+  {
+   "referencia": "pintor español",
+   "hipotesis": "pintor español"
+  },
+  {
+   "referencia": "puedo luchar",
+   "hipotesis": "puedo luchar"
+  },
+  {
+   "referencia": "todos abstractos",
+   "hipotesis": "todos abstractos"
+  },
+  {
+   "referencia": "lo cumpliría",
+   "hipotesis": "lo cumpliría"
+  },
+  {
+   "referencia": "oficial oficial",
+   "hipotesis": "oficial uh oficial"
+  },
+  {
+   "referencia": "principios amargos",
+   "hipotesis": "principios amargos"
+  },
+  {
+   "referencia": "soy capitán",
+   "hipotesis": "soy capitán"
+  },
+  {
+   "referencia": "es nutricionista",
+   "hipotesis": "es nutricionista"
+  },
+  {
+   "referencia": "guardia chalaca",
+   "hipotesis": "guardia chalaca"
+  },
+  {
+   "referencia": "válgame dios",
+   "hipotesis": "valgame dios"
+  },
+  {
+   "referencia": "no podía",
+   "hipotesis": "no podía"
+  },
+  {
+   "referencia": "me presento",
+   "hipotesis": "me presento"
+  },
+  {
+   "referencia": "regimiento panzer",
+   "hipotesis": "regimiento penzer"
+  },
+  {
+   "referencia": "william white",
+   "hipotesis": "william whit"
+  },
+  {
+   "referencia": "además fun",
+   "hipotesis": "además fun"
+  },
+  {
+   "referencia": "segunda enmienda",
+   "hipotesis": "segunda enmienda"
+  },
+  {
+   "referencia": "migrador parcial",
+   "hipotesis": "migrador parcial"
+  },
+  {
+   "referencia": "condition roy",
+   "hipotesis": "condition roy"
+  },
+  {
+   "referencia": "etapa contemporánea",
+   "hipotesis": "etapa contemporánea"
+  },
+  {
+   "referencia": "flores blanquecinas",
+   "hipotesis": "flores blanquecinas"
+  },
+  {
+   "referencia": "steven gerrard",
+   "hipotesis": "steven gerard"
+  },
+  {
+   "referencia": "dios mío",
+   "hipotesis": "dios mío"
+  },
+  {
+   "referencia": "ciudad real",
+   "hipotesis": "ciudad real"
+  },
+  {
+   "referencia": "darwin gonzález",
+   "hipotesis": "te tengo un red darwin gonzález"
+  },
+  {
+   "referencia": "poco riego",
+   "hipotesis": "poco riego"
+  },
+  {
+   "referencia": "complicaciones comentadas",
+   "hipotesis": "complicaciones comentadas"
+  },
+  {
+   "referencia": "los vikingos",
+   "hipotesis": "los vikingos"
+  },
+  {
+   "referencia": "u illia",
+   "hipotesis": "o e lia"
+  },
+  {
+   "referencia": "humbert fam",
+   "hipotesis": "hambert zon"
+  },
+  {
+   "referencia": "yasushi matsumoto",
+   "hipotesis": "yazushi matsumoto"
+  },
+  {
+   "referencia": "hikaru ozawa",
+   "hipotesis": "hikaru ozawa"
+  },
+  {
+   "referencia": "keisuke makino",
+   "hipotesis": "keisuke makino"
+  },
+  {
+   "referencia": "antes no",
+   "hipotesis": "antes no"
+  },
+  {
+   "referencia": "marks inc",
+   "hipotesis": "markx y nc"
+  },
+  {
+   "referencia": "syst ark",
+   "hipotesis": "sist arc"
+  },
+  {
+   "referencia": "qué va",
+   "hipotesis": "qué va"
+  },
+  {
+   "referencia": "ryo kobayashi",
+   "hipotesis": "ryo kobayachi"
+  },
+  {
+   "referencia": "merino urrutia",
+   "hipotesis": "meino urrutia"
+  },
+  {
+   "referencia": "shinji otsuka",
+   "hipotesis": "sinji otsuka"
+  }
+ ]
+}

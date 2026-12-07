@@ -1,0 +1,65 @@
+{
+  "feature_config": {
+    "sample_rate": 16000,
+    "window_ms": 25,
+    "hop_ms": 10,
+    "n_fft": 512,
+    "n_mels": 40
+  },
+  "model_config": {
+    "n_mels": 40,
+    "conv_channels": 16,
+    "hidden_size": 128,
+    "recurrent_layers": 2,
+    "dropout": 0.1
+  },
+  "seed": 42,
+  "epochs": 3,
+  "batch_size": 32,
+  "learning_rate": 0.0001,
+  "device": "cuda",
+  "torch_version": "2.11.0+cu128",
+  "audit": {
+    "train": {
+      "grabaciones": 94912,
+      "hablantes": 6532
+    },
+    "dev": {
+      "grabaciones": 3132,
+      "hablantes": 1860
+    },
+    "coincidencias_textuales": [
+      {
+        "particiones": [
+          "train",
+          "dev"
+        ],
+        "textos_compartidos": 25
+      }
+    ]
+  },
+  "parameters": 549731,
+  "train_manifest": "C:\\Users\\monte\\doblaje-multilingue-main\\data_asr\\manifiestos_palabras\\train_ajuste.csv",
+  "dev_manifest": "C:\\Users\\monte\\doblaje-multilingue-main\\data_asr\\manifiestos_palabras\\dev_ajuste.csv",
+  "train_manifest_sha256": "3c57cb670c116eb1cf9717e741d4ab5370b0bad430efdc832b1ec024c825bba6",
+  "dev_manifest_sha256": "697a8665f69009932b6b61ef5a31a75404cb417079418a4a6a0c094e72a93301",
+  "feature_cache": "C:\\Users\\monte\\doblaje-multilingue-main\\data_asr\\cache_features",
+  "data_workers": 8,
+  "augmentation": false,
+  "lr_schedule": "cosine",
+  "min_lr_factor": 0.05,
+  "pretrained_weights": true,
+  "initial_checkpoint": {
+    "path": "C:\\Users\\monte\\doblaje-multilingue-main\\actualizacion\\modelo\\best.pt",
+    "sha256": "aedc4e2750a519b30abc71572ae9f0c6dd62e74fd2db979610197b25166157bd",
+    "epoch": 13,
+    "metrics": {
+      "epoch": 13,
+      "train_loss": 0.53977615071761,
+      "dev_loss": 0.5278924646401646,
+      "dev_wer": 0.5150153987706542,
+      "dev_cer": 0.15279302875063555,
+      "minutes": 27.2
+    }
+  }
+}

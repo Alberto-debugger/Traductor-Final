@@ -1,0 +1,23 @@
+Fetching 5 files:   0%|          | 0/5 [00:00<?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 5 files:  20%|██        | 1/5 [00:00<00:01,  3.60it/s]Fetching 5 files: 100%|██████████| 5/5 [07:25<00:00, 94.87s/it]Fetching 5 files: 100%|██████████| 5/5 [07:25<00:00, 89.19s/it]
+C:\Users\monte\.cache\huggingface\hub\models--jonatasgrosman--wav2vec2-large-xlsr-53-spanish\snapshots\96d7e9b4e4a78af515a3c6d3cee7c0826045d276
+W1104 18:55:54.984000 34108 Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 31317.86it/s]
+parámetros 315480745 | vocabulario '-</s><pad><s><unk>abcdefghijklmnopqrstuvwxyz|áéíñóöúü
+frases_seed7: 250/1000
+frases_seed7: 500/1000
+frases_seed7: 750/1000
+frases_seed7: 1000/1000
+frases_seed7 {"clips": 1000, "wer": 0.04683887827922404, "cer": 0.012052271650077866, "exactas": 716, "minutos": 1.0}
+frases_limpias: 250/478
+frases_limpias {"clips": 478, "wer": 0.08636836628511967, "cer": 0.02346949310024433, "exactas": 257, "minutos": 0.43}
+palabras: 250/1000
+palabras: 500/1000
+palabras: 750/1000
+palabras: 1000/1000
+palabras {"clips": 1000, "wer": 0.139, "cer": 0.08908569940088565, "exactas": 897, "minutos": 0.68}
+cortas {"clips": 171, "wer": 0.10979228486646884, "cer": 0.02509124087591241, "exactas": 149, "minutos": 0.13}
+LISTO {"frases_seed7": {"clips": 1000, "wer": 0.04683887827922404, "cer": 0.012052271650077866, "exactas": 716, "minutos": 1.0}, "frases_limpias": {"clips": 478, "wer": 0.08636836628511967, "cer": 0.02346949310024433, "exactas": 257, "minutos": 0.43}, "palabras": {"clips": 1000, "wer": 0.139, "cer": 0.08908569940088565, "exactas": 897, "minutos": 0.68}, "cortas": {"clips": 171, "wer": 0.10979228486646884, "cer": 0.02509124087591241, "exactas": 149, "minutos": 0.13}}
+MemoryError
+salida: 0

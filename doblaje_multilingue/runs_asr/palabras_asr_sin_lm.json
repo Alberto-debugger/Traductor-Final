@@ -1,0 +1,8111 @@
+{
+  "metrics": {
+    "wer": 0.712,
+    "cer": 0.32508465746288095,
+    "loss": 1.47715190076828,
+    "desglose": {
+      "acento": {
+        "desconocido": {
+          "grabaciones": 1000,
+          "wer": 0.712,
+          "cer": 0.32508465746288095
+        }
+      },
+      "ambiente": {
+        "desconocido": {
+          "grabaciones": 1000,
+          "wer": 0.712,
+          "cer": 0.32508465746288095
+        }
+      },
+      "microfono": {
+        "desconocido": {
+          "grabaciones": 1000,
+          "wer": 0.712,
+          "cer": 0.32508465746288095
+        }
+      },
+      "duracion": {
+        "media_3-8s": {
+          "grabaciones": 282,
+          "wer": 0.7624113475177305,
+          "cer": 0.3680926916221034
+        },
+        "corta_<3s": {
+          "grabaciones": 715,
+          "wer": 0.6881118881118881,
+          "cer": 0.30155210643015523
+        },
+        "larga_>8s": {
+          "grabaciones": 3,
+          "wer": 1.6666666666666667,
+          "cer": 1.7272727272727273
+        }
+      }
+    }
+  },
+  "audit": {
+    "train": {
+      "grabaciones": 359382,
+      "hablantes": 5105
+    },
+    "dev": {
+      "grabaciones": 15840,
+      "hablantes": 3258
+    },
+    "test": {
+      "grabaciones": 1000,
+      "hablantes": 823
+    },
+    "coincidencias_textuales": [
+      {
+        "particiones": [
+          "train",
+          "dev"
+        ],
+        "textos_compartidos": 352
+      },
+      {
+        "particiones": [
+          "train",
+          "test"
+        ],
+        "textos_compartidos": 1
+      },
+      {
+        "particiones": [
+          "dev",
+          "test"
+        ],
+        "textos_compartidos": 2
+      }
+    ]
+  },
+  "checkpoint": {
+    "path": "C:\\Users\\monte\\doblaje-multilingue-main\\actualizacion\\modelo\\best.pt",
+    "sha256": "aedc4e2750a519b30abc71572ae9f0c6dd62e74fd2db979610197b25166157bd",
+    "epoch": 13,
+    "model_config": {
+      "n_mels": 40,
+      "conv_channels": 16,
+      "hidden_size": 128,
+      "recurrent_layers": 2,
+      "dropout": 0.1
+    }
+  },
+  "test_manifest": {
+    "path": "C:\\Users\\monte\\doblaje-multilingue-main\\data_asr\\cv27_es_palabras\\prueba_asr_1000.csv",
+    "sha256": "20bf113fffd7450d5e429d82da84724d72a5ab12f540842709c609a848e26b8c"
+  },
+  "decoder": {
+    "beam_width": 16,
+    "language_model": null,
+    "lm_weight": 0.0,
+    "word_bonus": 0.0,
+    "lm_smoothing": null,
+    "prefix_penalty": 0.0,
+    "phonetic": false
+  },
+  "predictions": [
+    {
+      "referencia": "seis",
+      "hipotesis": "ses",
+      "duracion": 3.21,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "tres",
+      "hipotesis": "cres",
+      "duracion": 3.01,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "seis",
+      "hipotesis": "seis",
+      "duracion": 3.06,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "tres",
+      "hipotesis": "teres",
+      "duracion": 2.63,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cinco",
+      "hipotesis": "sinco",
+      "duracion": 2.82,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "sí",
+      "hipotesis": "hi",
+      "duracion": 2.8,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cinco",
+      "hipotesis": "cingo",
+      "duracion": 2.51,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "nueve",
+      "hipotesis": "mowena",
+      "duracion": 2.61,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "no",
+      "hipotesis": "no",
+      "duracion": 2.73,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "siete",
+      "hipotesis": "siate",
+      "duracion": 3.06,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cuatro",
+      "hipotesis": "cuatro",
+      "duracion": 2.13,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cinco",
+      "hipotesis": "singo",
+      "duracion": 3.28,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "seis",
+      "hipotesis": "seis",
+      "duracion": 2.13,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "seis",
+      "hipotesis": "sissé",
+      "duracion": 3.85,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cinco",
+      "hipotesis": "cinco",
+      "duracion": 2.29,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "nueve",
+      "hipotesis": "noed",
+      "duracion": 2.46,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "no",
+      "hipotesis": "no",
+      "duracion": 1.41,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "no",
+      "hipotesis": "no",
+      "duracion": 2.01,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cuatro",
+      "hipotesis": "cuatro",
+      "duracion": 6.35,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "siete",
+      "hipotesis": "siete",
+      "duracion": 2.15,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cuatro",
+      "hipotesis": "cuatro",
+      "duracion": 3.33,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "siete",
+      "hipotesis": "siete",
+      "duracion": 2.97,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "tres",
+      "hipotesis": "tres",
+      "duracion": 1.93,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cero",
+      "hipotesis": "sero",
+      "duracion": 3.97,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "dos",
+      "hipotesis": "dos",
+      "duracion": 1.89,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "dos",
+      "hipotesis": "tosa aara e o oro ono olo",
+      "duracion": 5.37,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "sí",
+      "hipotesis": "se",
+      "duracion": 2.51,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cinco",
+      "hipotesis": "sinco",
+      "duracion": 3.18,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "dos",
+      "hipotesis": "dos",
+      "duracion": 1.98,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cinco",
+      "hipotesis": "sinco",
+      "duracion": 2.27,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "dos",
+      "hipotesis": "dos",
+      "duracion": 2.8,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "nueve",
+      "hipotesis": "loebe",
+      "duracion": 2.89,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "nueve",
+      "hipotesis": "nueve",
+      "duracion": 1.91,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "sí",
+      "hipotesis": "fe",
+      "duracion": 2.63,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "tres",
+      "hipotesis": "trees",
+      "duracion": 2.1,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "nueve",
+      "hipotesis": "nueve",
+      "duracion": 2.37,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cinco",
+      "hipotesis": "ino",
+      "duracion": 2.44,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "dos",
+      "hipotesis": "ros",
+      "duracion": 3.18,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "uno",
+      "hipotesis": "unaun",
+      "duracion": 7.05,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "nueve",
+      "hipotesis": "nueve",
+      "duracion": 2.41,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cuatro",
+      "hipotesis": "batro",
+      "duracion": 5.29,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cuatro",
+      "hipotesis": "a goatro",
+      "duracion": 2.94,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "siete",
+      "hipotesis": "sier di",
+      "duracion": 6.18,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cero",
+      "hipotesis": "seru",
+      "duracion": 2.89,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "sí",
+      "hipotesis": "ejo oseig pet",
+      "duracion": 2.51,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "dos",
+      "hipotesis": "dus",
+      "duracion": 2.51,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cinco",
+      "hipotesis": "cinco",
+      "duracion": 3.16,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "sí",
+      "hipotesis": "sin",
+      "duracion": 3.88,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "tres",
+      "hipotesis": "tres",
+      "duracion": 3.18,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cinco",
+      "hipotesis": "cienco",
+      "duracion": 3.93,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cuatro",
+      "hipotesis": "cuatro",
+      "duracion": 1.89,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "seis",
+      "hipotesis": "seis",
+      "duracion": 1.84,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cinco",
+      "hipotesis": "senco",
+      "duracion": 2.65,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "no",
+      "hipotesis": "no",
+      "duracion": 2.25,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "ocho",
+      "hipotesis": "ocho",
+      "duracion": 2.46,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "dos",
+      "hipotesis": "das",
+      "duracion": 2.73,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "nueve",
+      "hipotesis": "nueve",
+      "duracion": 3.42,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cero",
+      "hipotesis": "cero",
+      "duracion": 3.45,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cero",
+      "hipotesis": "sedo",
+      "duracion": 2.73,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cero",
+      "hipotesis": "sero",
+      "duracion": 2.7,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "no",
+      "hipotesis": "no",
+      "duracion": 2.82,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "tres",
+      "hipotesis": "crees",
+      "duracion": 2.34,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cero",
+      "hipotesis": "ser",
+      "duracion": 2.87,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "seis",
+      "hipotesis": "sei",
+      "duracion": 2.92,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "uno",
+      "hipotesis": "uno",
+      "duracion": 2.53,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "tres",
+      "hipotesis": "tres",
+      "duracion": 3.42,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "seis",
+      "hipotesis": "sei",
+      "duracion": 2.53,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "no",
+      "hipotesis": "no",
+      "duracion": 2.05,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "siete",
+      "hipotesis": "sirete",
+      "duracion": 2.58,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cero",
+      "hipotesis": "fero",
+      "duracion": 2.87,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "ocho",
+      "hipotesis": "ocho",
+      "duracion": 2.13,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "tres",
+      "hipotesis": "tres",
+      "duracion": 2.56,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "sí",
+      "hipotesis": "s",
+      "duracion": 2.15,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cinco",
+      "hipotesis": "sngo",
+      "duracion": 4.67,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cinco",
+      "hipotesis": "cingo",
+      "duracion": 4.33,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cero",
+      "hipotesis": "sero",
+      "duracion": 2.49,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "uno",
+      "hipotesis": "unón",
+      "duracion": 1.89,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "sí",
+      "hipotesis": "se",
+      "duracion": 3.9,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "nueve",
+      "hipotesis": "no eve",
+      "duracion": 2.15,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "dos",
+      "hipotesis": "noss",
+      "duracion": 3.73,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "siete",
+      "hipotesis": "sete",
+      "duracion": 2.53,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "siete",
+      "hipotesis": "siete",
+      "duracion": 2.61,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "ocho",
+      "hipotesis": "ocho",
+      "duracion": 2.99,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "seis",
+      "hipotesis": "se",
+      "duracion": 2.77,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cuatro",
+      "hipotesis": "cuatro",
+      "duracion": 1.91,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "sí",
+      "hipotesis": "sin",
+      "duracion": 1.86,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "no",
+      "hipotesis": "no",
+      "duracion": 2.63,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cuatro",
+      "hipotesis": "cuatro",
+      "duracion": 2.63,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "uno",
+      "hipotesis": "uno",
+      "duracion": 3.25,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "nueve",
+      "hipotesis": "loedi",
+      "duracion": 2.7,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "dos",
+      "hipotesis": "tos",
+      "duracion": 3.04,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "sí",
+      "hipotesis": "se",
+      "duracion": 3.45,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cero",
+      "hipotesis": "ser",
+      "duracion": 3.42,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "nueve",
+      "hipotesis": "mueve",
+      "duracion": 2.05,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cero",
+      "hipotesis": "selo",
+      "duracion": 2.7,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cero",
+      "hipotesis": "ser",
+      "duracion": 2.7,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "seis",
+      "hipotesis": "seis",
+      "duracion": 2.08,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "tres",
+      "hipotesis": "tres",
+      "duracion": 2.99,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cuatro",
+      "hipotesis": "cuatr",
+      "duracion": 2.32,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "tres",
+      "hipotesis": "res",
+      "duracion": 2.41,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "seis",
+      "hipotesis": "seiss",
+      "duracion": 2.05,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "nueve",
+      "hipotesis": "nueve",
+      "duracion": 2.32,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "tres",
+      "hipotesis": "pres",
+      "duracion": 6.81,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cero",
+      "hipotesis": "cero",
+      "duracion": 2.27,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "no",
+      "hipotesis": "no",
+      "duracion": 1.96,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "dos",
+      "hipotesis": "dos",
+      "duracion": 1.62,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "seis",
+      "hipotesis": "seisr",
+      "duracion": 3.47,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "sí",
+      "hipotesis": "si",
+      "duracion": 2.82,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "siete",
+      "hipotesis": "sie",
+      "duracion": 3.73,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "uno",
+      "hipotesis": "unno",
+      "duracion": 1.86,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cinco",
+      "hipotesis": "cinco",
+      "duracion": 4.53,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "no",
+      "hipotesis": "no",
+      "duracion": 2.15,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "no",
+      "hipotesis": "no",
+      "duracion": 2.34,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "seis",
+      "hipotesis": "seis",
+      "duracion": 4.21,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "sí",
+      "hipotesis": "si",
+      "duracion": 2.08,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cuatro",
+      "hipotesis": "wuatro",
+      "duracion": 2.25,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "siete",
+      "hipotesis": "siete",
+      "duracion": 1.86,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "dos",
+      "hipotesis": "dors",
+      "duracion": 2.77,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cero",
+      "hipotesis": "cero",
+      "duracion": 2.44,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cero",
+      "hipotesis": "tero",
+      "duracion": 2.44,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "seis",
+      "hipotesis": "seyls",
+      "duracion": 2.37,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "uno",
+      "hipotesis": "uno",
+      "duracion": 2.49,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cinco",
+      "hipotesis": "sinco",
+      "duracion": 2.05,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cero",
+      "hipotesis": "ser",
+      "duracion": 2.08,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "nueve",
+      "hipotesis": "no heve",
+      "duracion": 2.25,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "seis",
+      "hipotesis": "sis",
+      "duracion": 2.49,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "no",
+      "hipotesis": "no",
+      "duracion": 2.37,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "dos",
+      "hipotesis": "das",
+      "duracion": 3.57,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cinco",
+      "hipotesis": "cinco",
+      "duracion": 3.01,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cero",
+      "hipotesis": "fero",
+      "duracion": 2.63,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cuatro",
+      "hipotesis": "wuactro",
+      "duracion": 3.85,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cuatro",
+      "hipotesis": "cuatro",
+      "duracion": 4.53,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cinco",
+      "hipotesis": "cinco",
+      "duracion": 4.86,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "sí",
+      "hipotesis": "fi",
+      "duracion": 1.86,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cero",
+      "hipotesis": "sero",
+      "duracion": 2.17,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "sí",
+      "hipotesis": "sen",
+      "duracion": 2.39,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "sí",
+      "hipotesis": "sin",
+      "duracion": 2.32,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "siete",
+      "hipotesis": "site",
+      "duracion": 3.18,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cero",
+      "hipotesis": "cero",
+      "duracion": 2.63,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "no",
+      "hipotesis": "no",
+      "duracion": 2.32,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "uno",
+      "hipotesis": "uno",
+      "duracion": 3.21,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "siete",
+      "hipotesis": "siede",
+      "duracion": 2.27,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "siete",
+      "hipotesis": "siete",
+      "duracion": 3.21,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "sí",
+      "hipotesis": "si",
+      "duracion": 1.93,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "no",
+      "hipotesis": "no",
+      "duracion": 2.89,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "dos",
+      "hipotesis": "dos",
+      "duracion": 2.46,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "dos",
+      "hipotesis": "dos",
+      "duracion": 1.98,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "siete",
+      "hipotesis": "siete",
+      "duracion": 3.04,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "uno",
+      "hipotesis": "un",
+      "duracion": 3.54,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "tres",
+      "hipotesis": "estres",
+      "duracion": 5.41,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "siete",
+      "hipotesis": "sit",
+      "duracion": 2.44,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cinco",
+      "hipotesis": "hingo",
+      "duracion": 2.56,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "seis",
+      "hipotesis": "al aflanera n seis",
+      "duracion": 6.9,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cinco",
+      "hipotesis": "tenco",
+      "duracion": 3.4,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "siete",
+      "hipotesis": "siete",
+      "duracion": 1.86,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "no",
+      "hipotesis": "no",
+      "duracion": 2.58,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "uno",
+      "hipotesis": "muno",
+      "duracion": 1.98,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "dos",
+      "hipotesis": "los",
+      "duracion": 3.83,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "uno",
+      "hipotesis": "y no",
+      "duracion": 2.41,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "tres",
+      "hipotesis": "press",
+      "duracion": 2.13,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "seis",
+      "hipotesis": "séis",
+      "duracion": 2.63,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "nueve",
+      "hipotesis": "no eve",
+      "duracion": 3.45,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "tres",
+      "hipotesis": "tres pras",
+      "duracion": 4.53,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "tres",
+      "hipotesis": "tres",
+      "duracion": 2.49,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "sí",
+      "hipotesis": "nn rr",
+      "duracion": 4.26,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "ocho",
+      "hipotesis": "ocho",
+      "duracion": 2.41,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "tres",
+      "hipotesis": "trees",
+      "duracion": 3.33,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cuatro",
+      "hipotesis": "toatro",
+      "duracion": 2.17,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "tres",
+      "hipotesis": "cres",
+      "duracion": 3.85,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "uno",
+      "hipotesis": "uno",
+      "duracion": 2.61,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cero",
+      "hipotesis": "sero",
+      "duracion": 2.82,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "no",
+      "hipotesis": "no",
+      "duracion": 3.47,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "seis",
+      "hipotesis": "seis",
+      "duracion": 2.22,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cuatro",
+      "hipotesis": "wuant",
+      "duracion": 5.01,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "seis",
+      "hipotesis": "ss",
+      "duracion": 2.85,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cuatro",
+      "hipotesis": "cuatro",
+      "duracion": 4.93,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "tres",
+      "hipotesis": "tres",
+      "duracion": 3.11,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "sí",
+      "hipotesis": "hí",
+      "duracion": 6.83,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cuatro",
+      "hipotesis": "cuadro",
+      "duracion": 2.8,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "uno",
+      "hipotesis": "uno",
+      "duracion": 3.4,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "sí",
+      "hipotesis": "se",
+      "duracion": 1.98,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "siete",
+      "hipotesis": "suakon",
+      "duracion": 3.57,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "siete",
+      "hipotesis": "siete",
+      "duracion": 6.71,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "no",
+      "hipotesis": "no",
+      "duracion": 1.77,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "siete",
+      "hipotesis": "siete",
+      "duracion": 2.44,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cero",
+      "hipotesis": "segro",
+      "duracion": 1.79,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "nueve",
+      "hipotesis": "lurt",
+      "duracion": 3.76,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "sí",
+      "hipotesis": "si",
+      "duracion": 3.09,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "dos",
+      "hipotesis": "dos",
+      "duracion": 2.34,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "tres",
+      "hipotesis": "tes",
+      "duracion": 3.47,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "nueve",
+      "hipotesis": "nude node",
+      "duracion": 7.96,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cuatro",
+      "hipotesis": "cuatrn",
+      "duracion": 2.63,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "ocho",
+      "hipotesis": "ho khoo",
+      "duracion": 1.91,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "tres",
+      "hipotesis": "tres",
+      "duracion": 2.17,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cuatro",
+      "hipotesis": "cuadro",
+      "duracion": 2.46,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "nueve",
+      "hipotesis": "nuev nueb",
+      "duracion": 4.89,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "siete",
+      "hipotesis": "siete",
+      "duracion": 2.82,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "ocho",
+      "hipotesis": "ocho",
+      "duracion": 2.2,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "nueve",
+      "hipotesis": "nave",
+      "duracion": 2.73,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cero",
+      "hipotesis": "seros",
+      "duracion": 4.05,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "no",
+      "hipotesis": "no",
+      "duracion": 2.41,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "seis",
+      "hipotesis": "saig",
+      "duracion": 2.77,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "sí",
+      "hipotesis": "si",
+      "duracion": 3.49,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "ocho",
+      "hipotesis": "ocho",
+      "duracion": 2.37,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cinco",
+      "hipotesis": "sengon",
+      "duracion": 2.1,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "siete",
+      "hipotesis": "sieder",
+      "duracion": 3.16,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cuatro",
+      "hipotesis": "fmosettecuatro",
+      "duracion": 3.35,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "dos",
+      "hipotesis": "dos",
+      "duracion": 2.29,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cero",
+      "hipotesis": "acero",
+      "duracion": 5.75,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "nueve",
+      "hipotesis": "noeve",
+      "duracion": 2.75,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "uno",
+      "hipotesis": "bolo",
+      "duracion": 3.59,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cero",
+      "hipotesis": "sero",
+      "duracion": 1.86,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "no",
+      "hipotesis": "no",
+      "duracion": 3.11,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "uno",
+      "hipotesis": "uno",
+      "duracion": 1.96,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "ocho",
+      "hipotesis": "ocho",
+      "duracion": 2.37,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "tres",
+      "hipotesis": "ress",
+      "duracion": 2.39,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cero",
+      "hipotesis": "seero",
+      "duracion": 2.77,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "nueve",
+      "hipotesis": "no ebe",
+      "duracion": 2.51,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "ocho",
+      "hipotesis": "ocho",
+      "duracion": 2.58,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "seis",
+      "hipotesis": "sei",
+      "duracion": 2.34,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cuatro",
+      "hipotesis": "batro",
+      "duracion": 2.68,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "dos",
+      "hipotesis": "dos",
+      "duracion": 3.13,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "dos",
+      "hipotesis": "nows",
+      "duracion": 2.39,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "nueve",
+      "hipotesis": "nueve",
+      "duracion": 4.86,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "no",
+      "hipotesis": "na",
+      "duracion": 2.61,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "uno",
+      "hipotesis": "uno",
+      "duracion": 2.75,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "ocho",
+      "hipotesis": "o cho y aposuro",
+      "duracion": 3.09,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "dos",
+      "hipotesis": "nag",
+      "duracion": 2.22,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "siete",
+      "hipotesis": "sete",
+      "duracion": 2.32,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "sí",
+      "hipotesis": "si",
+      "duracion": 2.85,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "no",
+      "hipotesis": "no",
+      "duracion": 2.13,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "nueve",
+      "hipotesis": "nueve",
+      "duracion": 2.17,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "dos",
+      "hipotesis": "dos",
+      "duracion": 2.56,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cinco",
+      "hipotesis": "sed jo",
+      "duracion": 2.08,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cuatro",
+      "hipotesis": "coatro",
+      "duracion": 2.39,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "ocho",
+      "hipotesis": "acho",
+      "duracion": 2.56,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "nueve",
+      "hipotesis": "noeve",
+      "duracion": 2.73,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "dos",
+      "hipotesis": "dos",
+      "duracion": 2.1,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "tres",
+      "hipotesis": "fres",
+      "duracion": 2.13,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "siete",
+      "hipotesis": "rpaciale fame cre",
+      "duracion": 8.34,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "no",
+      "hipotesis": "na",
+      "duracion": 2.25,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "seis",
+      "hipotesis": "seis",
+      "duracion": 2.85,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "seis",
+      "hipotesis": "saes",
+      "duracion": 1.74,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "sí",
+      "hipotesis": "ssigs",
+      "duracion": 2.97,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cuatro",
+      "hipotesis": "cuatron",
+      "duracion": 2.8,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "dos",
+      "hipotesis": "dos",
+      "duracion": 2.61,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "tres",
+      "hipotesis": "tres",
+      "duracion": 6.83,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "no",
+      "hipotesis": "no",
+      "duracion": 2.73,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "nueve",
+      "hipotesis": "noe de",
+      "duracion": 2.82,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "seis",
+      "hipotesis": "seis",
+      "duracion": 3.3,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "ocho",
+      "hipotesis": "ocho",
+      "duracion": 2.17,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "no",
+      "hipotesis": "no",
+      "duracion": 1.93,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "ocho",
+      "hipotesis": "pocho",
+      "duracion": 2.63,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "seis",
+      "hipotesis": "ses",
+      "duracion": 1.77,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "tres",
+      "hipotesis": "gres",
+      "duracion": 3.21,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cinco",
+      "hipotesis": "cenco",
+      "duracion": 2.49,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cuatro",
+      "hipotesis": "watro",
+      "duracion": 2.46,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "dos",
+      "hipotesis": "dos",
+      "duracion": 3.9,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "siete",
+      "hipotesis": "siete",
+      "duracion": 2.73,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "no",
+      "hipotesis": "no",
+      "duracion": 2.44,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "siete",
+      "hipotesis": "siete",
+      "duracion": 1.65,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cinco",
+      "hipotesis": "pengo",
+      "duracion": 2.77,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "nueve",
+      "hipotesis": "nueve",
+      "duracion": 1.79,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "uno",
+      "hipotesis": "toror",
+      "duracion": 2.46,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "dos",
+      "hipotesis": "dos",
+      "duracion": 1.91,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "nueve",
+      "hipotesis": "obev",
+      "duracion": 4.53,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "ocho",
+      "hipotesis": "otro",
+      "duracion": 2.99,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "tres",
+      "hipotesis": "tres",
+      "duracion": 2.22,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "no",
+      "hipotesis": "no",
+      "duracion": 1.98,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cuatro",
+      "hipotesis": "cuatro",
+      "duracion": 1.98,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "dos",
+      "hipotesis": "dos",
+      "duracion": 2.01,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "no",
+      "hipotesis": "no",
+      "duracion": 2.63,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "dos",
+      "hipotesis": "dos",
+      "duracion": 2.53,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "nueve",
+      "hipotesis": "no ve",
+      "duracion": 2.75,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "no",
+      "hipotesis": "no",
+      "duracion": 3.88,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "ocho",
+      "hipotesis": "or jho",
+      "duracion": 2.29,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "no",
+      "hipotesis": "lo",
+      "duracion": 2.29,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cero",
+      "hipotesis": "sero",
+      "duracion": 2.05,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "dos",
+      "hipotesis": "dos",
+      "duracion": 2.32,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "tres",
+      "hipotesis": "tres",
+      "duracion": 3.78,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "sí",
+      "hipotesis": "seo",
+      "duracion": 3.71,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cuatro",
+      "hipotesis": "cra tero",
+      "duracion": 2.7,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cero",
+      "hipotesis": "serimecapor",
+      "duracion": 6.49,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cinco",
+      "hipotesis": "tinko",
+      "duracion": 3.37,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "seis",
+      "hipotesis": "ses",
+      "duracion": 2.87,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "ocho",
+      "hipotesis": "ocho",
+      "duracion": 2.27,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "ocho",
+      "hipotesis": "ocho",
+      "duracion": 4.29,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cinco",
+      "hipotesis": "tinco",
+      "duracion": 2.85,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "siete",
+      "hipotesis": "sieti",
+      "duracion": 4.86,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "seis",
+      "hipotesis": "seis",
+      "duracion": 2.77,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "ocho",
+      "hipotesis": "o jhoi",
+      "duracion": 2.17,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "dos",
+      "hipotesis": "ta",
+      "duracion": 2.51,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "nueve",
+      "hipotesis": "no heves",
+      "duracion": 2.65,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "dos",
+      "hipotesis": "dos",
+      "duracion": 3.66,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cuatro",
+      "hipotesis": "wuatro",
+      "duracion": 3.01,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "sí",
+      "hipotesis": "s",
+      "duracion": 3.16,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "ocho",
+      "hipotesis": "hocho",
+      "duracion": 2.27,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cuatro",
+      "hipotesis": "cuatro",
+      "duracion": 2.77,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "dos",
+      "hipotesis": "das",
+      "duracion": 2.17,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "no",
+      "hipotesis": "no",
+      "duracion": 1.96,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "tres",
+      "hipotesis": "pres",
+      "duracion": 1.79,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "uno",
+      "hipotesis": "uno",
+      "duracion": 1.98,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "dos",
+      "hipotesis": "doss",
+      "duracion": 2.29,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "sí",
+      "hipotesis": "se",
+      "duracion": 2.82,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cinco",
+      "hipotesis": "sin co",
+      "duracion": 2.65,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cinco",
+      "hipotesis": "cingo",
+      "duracion": 3.04,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "seis",
+      "hipotesis": "sei",
+      "duracion": 5.46,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "uno",
+      "hipotesis": "uno",
+      "duracion": 3.16,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cuatro",
+      "hipotesis": "cuatro",
+      "duracion": 2.75,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cinco",
+      "hipotesis": "cinko",
+      "duracion": 2.32,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cinco",
+      "hipotesis": "si ence",
+      "duracion": 2.03,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "tres",
+      "hipotesis": "tres",
+      "duracion": 2.58,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "nueve",
+      "hipotesis": "noheves",
+      "duracion": 2.15,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cinco",
+      "hipotesis": "sincor",
+      "duracion": 2.49,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "sí",
+      "hipotesis": "fin",
+      "duracion": 1.14,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "tres",
+      "hipotesis": "gres",
+      "duracion": 6.9,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "siete",
+      "hipotesis": "siatal",
+      "duracion": 1.81,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "sí",
+      "hipotesis": "her",
+      "duracion": 2.46,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "siete",
+      "hipotesis": "siete",
+      "duracion": 2.87,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "seis",
+      "hipotesis": "seis",
+      "duracion": 1.98,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cuatro",
+      "hipotesis": "coatro",
+      "duracion": 1.81,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "no",
+      "hipotesis": "no",
+      "duracion": 2.99,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "tres",
+      "hipotesis": "tres",
+      "duracion": 3.3,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "uno",
+      "hipotesis": "onuno",
+      "duracion": 2.13,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "tres",
+      "hipotesis": "tres",
+      "duracion": 3.06,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "sí",
+      "hipotesis": "sewú",
+      "duracion": 2.29,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "sí",
+      "hipotesis": "se",
+      "duracion": 2.46,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "tres",
+      "hipotesis": "pres",
+      "duracion": 2.99,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "sí",
+      "hipotesis": "se",
+      "duracion": 2.27,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "no",
+      "hipotesis": "no",
+      "duracion": 1.77,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "ocho",
+      "hipotesis": "ocho",
+      "duracion": 2.44,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "seis",
+      "hipotesis": "seis",
+      "duracion": 2.82,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "ocho",
+      "hipotesis": "ochu",
+      "duracion": 3.42,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cinco",
+      "hipotesis": "ting cor",
+      "duracion": 2.41,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "dos",
+      "hipotesis": "dossnbias",
+      "duracion": 2.15,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "sí",
+      "hipotesis": "helo",
+      "duracion": 2.01,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "uno",
+      "hipotesis": "un no",
+      "duracion": 1.93,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cuatro",
+      "hipotesis": "cuatro",
+      "duracion": 3.37,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cero",
+      "hipotesis": "fero",
+      "duracion": 2.22,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "dos",
+      "hipotesis": "dos",
+      "duracion": 2.73,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cero",
+      "hipotesis": "ceroo",
+      "duracion": 3.76,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cinco",
+      "hipotesis": "sinco",
+      "duracion": 2.65,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "no",
+      "hipotesis": "no",
+      "duracion": 2.17,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "siete",
+      "hipotesis": "iape",
+      "duracion": 2.08,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "tres",
+      "hipotesis": "tres",
+      "duracion": 3.01,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cinco",
+      "hipotesis": "si go",
+      "duracion": 6.78,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "no",
+      "hipotesis": "do",
+      "duracion": 3.11,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cinco",
+      "hipotesis": "cinco",
+      "duracion": 1.6,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cero",
+      "hipotesis": "fero",
+      "duracion": 2.82,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "nueve",
+      "hipotesis": "nu ev",
+      "duracion": 3.13,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cuatro",
+      "hipotesis": "cuatro",
+      "duracion": 4.02,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "no",
+      "hipotesis": "no",
+      "duracion": 2.75,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "uno",
+      "hipotesis": "ulo",
+      "duracion": 1.57,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "tres",
+      "hipotesis": "tres",
+      "duracion": 3.93,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "nueve",
+      "hipotesis": "no hade",
+      "duracion": 2.05,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "seis",
+      "hipotesis": "fels",
+      "duracion": 2.49,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cuatro",
+      "hipotesis": "coatro",
+      "duracion": 3.25,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "no",
+      "hipotesis": "no",
+      "duracion": 2.17,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "seis",
+      "hipotesis": "sehis",
+      "duracion": 2.27,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "no",
+      "hipotesis": "no",
+      "duracion": 1.89,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "sí",
+      "hipotesis": "si",
+      "duracion": 1.84,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "no",
+      "hipotesis": "no",
+      "duracion": 2.65,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cero",
+      "hipotesis": "ser",
+      "duracion": 3.18,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cero",
+      "hipotesis": "cero",
+      "duracion": 2.2,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "seis",
+      "hipotesis": "seis",
+      "duracion": 3.54,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "uno",
+      "hipotesis": "pono",
+      "duracion": 2.41,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "sí",
+      "hipotesis": "si",
+      "duracion": 2.15,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "no",
+      "hipotesis": "no",
+      "duracion": 1.89,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "siete",
+      "hipotesis": "fiate",
+      "duracion": 2.37,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "tres",
+      "hipotesis": "tress",
+      "duracion": 2.17,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "sí",
+      "hipotesis": "se",
+      "duracion": 2.99,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "no",
+      "hipotesis": "noa",
+      "duracion": 2.49,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cuatro",
+      "hipotesis": "cuatro",
+      "duracion": 2.63,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "uno",
+      "hipotesis": "hulo",
+      "duracion": 2.1,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "siete",
+      "hipotesis": "asiete",
+      "duracion": 2.58,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "ocho",
+      "hipotesis": "bopasho",
+      "duracion": 8.92,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "nueve",
+      "hipotesis": "nome b",
+      "duracion": 3.59,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cinco",
+      "hipotesis": "singo",
+      "duracion": 1.69,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "seis",
+      "hipotesis": "ses",
+      "duracion": 2.1,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "ocho",
+      "hipotesis": "pol jhow",
+      "duracion": 2.8,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cinco",
+      "hipotesis": "sin ko",
+      "duracion": 2.99,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "nueve",
+      "hipotesis": "noev",
+      "duracion": 3.4,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cuatro",
+      "hipotesis": "cuatro",
+      "duracion": 2.61,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cero",
+      "hipotesis": "sero",
+      "duracion": 2.77,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "ocho",
+      "hipotesis": "ocho",
+      "duracion": 3.42,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cinco",
+      "hipotesis": "cinco",
+      "duracion": 2.05,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "nueve",
+      "hipotesis": "nolbe",
+      "duracion": 2.49,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "uno",
+      "hipotesis": "per peno",
+      "duracion": 3.57,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "seis",
+      "hipotesis": "seis",
+      "duracion": 1.81,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "sí",
+      "hipotesis": "si",
+      "duracion": 8.34,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "sí",
+      "hipotesis": "si",
+      "duracion": 2.82,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "nueve",
+      "hipotesis": "no v",
+      "duracion": 2.73,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "tres",
+      "hipotesis": "tres",
+      "duracion": 2.34,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "no",
+      "hipotesis": "no",
+      "duracion": 2.44,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "uno",
+      "hipotesis": "uno",
+      "duracion": 6.85,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "seis",
+      "hipotesis": "se",
+      "duracion": 2.25,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cuatro",
+      "hipotesis": "cuatro",
+      "duracion": 2.65,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cero",
+      "hipotesis": "sero",
+      "duracion": 2.75,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cuatro",
+      "hipotesis": "cuatro",
+      "duracion": 1.91,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "uno",
+      "hipotesis": "cuno",
+      "duracion": 1.89,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cuatro",
+      "hipotesis": "uncuatro",
+      "duracion": 2.03,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "seis",
+      "hipotesis": "ses",
+      "duracion": 1.89,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "ocho",
+      "hipotesis": "e iala goho",
+      "duracion": 2.73,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "seis",
+      "hipotesis": "sais",
+      "duracion": 2.25,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cinco",
+      "hipotesis": "inco",
+      "duracion": 3.42,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "no",
+      "hipotesis": "lo",
+      "duracion": 2.97,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "sí",
+      "hipotesis": "he",
+      "duracion": 2.56,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "tres",
+      "hipotesis": "tres",
+      "duracion": 2.89,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "sí",
+      "hipotesis": "s",
+      "duracion": 2.82,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "ocho",
+      "hipotesis": "concho",
+      "duracion": 2.2,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "uno",
+      "hipotesis": "unó",
+      "duracion": 3.21,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "sí",
+      "hipotesis": "si",
+      "duracion": 3.06,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "seis",
+      "hipotesis": "seis",
+      "duracion": 1.98,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "sí",
+      "hipotesis": "trosi amuadon",
+      "duracion": 2.99,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cero",
+      "hipotesis": "sel",
+      "duracion": 2.58,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "tres",
+      "hipotesis": "prest",
+      "duracion": 3.59,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "siete",
+      "hipotesis": "siet",
+      "duracion": 2.37,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "uno",
+      "hipotesis": "ona",
+      "duracion": 3.23,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "no",
+      "hipotesis": "e ahogo",
+      "duracion": 1.67,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "siete",
+      "hipotesis": "berto",
+      "duracion": 3.28,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "uno",
+      "hipotesis": "uno",
+      "duracion": 2.41,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "sí",
+      "hipotesis": "s",
+      "duracion": 2.56,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "siete",
+      "hipotesis": "siepe",
+      "duracion": 5.44,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cinco",
+      "hipotesis": "see ko",
+      "duracion": 2.32,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "nueve",
+      "hipotesis": "noebe",
+      "duracion": 2.63,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "no",
+      "hipotesis": "no",
+      "duracion": 2.46,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "siete",
+      "hipotesis": "set",
+      "duracion": 2.41,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "seis",
+      "hipotesis": "seis",
+      "duracion": 2.7,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "siete",
+      "hipotesis": "siete",
+      "duracion": 3.13,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "tres",
+      "hipotesis": "tres",
+      "duracion": 2.41,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cero",
+      "hipotesis": "tero",
+      "duracion": 2.49,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "seis",
+      "hipotesis": "seis",
+      "duracion": 3.45,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "sí",
+      "hipotesis": "fh",
+      "duracion": 2.37,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cuatro",
+      "hipotesis": "cuatr",
+      "duracion": 2.7,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "siete",
+      "hipotesis": "tiep",
+      "duracion": 2.27,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "seis",
+      "hipotesis": "seis",
+      "duracion": 3.09,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "nueve",
+      "hipotesis": "nueve",
+      "duracion": 7.17,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "tres",
+      "hipotesis": "res",
+      "duracion": 2.51,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "uno",
+      "hipotesis": "uno",
+      "duracion": 2.15,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "uno",
+      "hipotesis": "ln",
+      "duracion": 2.94,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "tres",
+      "hipotesis": "les",
+      "duracion": 2.85,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "dos",
+      "hipotesis": "do",
+      "duracion": 7.62,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "ocho",
+      "hipotesis": "o",
+      "duracion": 4.17,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "nueve",
+      "hipotesis": "no eb",
+      "duracion": 2.58,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cinco",
+      "hipotesis": "tingo",
+      "duracion": 2.39,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cinco",
+      "hipotesis": "sinko",
+      "duracion": 2.29,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "tres",
+      "hipotesis": "res",
+      "duracion": 5.39,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "uno",
+      "hipotesis": "podo no",
+      "duracion": 2.85,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "tres",
+      "hipotesis": "pres",
+      "duracion": 2.85,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cero",
+      "hipotesis": "sero",
+      "duracion": 2.05,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "siete",
+      "hipotesis": "sierte",
+      "duracion": 2.65,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "tres",
+      "hipotesis": "tres",
+      "duracion": 2.77,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cinco",
+      "hipotesis": "sinco",
+      "duracion": 2.25,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "siete",
+      "hipotesis": "siete",
+      "duracion": 2.89,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "dos",
+      "hipotesis": "tos",
+      "duracion": 3.35,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "uno",
+      "hipotesis": "on",
+      "duracion": 2.1,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "dos",
+      "hipotesis": "dos",
+      "duracion": 2.39,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cuatro",
+      "hipotesis": "wuatro bon",
+      "duracion": 2.53,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "nueve",
+      "hipotesis": "wuevel",
+      "duracion": 3.13,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "uno",
+      "hipotesis": "homo yo",
+      "duracion": 2.17,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cero",
+      "hipotesis": "cero",
+      "duracion": 2.39,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "siete",
+      "hipotesis": "site",
+      "duracion": 3.33,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cuatro",
+      "hipotesis": "cuatro",
+      "duracion": 2.29,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "tres",
+      "hipotesis": "traes",
+      "duracion": 2.05,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "nueve",
+      "hipotesis": "no eve",
+      "duracion": 2.92,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "no",
+      "hipotesis": "no",
+      "duracion": 2.22,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "seis",
+      "hipotesis": "seis",
+      "duracion": 2.63,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "no",
+      "hipotesis": "no",
+      "duracion": 2.15,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cero",
+      "hipotesis": "sero",
+      "duracion": 2.7,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "siete",
+      "hipotesis": "sto",
+      "duracion": 2.51,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "siete",
+      "hipotesis": "sieti",
+      "duracion": 2.82,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cinco",
+      "hipotesis": "sennco",
+      "duracion": 2.34,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "no",
+      "hipotesis": "noh",
+      "duracion": 2.82,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "siete",
+      "hipotesis": "siete",
+      "duracion": 2.65,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "tres",
+      "hipotesis": "ess",
+      "duracion": 5.68,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cuatro",
+      "hipotesis": "catro",
+      "duracion": 3.73,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cuatro",
+      "hipotesis": "cuatro",
+      "duracion": 2.44,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cero",
+      "hipotesis": "cero",
+      "duracion": 2.15,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "no",
+      "hipotesis": "no",
+      "duracion": 2.41,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "ocho",
+      "hipotesis": "osho",
+      "duracion": 2.46,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "ocho",
+      "hipotesis": "ocho",
+      "duracion": 1.91,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cinco",
+      "hipotesis": "singo",
+      "duracion": 6.49,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "siete",
+      "hipotesis": "site",
+      "duracion": 2.92,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "uno",
+      "hipotesis": "uno",
+      "duracion": 2.03,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "siete",
+      "hipotesis": "siete",
+      "duracion": 1.77,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cinco",
+      "hipotesis": "sinco",
+      "duracion": 2.1,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "dos",
+      "hipotesis": "dos",
+      "duracion": 3.33,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "sí",
+      "hipotesis": "se",
+      "duracion": 2.39,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "nueve",
+      "hipotesis": "mavel",
+      "duracion": 2.01,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "siete",
+      "hipotesis": "siete",
+      "duracion": 2.73,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cero",
+      "hipotesis": "sero",
+      "duracion": 2.58,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "ocho",
+      "hipotesis": "oso",
+      "duracion": 2.89,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "nueve",
+      "hipotesis": "nuede",
+      "duracion": 2.49,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cinco",
+      "hipotesis": "singo",
+      "duracion": 3.06,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cinco",
+      "hipotesis": "suco",
+      "duracion": 2.61,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "dos",
+      "hipotesis": "goe",
+      "duracion": 2.51,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cuatro",
+      "hipotesis": "cadro",
+      "duracion": 2.92,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cero",
+      "hipotesis": "sero",
+      "duracion": 3.13,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "ocho",
+      "hipotesis": "hocho",
+      "duracion": 2.44,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "uno",
+      "hipotesis": "uno",
+      "duracion": 2.87,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "dos",
+      "hipotesis": "dos",
+      "duracion": 3.16,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "uno",
+      "hipotesis": "uno",
+      "duracion": 2.65,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cinco",
+      "hipotesis": "sinfo",
+      "duracion": 2.39,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "ocho",
+      "hipotesis": "hocho",
+      "duracion": 2.17,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "no",
+      "hipotesis": "no",
+      "duracion": 2.2,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "nueve",
+      "hipotesis": "nuere",
+      "duracion": 1.69,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "dos",
+      "hipotesis": "tods",
+      "duracion": 2.8,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "uno",
+      "hipotesis": "hono uno",
+      "duracion": 4.72,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "dos",
+      "hipotesis": "dos",
+      "duracion": 3.97,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cuatro",
+      "hipotesis": "cuaro",
+      "duracion": 3.09,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "siete",
+      "hipotesis": "siete",
+      "duracion": 3.18,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "uno",
+      "hipotesis": "on",
+      "duracion": 2.2,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cinco",
+      "hipotesis": "siko",
+      "duracion": 3.04,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "sí",
+      "hipotesis": "s",
+      "duracion": 1.96,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cinco",
+      "hipotesis": "singo",
+      "duracion": 4.31,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "tres",
+      "hipotesis": "tres",
+      "duracion": 3.4,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cinco",
+      "hipotesis": "tero co",
+      "duracion": 2.56,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "seis",
+      "hipotesis": "seis",
+      "duracion": 3.06,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cuatro",
+      "hipotesis": "cwo atrú",
+      "duracion": 1.91,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "uno",
+      "hipotesis": "ulo",
+      "duracion": 2.34,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cuatro",
+      "hipotesis": "cuatro",
+      "duracion": 2.25,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "seis",
+      "hipotesis": "seig",
+      "duracion": 5.75,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "no",
+      "hipotesis": "no",
+      "duracion": 3.01,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "dos",
+      "hipotesis": "dos",
+      "duracion": 2.17,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "uno",
+      "hipotesis": "uno",
+      "duracion": 2.46,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "ocho",
+      "hipotesis": "og",
+      "duracion": 2.22,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "uno",
+      "hipotesis": "eno",
+      "duracion": 2.58,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "siete",
+      "hipotesis": "siete",
+      "duracion": 2.13,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cinco",
+      "hipotesis": "sinco",
+      "duracion": 2.05,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "no",
+      "hipotesis": "no",
+      "duracion": 2.65,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "seis",
+      "hipotesis": "sei",
+      "duracion": 2.37,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cuatro",
+      "hipotesis": "cuatro",
+      "duracion": 2.27,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cinco",
+      "hipotesis": "snko",
+      "duracion": 2.46,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "siete",
+      "hipotesis": "sieti",
+      "duracion": 3.16,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "ocho",
+      "hipotesis": "ocho",
+      "duracion": 2.68,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "nueve",
+      "hipotesis": "nueve",
+      "duracion": 2.58,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "no",
+      "hipotesis": "no",
+      "duracion": 2.1,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cero",
+      "hipotesis": "sero",
+      "duracion": 2.05,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "nueve",
+      "hipotesis": "no ede",
+      "duracion": 2.8,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "uno",
+      "hipotesis": "uno",
+      "duracion": 2.25,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "no",
+      "hipotesis": "no",
+      "duracion": 2.53,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "no",
+      "hipotesis": "no",
+      "duracion": 2.01,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "seis",
+      "hipotesis": "seis",
+      "duracion": 2.05,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "sí",
+      "hipotesis": "ti",
+      "duracion": 1.74,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "ocho",
+      "hipotesis": "ocho",
+      "duracion": 2.46,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "uno",
+      "hipotesis": "uno",
+      "duracion": 2.58,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cero",
+      "hipotesis": "sero",
+      "duracion": 2.8,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "nueve",
+      "hipotesis": "nobe",
+      "duracion": 2.77,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "uno",
+      "hipotesis": "uno",
+      "duracion": 3.88,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "nueve",
+      "hipotesis": "nube",
+      "duracion": 2.1,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "no",
+      "hipotesis": "nor",
+      "duracion": 4.29,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "uno",
+      "hipotesis": "un or",
+      "duracion": 3.01,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "seis",
+      "hipotesis": "seis",
+      "duracion": 2.1,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "uno",
+      "hipotesis": "buno",
+      "duracion": 1.74,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "seis",
+      "hipotesis": "sais",
+      "duracion": 1.84,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "dos",
+      "hipotesis": "dos",
+      "duracion": 2.82,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "nueve",
+      "hipotesis": "no eve",
+      "duracion": 2.22,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cinco",
+      "hipotesis": "singo",
+      "duracion": 2.29,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "seis",
+      "hipotesis": "se",
+      "duracion": 4.26,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "sí",
+      "hipotesis": "se",
+      "duracion": 4.02,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "nueve",
+      "hipotesis": "noeve",
+      "duracion": 2.99,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "seis",
+      "hipotesis": "ses",
+      "duracion": 2.46,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "seis",
+      "hipotesis": "seis",
+      "duracion": 2.53,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "seis",
+      "hipotesis": "seis",
+      "duracion": 2.41,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "siete",
+      "hipotesis": "siete",
+      "duracion": 3.06,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "uno",
+      "hipotesis": "ulo",
+      "duracion": 2.01,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "no",
+      "hipotesis": "mno",
+      "duracion": 2.32,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "sí",
+      "hipotesis": "sé",
+      "duracion": 2.39,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "uno",
+      "hipotesis": "olo",
+      "duracion": 2.22,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "tres",
+      "hipotesis": "tres",
+      "duracion": 3.16,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "nueve",
+      "hipotesis": "noede",
+      "duracion": 1.67,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "sí",
+      "hipotesis": "si",
+      "duracion": 1.69,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "sí",
+      "hipotesis": "sik",
+      "duracion": 2.25,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "seis",
+      "hipotesis": "sis",
+      "duracion": 2.29,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cuatro",
+      "hipotesis": "wuatro",
+      "duracion": 6.57,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "no",
+      "hipotesis": "no",
+      "duracion": 2.53,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cero",
+      "hipotesis": "cero",
+      "duracion": 5.25,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "siete",
+      "hipotesis": "siete",
+      "duracion": 4.5,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "no",
+      "hipotesis": "no",
+      "duracion": 2.56,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cinco",
+      "hipotesis": "sinco",
+      "duracion": 2.2,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cero",
+      "hipotesis": "fero",
+      "duracion": 2.85,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "siete",
+      "hipotesis": "siati",
+      "duracion": 5.15,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "siete",
+      "hipotesis": "siepe",
+      "duracion": 2.25,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "no",
+      "hipotesis": "no",
+      "duracion": 1.96,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "nueve",
+      "hipotesis": "no eve",
+      "duracion": 1.98,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cero",
+      "hipotesis": "saro",
+      "duracion": 3.69,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cero",
+      "hipotesis": "cero",
+      "duracion": 3.09,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cero",
+      "hipotesis": "cero",
+      "duracion": 2.05,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cuatro",
+      "hipotesis": "watho",
+      "duracion": 1.84,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "siete",
+      "hipotesis": "siuete",
+      "duracion": 2.41,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "seis",
+      "hipotesis": "seis",
+      "duracion": 2.03,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cero",
+      "hipotesis": "sero",
+      "duracion": 2.7,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "tres",
+      "hipotesis": "teres",
+      "duracion": 3.57,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "tres",
+      "hipotesis": "pres",
+      "duracion": 1.79,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cuatro",
+      "hipotesis": "po cuatro",
+      "duracion": 1.74,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cinco",
+      "hipotesis": "shunco",
+      "duracion": 2.99,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "seis",
+      "hipotesis": "seis",
+      "duracion": 2.51,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "sí",
+      "hipotesis": "si",
+      "duracion": 3.71,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "sí",
+      "hipotesis": "si",
+      "duracion": 2.13,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "uno",
+      "hipotesis": "uno",
+      "duracion": 2.53,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "uno",
+      "hipotesis": "bolo ra gí",
+      "duracion": 5.56,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "uno",
+      "hipotesis": "uno",
+      "duracion": 5.32,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "no",
+      "hipotesis": "no",
+      "duracion": 2.2,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "no",
+      "hipotesis": "no",
+      "duracion": 2.92,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "sí",
+      "hipotesis": "shin",
+      "duracion": 2.27,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "seis",
+      "hipotesis": "feis",
+      "duracion": 2.63,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "uno",
+      "hipotesis": "cona",
+      "duracion": 1.69,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "nueve",
+      "hipotesis": "nueve",
+      "duracion": 1.98,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "no",
+      "hipotesis": "no",
+      "duracion": 2.87,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "no",
+      "hipotesis": "lo",
+      "duracion": 3.18,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "sí",
+      "hipotesis": "si",
+      "duracion": 2.56,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "siete",
+      "hipotesis": "sí te",
+      "duracion": 2.63,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cuatro",
+      "hipotesis": "cuatro",
+      "duracion": 2.99,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "nueve",
+      "hipotesis": "noeve",
+      "duracion": 2.39,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "tres",
+      "hipotesis": "trens",
+      "duracion": 2.37,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "seis",
+      "hipotesis": "has",
+      "duracion": 2.49,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "tres",
+      "hipotesis": "cres",
+      "duracion": 2.29,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "tres",
+      "hipotesis": "tres",
+      "duracion": 3.21,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "nueve",
+      "hipotesis": "noe",
+      "duracion": 2.63,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "siete",
+      "hipotesis": "siete",
+      "duracion": 2.34,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "seis",
+      "hipotesis": "hess",
+      "duracion": 4.02,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "dos",
+      "hipotesis": "dos",
+      "duracion": 2.22,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "tres",
+      "hipotesis": "tres",
+      "duracion": 1.98,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cinco",
+      "hipotesis": "sinco",
+      "duracion": 3.33,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cero",
+      "hipotesis": "se ero",
+      "duracion": 1.86,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cinco",
+      "hipotesis": "senpo",
+      "duracion": 3.04,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "ocho",
+      "hipotesis": "ocho",
+      "duracion": 2.01,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "siete",
+      "hipotesis": "siete",
+      "duracion": 1.96,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cuatro",
+      "hipotesis": "coatro",
+      "duracion": 2.53,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "no",
+      "hipotesis": "no",
+      "duracion": 1.81,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "dos",
+      "hipotesis": "dos",
+      "duracion": 2.63,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "tres",
+      "hipotesis": "tres",
+      "duracion": 4.55,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "seis",
+      "hipotesis": "seis",
+      "duracion": 3.37,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "seis",
+      "hipotesis": "seis",
+      "duracion": 3.83,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "tres",
+      "hipotesis": "eresadro",
+      "duracion": 2.15,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "tres",
+      "hipotesis": "tres",
+      "duracion": 6.35,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "tres",
+      "hipotesis": "pre",
+      "duracion": 2.73,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "dos",
+      "hipotesis": "nos",
+      "duracion": 1.81,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cero",
+      "hipotesis": "sero",
+      "duracion": 2.73,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "nueve",
+      "hipotesis": "nueve",
+      "duracion": 4.0,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "no",
+      "hipotesis": "no",
+      "duracion": 2.39,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "seis",
+      "hipotesis": "séis",
+      "duracion": 1.98,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "nueve",
+      "hipotesis": "noeve",
+      "duracion": 3.54,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cero",
+      "hipotesis": "sero",
+      "duracion": 5.41,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cuatro",
+      "hipotesis": "cuatro",
+      "duracion": 1.98,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "no",
+      "hipotesis": "no",
+      "duracion": 1.91,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cero",
+      "hipotesis": "selo",
+      "duracion": 2.77,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "tres",
+      "hipotesis": "trees",
+      "duracion": 2.34,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cuatro",
+      "hipotesis": "cuatro",
+      "duracion": 2.51,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "tres",
+      "hipotesis": "tras",
+      "duracion": 3.21,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "uno",
+      "hipotesis": "ola",
+      "duracion": 2.7,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "tres",
+      "hipotesis": "tres",
+      "duracion": 2.7,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "tres",
+      "hipotesis": "tres",
+      "duracion": 3.09,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "nueve",
+      "hipotesis": "buebe",
+      "duracion": 4.21,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cinco",
+      "hipotesis": "cingo",
+      "duracion": 3.04,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "no",
+      "hipotesis": "no",
+      "duracion": 2.63,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "sí",
+      "hipotesis": "se",
+      "duracion": 3.01,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "sí",
+      "hipotesis": "s",
+      "duracion": 2.51,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "nueve",
+      "hipotesis": "nueve",
+      "duracion": 2.32,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cero",
+      "hipotesis": "cero",
+      "duracion": 2.49,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "tres",
+      "hipotesis": "rees",
+      "duracion": 1.84,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "ocho",
+      "hipotesis": "och",
+      "duracion": 2.56,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "sí",
+      "hipotesis": "si",
+      "duracion": 2.97,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "seis",
+      "hipotesis": "seis",
+      "duracion": 2.56,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "tres",
+      "hipotesis": "tre es",
+      "duracion": 2.82,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "tres",
+      "hipotesis": "tres",
+      "duracion": 2.22,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "nueve",
+      "hipotesis": "nue",
+      "duracion": 2.68,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cinco",
+      "hipotesis": "fingo",
+      "duracion": 2.65,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "ocho",
+      "hipotesis": "acho",
+      "duracion": 1.86,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "seis",
+      "hipotesis": "seis",
+      "duracion": 2.53,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cuatro",
+      "hipotesis": "cuatro",
+      "duracion": 2.03,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cuatro",
+      "hipotesis": "cuatro",
+      "duracion": 2.8,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "siete",
+      "hipotesis": "obiente",
+      "duracion": 2.25,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "seis",
+      "hipotesis": "sais",
+      "duracion": 2.51,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cero",
+      "hipotesis": "fero",
+      "duracion": 3.61,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "tres",
+      "hipotesis": "teresa",
+      "duracion": 3.06,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "seis",
+      "hipotesis": "ses",
+      "duracion": 2.29,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "dos",
+      "hipotesis": "dos",
+      "duracion": 3.01,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "ocho",
+      "hipotesis": "ocho",
+      "duracion": 2.05,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cuatro",
+      "hipotesis": "oatro",
+      "duracion": 3.33,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "ocho",
+      "hipotesis": "ocho",
+      "duracion": 2.41,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "nueve",
+      "hipotesis": "noeve",
+      "duracion": 2.44,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "sí",
+      "hipotesis": "s",
+      "duracion": 3.3,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "uno",
+      "hipotesis": "uno",
+      "duracion": 1.89,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "ocho",
+      "hipotesis": "ocho",
+      "duracion": 2.2,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cinco",
+      "hipotesis": "sin go",
+      "duracion": 2.1,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "dos",
+      "hipotesis": "dos",
+      "duracion": 2.7,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "nueve",
+      "hipotesis": "mueve",
+      "duracion": 3.16,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "siete",
+      "hipotesis": "siete",
+      "duracion": 2.49,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cinco",
+      "hipotesis": "sinco",
+      "duracion": 3.61,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cero",
+      "hipotesis": "sero",
+      "duracion": 2.77,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cinco",
+      "hipotesis": "sinco",
+      "duracion": 3.06,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "seis",
+      "hipotesis": "seis",
+      "duracion": 2.49,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "ocho",
+      "hipotesis": "orsho",
+      "duracion": 1.96,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cinco",
+      "hipotesis": "shincon",
+      "duracion": 3.33,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "no",
+      "hipotesis": "no",
+      "duracion": 1.81,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "seis",
+      "hipotesis": "sis",
+      "duracion": 4.67,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "dos",
+      "hipotesis": "dos",
+      "duracion": 2.58,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "nueve",
+      "hipotesis": "nueve",
+      "duracion": 2.2,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "no",
+      "hipotesis": "no",
+      "duracion": 3.66,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "uno",
+      "hipotesis": "ono",
+      "duracion": 3.06,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cinco",
+      "hipotesis": "trinco",
+      "duracion": 2.2,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "dos",
+      "hipotesis": "dos",
+      "duracion": 2.05,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "siete",
+      "hipotesis": "siate",
+      "duracion": 2.49,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "dos",
+      "hipotesis": "doss",
+      "duracion": 2.92,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "siete",
+      "hipotesis": "basía teg",
+      "duracion": 3.61,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "no",
+      "hipotesis": "no",
+      "duracion": 2.65,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "no",
+      "hipotesis": "no",
+      "duracion": 2.37,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cinco",
+      "hipotesis": "cinco",
+      "duracion": 3.16,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "no",
+      "hipotesis": "no",
+      "duracion": 2.56,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "nueve",
+      "hipotesis": "no heb",
+      "duracion": 2.41,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "sí",
+      "hipotesis": "fe n",
+      "duracion": 2.37,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "sí",
+      "hipotesis": "si",
+      "duracion": 2.56,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "dos",
+      "hipotesis": "dos",
+      "duracion": 2.51,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "dos",
+      "hipotesis": "dos",
+      "duracion": 2.13,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cuatro",
+      "hipotesis": "cuatro",
+      "duracion": 2.58,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "no",
+      "hipotesis": "na",
+      "duracion": 2.22,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cero",
+      "hipotesis": "sero",
+      "duracion": 2.13,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "sí",
+      "hipotesis": "sic",
+      "duracion": 2.03,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "tres",
+      "hipotesis": "press",
+      "duracion": 3.66,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "dos",
+      "hipotesis": "doss",
+      "duracion": 3.45,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "tres",
+      "hipotesis": "s",
+      "duracion": 3.18,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "seis",
+      "hipotesis": "seis",
+      "duracion": 3.16,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "nueve",
+      "hipotesis": "wueve",
+      "duracion": 2.27,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "no",
+      "hipotesis": "no",
+      "duracion": 1.67,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cinco",
+      "hipotesis": "cinco",
+      "duracion": 2.37,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "sí",
+      "hipotesis": "se",
+      "duracion": 3.85,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "seis",
+      "hipotesis": "eis",
+      "duracion": 3.04,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "uno",
+      "hipotesis": "pojo l aan",
+      "duracion": 1.93,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cero",
+      "hipotesis": "cro",
+      "duracion": 5.1,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "uno",
+      "hipotesis": "altuo no",
+      "duracion": 3.23,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "uno",
+      "hipotesis": "eno",
+      "duracion": 6.04,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cero",
+      "hipotesis": "cero",
+      "duracion": 1.89,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "ocho",
+      "hipotesis": "oho",
+      "duracion": 2.51,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "sí",
+      "hipotesis": "si",
+      "duracion": 1.91,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "ocho",
+      "hipotesis": "focho",
+      "duracion": 6.04,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "no",
+      "hipotesis": "no",
+      "duracion": 2.87,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "ocho",
+      "hipotesis": "hocho",
+      "duracion": 2.61,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cuatro",
+      "hipotesis": "cuatro",
+      "duracion": 2.7,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cinco",
+      "hipotesis": "genco",
+      "duracion": 2.73,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "sí",
+      "hipotesis": "si",
+      "duracion": 3.71,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "sí",
+      "hipotesis": "s",
+      "duracion": 2.37,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "tres",
+      "hipotesis": "tres",
+      "duracion": 2.94,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "seis",
+      "hipotesis": "séis",
+      "duracion": 3.47,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "dos",
+      "hipotesis": "dos",
+      "duracion": 2.03,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cinco",
+      "hipotesis": "finko",
+      "duracion": 3.18,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "sí",
+      "hipotesis": "s",
+      "duracion": 3.01,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "dos",
+      "hipotesis": "dos",
+      "duracion": 2.17,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cuatro",
+      "hipotesis": "fuetro",
+      "duracion": 2.01,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "nueve",
+      "hipotesis": "no e ves",
+      "duracion": 2.29,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "uno",
+      "hipotesis": "uno",
+      "duracion": 3.01,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "ocho",
+      "hipotesis": "u hocho u cce camutaro",
+      "duracion": 5.73,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "siete",
+      "hipotesis": "fit",
+      "duracion": 2.46,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cuatro",
+      "hipotesis": "cuatro",
+      "duracion": 4.0,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "dos",
+      "hipotesis": "dors",
+      "duracion": 3.09,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "dos",
+      "hipotesis": "dos p",
+      "duracion": 1.79,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "nueve",
+      "hipotesis": "nueve",
+      "duracion": 2.68,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "dos",
+      "hipotesis": "dos",
+      "duracion": 2.32,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "ocho",
+      "hipotesis": "ocho",
+      "duracion": 2.49,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cuatro",
+      "hipotesis": "cmo atro",
+      "duracion": 2.56,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cuatro",
+      "hipotesis": "cuatro",
+      "duracion": 2.97,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "tres",
+      "hipotesis": "treess",
+      "duracion": 2.49,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "dos",
+      "hipotesis": "dos",
+      "duracion": 3.71,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "uno",
+      "hipotesis": "uno",
+      "duracion": 3.3,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "siete",
+      "hipotesis": "siete",
+      "duracion": 3.3,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "no",
+      "hipotesis": "no",
+      "duracion": 2.27,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "sí",
+      "hipotesis": "la depcena",
+      "duracion": 2.13,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "seis",
+      "hipotesis": "seis",
+      "duracion": 1.93,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "nueve",
+      "hipotesis": "nueve",
+      "duracion": 2.44,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cuatro",
+      "hipotesis": "cuatro",
+      "duracion": 1.72,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "seis",
+      "hipotesis": "sis",
+      "duracion": 3.25,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "dos",
+      "hipotesis": "los",
+      "duracion": 3.33,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "dos",
+      "hipotesis": "dos",
+      "duracion": 4.29,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cero",
+      "hipotesis": "cero",
+      "duracion": 2.34,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "sí",
+      "hipotesis": "se",
+      "duracion": 2.44,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cero",
+      "hipotesis": "seero",
+      "duracion": 2.58,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "no",
+      "hipotesis": "no",
+      "duracion": 2.22,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "siete",
+      "hipotesis": "siet",
+      "duracion": 3.85,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "nueve",
+      "hipotesis": "mueve",
+      "duracion": 2.85,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "uno",
+      "hipotesis": "uno",
+      "duracion": 4.14,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cuatro",
+      "hipotesis": "wuater",
+      "duracion": 3.18,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "dos",
+      "hipotesis": "dos",
+      "duracion": 1.91,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "siete",
+      "hipotesis": "siobe",
+      "duracion": 2.39,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cero",
+      "hipotesis": "sero",
+      "duracion": 2.49,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "uno",
+      "hipotesis": "unro",
+      "duracion": 3.47,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "ocho",
+      "hipotesis": "ho cho",
+      "duracion": 2.22,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "uno",
+      "hipotesis": "ludo",
+      "duracion": 2.05,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "tres",
+      "hipotesis": "pre",
+      "duracion": 2.61,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "sí",
+      "hipotesis": "s",
+      "duracion": 4.07,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "no",
+      "hipotesis": "no",
+      "duracion": 2.7,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "sí",
+      "hipotesis": "sie",
+      "duracion": 2.51,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "ocho",
+      "hipotesis": "hoyo",
+      "duracion": 5.05,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "tres",
+      "hipotesis": "tres",
+      "duracion": 2.97,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "uno",
+      "hipotesis": "uno",
+      "duracion": 2.39,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "no",
+      "hipotesis": "no",
+      "duracion": 1.79,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cero",
+      "hipotesis": "sero",
+      "duracion": 2.46,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "dos",
+      "hipotesis": "dos",
+      "duracion": 2.15,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "uno",
+      "hipotesis": "uno",
+      "duracion": 2.32,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "sí",
+      "hipotesis": "se",
+      "duracion": 2.85,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "sí",
+      "hipotesis": "she",
+      "duracion": 2.25,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "dos",
+      "hipotesis": "dos",
+      "duracion": 2.29,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "uno",
+      "hipotesis": "ono",
+      "duracion": 2.85,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "tres",
+      "hipotesis": "tres",
+      "duracion": 2.29,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "siete",
+      "hipotesis": "siete",
+      "duracion": 2.41,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "seis",
+      "hipotesis": "séis",
+      "duracion": 2.94,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "no",
+      "hipotesis": "no",
+      "duracion": 2.65,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "ocho",
+      "hipotesis": "ocho",
+      "duracion": 2.27,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "sí",
+      "hipotesis": "he",
+      "duracion": 2.53,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "dos",
+      "hipotesis": "dos",
+      "duracion": 2.22,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "ocho",
+      "hipotesis": "ocho",
+      "duracion": 1.96,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "seis",
+      "hipotesis": "sais",
+      "duracion": 2.58,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "siete",
+      "hipotesis": "siete",
+      "duracion": 4.26,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cero",
+      "hipotesis": "te",
+      "duracion": 2.22,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "tres",
+      "hipotesis": "ress",
+      "duracion": 3.25,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "siete",
+      "hipotesis": "site",
+      "duracion": 3.78,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "ocho",
+      "hipotesis": "ocho",
+      "duracion": 2.37,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "siete",
+      "hipotesis": "siete",
+      "duracion": 3.01,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cuatro",
+      "hipotesis": "catr",
+      "duracion": 2.65,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "ocho",
+      "hipotesis": "ho so",
+      "duracion": 2.2,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "seis",
+      "hipotesis": "feis",
+      "duracion": 2.92,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "no",
+      "hipotesis": "no",
+      "duracion": 3.16,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "nueve",
+      "hipotesis": "nuebe",
+      "duracion": 3.04,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "tres",
+      "hipotesis": "cres",
+      "duracion": 2.85,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cero",
+      "hipotesis": "sero",
+      "duracion": 2.1,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "tres",
+      "hipotesis": "tres",
+      "duracion": 3.25,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "sí",
+      "hipotesis": "se",
+      "duracion": 2.1,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cuatro",
+      "hipotesis": "cuatro",
+      "duracion": 2.27,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "ocho",
+      "hipotesis": "hocho",
+      "duracion": 2.41,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "siete",
+      "hipotesis": "ede",
+      "duracion": 5.61,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "uno",
+      "hipotesis": "huno",
+      "duracion": 2.82,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "sí",
+      "hipotesis": "hin",
+      "duracion": 2.15,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cero",
+      "hipotesis": "fero",
+      "duracion": 3.64,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "seis",
+      "hipotesis": "sis",
+      "duracion": 2.58,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "seis",
+      "hipotesis": "seis",
+      "duracion": 2.56,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "dos",
+      "hipotesis": "dos",
+      "duracion": 2.99,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "tres",
+      "hipotesis": "tres",
+      "duracion": 2.32,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "siete",
+      "hipotesis": "siete",
+      "duracion": 2.7,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "no",
+      "hipotesis": "no",
+      "duracion": 3.52,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cero",
+      "hipotesis": "sero",
+      "duracion": 3.35,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "uno",
+      "hipotesis": "uno",
+      "duracion": 6.52,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "seis",
+      "hipotesis": "ses",
+      "duracion": 4.09,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "dos",
+      "hipotesis": "ba",
+      "duracion": 2.29,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "dos",
+      "hipotesis": "dos",
+      "duracion": 2.65,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "uno",
+      "hipotesis": "wulog",
+      "duracion": 2.27,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "sí",
+      "hipotesis": "si",
+      "duracion": 2.73,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "sí",
+      "hipotesis": "sh",
+      "duracion": 3.4,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "uno",
+      "hipotesis": "puno",
+      "duracion": 1.67,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "siete",
+      "hipotesis": "sida",
+      "duracion": 1.74,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "sí",
+      "hipotesis": "si",
+      "duracion": 2.41,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "nueve",
+      "hipotesis": "nuer",
+      "duracion": 4.02,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "uno",
+      "hipotesis": "unao",
+      "duracion": 1.5,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "ocho",
+      "hipotesis": "ocho",
+      "duracion": 3.37,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "no",
+      "hipotesis": "no",
+      "duracion": 2.27,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cuatro",
+      "hipotesis": "cuatro",
+      "duracion": 3.04,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "no",
+      "hipotesis": "no",
+      "duracion": 2.37,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "seis",
+      "hipotesis": "sas",
+      "duracion": 1.96,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "dos",
+      "hipotesis": "dos",
+      "duracion": 2.82,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cuatro",
+      "hipotesis": "cuatro",
+      "duracion": 2.32,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "uno",
+      "hipotesis": "buno",
+      "duracion": 3.18,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "ocho",
+      "hipotesis": "on",
+      "duracion": 4.41,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "dos",
+      "hipotesis": "dos",
+      "duracion": 1.84,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "ocho",
+      "hipotesis": "o cho",
+      "duracion": 2.65,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "seis",
+      "hipotesis": "ses",
+      "duracion": 2.77,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cinco",
+      "hipotesis": "sinco",
+      "duracion": 2.63,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "ocho",
+      "hipotesis": "ocho",
+      "duracion": 1.81,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "dos",
+      "hipotesis": "dos",
+      "duracion": 2.01,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cinco",
+      "hipotesis": "singo",
+      "duracion": 2.22,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "siete",
+      "hipotesis": "sete",
+      "duracion": 1.72,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "seis",
+      "hipotesis": "flis",
+      "duracion": 3.35,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "no",
+      "hipotesis": "no",
+      "duracion": 2.15,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cero",
+      "hipotesis": "seo",
+      "duracion": 2.82,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cinco",
+      "hipotesis": "pin ko",
+      "duracion": 4.14,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "nueve",
+      "hipotesis": "no ele",
+      "duracion": 2.15,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "no",
+      "hipotesis": "nok",
+      "duracion": 2.41,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "sí",
+      "hipotesis": "s",
+      "duracion": 2.44,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "uno",
+      "hipotesis": "uno ia",
+      "duracion": 2.01,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "nueve",
+      "hipotesis": "ne p",
+      "duracion": 1.77,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "seis",
+      "hipotesis": "sis",
+      "duracion": 2.41,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "tres",
+      "hipotesis": "tres",
+      "duracion": 2.22,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "uno",
+      "hipotesis": "buna",
+      "duracion": 2.7,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "nueve",
+      "hipotesis": "nueve",
+      "duracion": 2.99,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "sí",
+      "hipotesis": "si",
+      "duracion": 2.03,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "seis",
+      "hipotesis": "seis",
+      "duracion": 2.53,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "ocho",
+      "hipotesis": "o so",
+      "duracion": 2.51,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "tres",
+      "hipotesis": "tres",
+      "duracion": 1.67,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "tres",
+      "hipotesis": "pres",
+      "duracion": 2.7,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cinco",
+      "hipotesis": "finko",
+      "duracion": 3.3,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "no",
+      "hipotesis": "no",
+      "duracion": 2.22,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cuatro",
+      "hipotesis": "woatro",
+      "duracion": 2.99,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cinco",
+      "hipotesis": "sen co",
+      "duracion": 2.87,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "nueve",
+      "hipotesis": "nube",
+      "duracion": 2.73,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "seis",
+      "hipotesis": "seis",
+      "duracion": 2.58,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "no",
+      "hipotesis": "no",
+      "duracion": 3.04,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cero",
+      "hipotesis": "ser",
+      "duracion": 2.29,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cuatro",
+      "hipotesis": "cuatro",
+      "duracion": 4.5,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "siete",
+      "hipotesis": "sepe",
+      "duracion": 2.56,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "ocho",
+      "hipotesis": "ocho",
+      "duracion": 3.66,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "uno",
+      "hipotesis": "uno",
+      "duracion": 2.8,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "seis",
+      "hipotesis": "se",
+      "duracion": 2.7,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "no",
+      "hipotesis": "no",
+      "duracion": 2.49,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "no",
+      "hipotesis": "no",
+      "duracion": 2.39,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "seis",
+      "hipotesis": "ses",
+      "duracion": 1.45,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "nueve",
+      "hipotesis": "no have",
+      "duracion": 2.34,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cero",
+      "hipotesis": "cero",
+      "duracion": 1.91,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "sí",
+      "hipotesis": "se",
+      "duracion": 2.1,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "seis",
+      "hipotesis": "ses",
+      "duracion": 2.15,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "no",
+      "hipotesis": "no",
+      "duracion": 2.87,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "nueve",
+      "hipotesis": "no he ve",
+      "duracion": 2.51,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "seis",
+      "hipotesis": "seis",
+      "duracion": 2.61,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "sí",
+      "hipotesis": "se",
+      "duracion": 1.77,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "uno",
+      "hipotesis": "olo",
+      "duracion": 1.74,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "tres",
+      "hipotesis": "teres",
+      "duracion": 2.34,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "ocho",
+      "hipotesis": "ohochoacho",
+      "duracion": 7.79,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "sí",
+      "hipotesis": "se",
+      "duracion": 2.27,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "no",
+      "hipotesis": "no",
+      "duracion": 3.54,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "nueve",
+      "hipotesis": "no ed",
+      "duracion": 3.01,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "uno",
+      "hipotesis": "ono",
+      "duracion": 2.22,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "no",
+      "hipotesis": "no",
+      "duracion": 4.09,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "seis",
+      "hipotesis": "seis",
+      "duracion": 2.68,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "dos",
+      "hipotesis": "dos",
+      "duracion": 2.46,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "seis",
+      "hipotesis": "se",
+      "duracion": 2.85,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cinco",
+      "hipotesis": "singo",
+      "duracion": 4.5,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "dos",
+      "hipotesis": "dos",
+      "duracion": 2.56,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cero",
+      "hipotesis": "cer",
+      "duracion": 2.41,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "uno",
+      "hipotesis": "uno",
+      "duracion": 2.82,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "uno",
+      "hipotesis": "uno",
+      "duracion": 2.68,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "nueve",
+      "hipotesis": "noheve",
+      "duracion": 2.56,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "uno",
+      "hipotesis": "uno",
+      "duracion": 2.39,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cinco",
+      "hipotesis": "cinco",
+      "duracion": 2.53,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "no",
+      "hipotesis": "no",
+      "duracion": 3.97,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "no",
+      "hipotesis": "mo",
+      "duracion": 7.26,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "no",
+      "hipotesis": "no",
+      "duracion": 2.32,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "tres",
+      "hipotesis": "gredci",
+      "duracion": 3.33,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "seis",
+      "hipotesis": "sies",
+      "duracion": 1.67,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cero",
+      "hipotesis": "cero",
+      "duracion": 2.61,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "tres",
+      "hipotesis": "tres",
+      "duracion": 4.69,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "sí",
+      "hipotesis": "sig",
+      "duracion": 2.37,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cero",
+      "hipotesis": "sero",
+      "duracion": 2.01,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "no",
+      "hipotesis": "no",
+      "duracion": 1.84,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "dos",
+      "hipotesis": "dos",
+      "duracion": 3.93,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "uno",
+      "hipotesis": "ona",
+      "duracion": 3.52,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "uno",
+      "hipotesis": "uno",
+      "duracion": 2.7,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "nueve",
+      "hipotesis": "noe de",
+      "duracion": 2.73,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cinco",
+      "hipotesis": "sin ko",
+      "duracion": 2.17,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "ocho",
+      "hipotesis": "borso",
+      "duracion": 6.61,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cuatro",
+      "hipotesis": "coatro",
+      "duracion": 3.11,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "tres",
+      "hipotesis": "tress",
+      "duracion": 2.97,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "nueve",
+      "hipotesis": "noep",
+      "duracion": 2.25,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "dos",
+      "hipotesis": "dos",
+      "duracion": 5.73,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "seis",
+      "hipotesis": "ses",
+      "duracion": 2.65,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "dos",
+      "hipotesis": "dos",
+      "duracion": 1.96,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cinco",
+      "hipotesis": "inco",
+      "duracion": 3.01,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "ocho",
+      "hipotesis": "bocho",
+      "duracion": 2.85,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "nueve",
+      "hipotesis": "no eve",
+      "duracion": 2.49,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "nueve",
+      "hipotesis": "noeve",
+      "duracion": 3.04,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cinco",
+      "hipotesis": "cinco",
+      "duracion": 2.8,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "nueve",
+      "hipotesis": "noabe",
+      "duracion": 2.82,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cero",
+      "hipotesis": "sero",
+      "duracion": 2.89,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "siete",
+      "hipotesis": "siete",
+      "duracion": 2.7,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "tres",
+      "hipotesis": "trees",
+      "duracion": 2.29,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "nueve",
+      "hipotesis": "nove",
+      "duracion": 2.44,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cinco",
+      "hipotesis": "sinko",
+      "duracion": 5.85,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "dos",
+      "hipotesis": "dos",
+      "duracion": 1.74,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "ocho",
+      "hipotesis": "o cho",
+      "duracion": 2.37,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cuatro",
+      "hipotesis": "cuatro",
+      "duracion": 3.95,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "seis",
+      "hipotesis": "ses",
+      "duracion": 5.25,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cinco",
+      "hipotesis": "singocomo",
+      "duracion": 1.86,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "nueve",
+      "hipotesis": "noeb",
+      "duracion": 3.28,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "tres",
+      "hipotesis": "las",
+      "duracion": 2.08,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cero",
+      "hipotesis": "sero",
+      "duracion": 2.99,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "tres",
+      "hipotesis": "pres",
+      "duracion": 2.65,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "uno",
+      "hipotesis": "huno",
+      "duracion": 2.13,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "no",
+      "hipotesis": "no",
+      "duracion": 4.05,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "sí",
+      "hipotesis": "si",
+      "duracion": 2.05,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "seis",
+      "hipotesis": "seis",
+      "duracion": 2.34,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cuatro",
+      "hipotesis": "wa tro",
+      "duracion": 3.37,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "no",
+      "hipotesis": "no",
+      "duracion": 3.04,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "sí",
+      "hipotesis": "si",
+      "duracion": 4.93,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "uno",
+      "hipotesis": "uno",
+      "duracion": 2.61,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "tres",
+      "hipotesis": "preis",
+      "duracion": 2.13,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "seis",
+      "hipotesis": "sis",
+      "duracion": 2.65,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "sí",
+      "hipotesis": "si",
+      "duracion": 3.23,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "nueve",
+      "hipotesis": "mueve",
+      "duracion": 2.58,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "uno",
+      "hipotesis": "unoh",
+      "duracion": 2.15,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "no",
+      "hipotesis": "no",
+      "duracion": 1.93,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "sí",
+      "hipotesis": "shi",
+      "duracion": 4.05,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "nueve",
+      "hipotesis": "no eb",
+      "duracion": 2.89,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cero",
+      "hipotesis": "seo",
+      "duracion": 2.65,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "no",
+      "hipotesis": "now",
+      "duracion": 2.58,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "sí",
+      "hipotesis": "se f",
+      "duracion": 2.51,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "dos",
+      "hipotesis": "los",
+      "duracion": 2.46,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "sí",
+      "hipotesis": "si",
+      "duracion": 3.01,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "ocho",
+      "hipotesis": "worcho",
+      "duracion": 2.58,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "sí",
+      "hipotesis": "se",
+      "duracion": 2.05,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "dos",
+      "hipotesis": "dos",
+      "duracion": 2.82,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "no",
+      "hipotesis": "no",
+      "duracion": 3.18,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "ocho",
+      "hipotesis": "och",
+      "duracion": 2.2,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "dos",
+      "hipotesis": "tos",
+      "duracion": 2.29,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cinco",
+      "hipotesis": "cinco",
+      "duracion": 2.05,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "seis",
+      "hipotesis": "te",
+      "duracion": 3.18,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    }
+  ]
+}

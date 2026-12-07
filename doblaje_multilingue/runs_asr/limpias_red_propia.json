@@ -1,0 +1,3921 @@
+{
+  "metrics": {
+    "wer": 0.2659729448491155,
+    "cer": 0.11239203000791494,
+    "loss": 0.504135271744748,
+    "desglose": {
+      "acento": {
+        "desconocido": {
+          "grabaciones": 478,
+          "wer": 0.2659729448491155,
+          "cer": 0.11239203000791494
+        }
+      },
+      "ambiente": {
+        "desconocido": {
+          "grabaciones": 478,
+          "wer": 0.2659729448491155,
+          "cer": 0.11239203000791494
+        }
+      },
+      "microfono": {
+        "desconocido": {
+          "grabaciones": 478,
+          "wer": 0.2659729448491155,
+          "cer": 0.11239203000791494
+        }
+      },
+      "duracion": {
+        "media_3-8s": {
+          "grabaciones": 439,
+          "wer": 0.2621315192743764,
+          "cer": 0.11133786848072562
+        },
+        "larga_>8s": {
+          "grabaciones": 26,
+          "wer": 0.32840236686390534,
+          "cer": 0.12962962962962962
+        },
+        "corta_<3s": {
+          "grabaciones": 13,
+          "wer": 0.19298245614035087,
+          "cer": 0.07854984894259819
+        }
+      }
+    }
+  },
+  "audit": {
+    "train": {
+      "grabaciones": 94912,
+      "hablantes": 6532
+    },
+    "dev": {
+      "grabaciones": 1132,
+      "hablantes": 300
+    },
+    "test": {
+      "grabaciones": 478,
+      "hablantes": 97
+    },
+    "coincidencias_textuales": [
+      {
+        "particiones": [
+          "train",
+          "dev"
+        ],
+        "textos_compartidos": 12
+      }
+    ]
+  },
+  "checkpoint": {
+    "path": "C:\\Users\\monte\\doblaje-multilingue-main\\actualizacion\\modelo\\best.pt",
+    "sha256": "3b5712165c8c15b65977aab09eb9f159a06e2f59b786162db45054f241d310e4",
+    "epoch": 3,
+    "model_config": {
+      "n_mels": 40,
+      "conv_channels": 16,
+      "hidden_size": 128,
+      "recurrent_layers": 2,
+      "dropout": 0.1
+    }
+  },
+  "test_manifest": {
+    "path": "C:\\Users\\monte\\doblaje-multilingue-main\\data_asr\\manifiestos_palabras\\dev_limpio.csv",
+    "sha256": "2c51513fe1a2fdf542bb355caf0bc092a230fb3f3cdafdba52c32b2de0559d44"
+  },
+  "decoder": {
+    "beam_width": 16,
+    "language_model": "runs_asr/lm_train_kn3.json",
+    "lm_weight": 0.6,
+    "word_bonus": 2.0,
+    "lm_smoothing": null,
+    "prefix_penalty": 15.0,
+    "phonetic": true
+  },
+  "predictions": [
+    {
+      "referencia": "roll y sheldon se graduaron en música en la universidad santo tomás de manila",
+      "hipotesis": "row y sheldon se graduaron en música en la universidad santo tomás en manila",
+      "duracion": 7.69,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "se calcula en cientos los presos políticos muertos generalmente a manos de falangistas",
+      "hipotesis": "se calcula en cientos los presos políticos muertos generalmente a manos de falangistas",
+      "duracion": 9.67,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "al final consiguió el título de grado en historia por la universidad de maine",
+      "hipotesis": "al final consiguió el título de grado en historia por la universidad de man",
+      "duracion": 6.11,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "por ello el estadio es apodado el hangar",
+      "hipotesis": "por ello el estadio es apodado el hangar",
+      "duracion": 4.92,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "gómez fernández de solís caballero de santiago que fundó un mayorazgo en sevilla",
+      "hipotesis": "gomez hernández de solis caballero de santiago que fundó un madera en sevilla",
+      "duracion": 8.31,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "la corrección y las enmiendas se hicieron con el mismo cuidado que las copias",
+      "hipotesis": "la corrección y las semitas se hicieron con el mismo cuidado que las copias",
+      "duracion": 6.11,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "en mayo la compañía adquiere player x compañía británica líder de servicios para móviles",
+      "hipotesis": "en mario la compañía a quiere player diez compañía británica al líder de servicios para móviles",
+      "duracion": 8.23,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "entrega boletines noticiosos e información general sobre haití",
+      "hipotesis": "entrega boletines noticioso se información general sobre ati",
+      "duracion": 5.25,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "el campeonato centroamericano fue la prueba de rigor",
+      "hipotesis": "el campeonato centro americano fue la prueba de rigor",
+      "duracion": 3.7,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "esta es al segunda victoria de la temporada en esta categoría",
+      "hipotesis": "estas la segunda victoria de la temporada en esta categoría",
+      "duracion": 5.97,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "era contrario a todo tipo de guerras",
+      "hipotesis": "era contrario todo tipo de guerras",
+      "duracion": 4.53,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "administrativamente está integrada al municipio de la guadalupe en el departamento del guainía",
+      "hipotesis": "administrativamente está integrada al municipio aguadul por departamento de delgada",
+      "duracion": 8.99,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "posee un clima cálido y húmedo",
+      "hipotesis": "posee un clima cálido y húmedo",
+      "duracion": 4.38,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "es el arco visigótico",
+      "hipotesis": "es el arco visigótico",
+      "duracion": 4.06,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "por actividades subversivas contra el imperio ruso pasó muchos años exiliado en siberia",
+      "hipotesis": "por actividades su persia contra imperio ruso pasó muchos años exiliado en siberia",
+      "duracion": 7.69,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "reconocida cantante de coplas grabó numerosos discos",
+      "hipotesis": "reconocida cantante de coplas grabó numerososco",
+      "duracion": 4.13,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "el topónimo arconada es frecuente en el ámbito castellano",
+      "hipotesis": "el topónimo argonada es frecuente en el ámbito castellano",
+      "duracion": 4.78,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "de su abuela aprendió el comportamiento la sensibilidad y el respeto a la tradición",
+      "hipotesis": "de su beloradoprendi el comportamiento la sensibilidad y el respeto la traición",
+      "duracion": 5.5,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "llegó tercero en la general",
+      "hipotesis": "llegó tercero la general",
+      "duracion": 2.19,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "al año siguiente el partido fue disuelto",
+      "hipotesis": "al año siguiente el partido fue de solo",
+      "duracion": 4.06,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "su madre y su mejor amigo serán sus compinches",
+      "hipotesis": "su madre es omar amigo eran sus compite",
+      "duracion": 3.99,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "pero a pesar del uso de esta arma perú perdió la guerra",
+      "hipotesis": "pero a pesar de los de esta arma pero perdió la guerra",
+      "duracion": 5.64,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "su capital es la población de pedregal",
+      "hipotesis": "su capital es la población de pedregal",
+      "duracion": 3.88,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "esta agrupación se presentaba como el nacional comunismo",
+      "hipotesis": "esta agrupación se presentaba como el nacional comunismo",
+      "duracion": 5.32,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "con esta decisión empezaron a grabar demos para mostrarlos a las disqueras",
+      "hipotesis": "con esta decisión empezaron a grabar demos para bosrar los a las distras",
+      "duracion": 6.54,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "su implementación pone de manifiesto la posibilidad de otros usos de esta herramienta",
+      "hipotesis": "su implementación pone de manifiesto la posibilidad de otros usos de esteramienta",
+      "duracion": 6.97,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "la asamblea nacional o bunge es el donde reside el poder legislativo",
+      "hipotesis": "la ampliaron lounge es el donde reside el poder legislativo",
+      "duracion": 5.97,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "tony así lo considera y se lo hace saber a la doctora melfi",
+      "hipotesis": "tania si lo considera y se acelera la doctora melfi",
+      "duracion": 4.85,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "actualmente se halla radicado en loja ciudad del sur de ecuador",
+      "hipotesis": "actualmente se halla radicado en loja ciudad del sur de ecuador",
+      "duracion": 5.57,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "el suelo noreste es relativamente plano y sin rasgos distintivos",
+      "hipotesis": "el suelo noreste es relativamente plano y en trajo dicentivo",
+      "duracion": 6.33,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "las flores y las frutas son sostenidas por las puntas de las ramas",
+      "hipotesis": "la florey las frutas son sostenida por la punta de la rama",
+      "duracion": 5.14,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "sofía nació y vivió la mayor parte de su vida en caracas venezuela",
+      "hipotesis": "sofía nació y vivió la mayor parte de su vida en caracas venezuela",
+      "duracion": 6.33,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "reformó la administración pública",
+      "hipotesis": "reformó la administración pública",
+      "duracion": 3.7,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "estudió entre otros con walter gropius",
+      "hipotesis": "estudió entre otras congol terrapins",
+      "duracion": 3.37,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "construye un nido con forma de pera en un árbol",
+      "hipotesis": "control unido con forma de pera en árbol",
+      "duracion": 3.05,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "el primer single extraído de este álbum es la tormenta",
+      "hipotesis": "el primer single extraído de este álbum es la tormenta",
+      "duracion": 3.95,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "sobre el sarampión",
+      "hipotesis": "sobre sarampión",
+      "duracion": 3.05,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "se parece al hoodoo de la vida real tanto en apariencia y personaje",
+      "hipotesis": "se parece al judo de la vida real tanto en apariencia y personajes",
+      "duracion": 5.75,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "además suele llamase isla vicente pinto por un antiguo propietario",
+      "hipotesis": "además se le llama se isla disente pinto por un antiguo propietario",
+      "duracion": 4.78,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "los años siguientes han sido de declive",
+      "hipotesis": "los años siguientes han sido de describe",
+      "duracion": 2.65,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "existen varios tipos de diseños cuasi experimentales cada uno con diferentes fortalezas debilidades y aplicaciones",
+      "hipotesis": "existen varios tipos de diseños cocimientales cada uno con difentes fortalezas debilidades y aplicaciones",
+      "duracion": 7.69,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "allí escucha a brenda gritando desde el interior",
+      "hipotesis": "aquí escucha brenda gritando desde el interior",
+      "duracion": 3.09,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "marais entra entonces en la leyenda",
+      "hipotesis": "marais entre entonces en la leyenda",
+      "duracion": 2.33,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "a este nombre se le denomina marca",
+      "hipotesis": "a este nombre se le denomina marca",
+      "duracion": 2.55,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "los animales se alimentan de pastos naturales de la zona de producción",
+      "hipotesis": "los animales animentan de pastos naturales de la zona de producción",
+      "duracion": 4.56,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "los clientes son livianos porque no contienen la lógica del negocio",
+      "hipotesis": "los clientes son livianos porque no contienen la lógica del negocio",
+      "duracion": 5.86,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "tiene tres subespecies reconocidas",
+      "hipotesis": "tiene tres subespecies reconocidas",
+      "duracion": 5.03,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "se corresponde al quinto volumen de su obra completa",
+      "hipotesis": "se corresponde al quinto volumen de su obra completa",
+      "duracion": 4.99,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "además recibió títulos honorarios de muchas universidades",
+      "hipotesis": "además recibió títulos honorarios de muchas universidades",
+      "duracion": 5.86,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "hefesto fue informado del adulterio que su esposa mantenía con ares por helios",
+      "hipotesis": "el festo fue informada del adulterio que su esposa mantenía con ares por helios",
+      "duracion": 6.87,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "tres personas fueron asesinadas y doce fueron heridos durante el ataque",
+      "hipotesis": "tres personas fueron asesinadas y doce fueron heridos durante el ataque",
+      "duracion": 6.04,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "moctezuma xocoyotzin lo utilizó como lugar de descanso",
+      "hipotesis": "moctezuma shootin lutli so como lugar de descanso",
+      "duracion": 5.71,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "estos quehaceres por consiguiente tuvieron una gran influencia en mi actividad como compositor",
+      "hipotesis": "estas queser procón siguiente estuvieron una gran influencia en el actividad como compositor",
+      "duracion": 6.51,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "actualmente tienen plantas en el concejo importantes industrias",
+      "hipotesis": "actualmente tiene plantas en el consejo importantes indusio",
+      "duracion": 7.98,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "se encuentra ubicado en la comuna de providencia en santiago de chile",
+      "hipotesis": "se encuentra apicado en la comuna de providencia en santiago de chile",
+      "duracion": 4.99,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "esta serie de artículos fue fuertemente criticada por sesgados engañosos y potencialmente peligrosos",
+      "hipotesis": "ese sería diriculos fue fuerza enterpricada por se estados de azopotrencialmente peligrosos",
+      "duracion": 6.9,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "los tambores del santo sepulcro son el único acompañamiento musical",
+      "hipotesis": "los tambores del santo se pulcro son el único acompañamiento musical",
+      "duracion": 6.43,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "los idiomas oficiales en la república de chechenia son el checheno y el ruso",
+      "hipotesis": "los idiomas oficiales en la república de chechenia son el checheno y el ruso",
+      "duracion": 6.51,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cantamos demasiado acerca de estar en un extraño estado mental",
+      "hipotesis": "cantaba demasiado a cerca estar en un extraño estado mental",
+      "duracion": 6.25,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "tales temores fueron destacados de forma especial por parte del senador republicano joseph mccarthy",
+      "hipotesis": "tales temores fueron destacados de forma especial por parte del sena republicano josep macarti",
+      "duracion": 9.21,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "britton protagonizó el show televisivo de los años cincuenta mr",
+      "hipotesis": "bretón protagonizó el soltero de los años cincuenta mier",
+      "duracion": 7.73,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "el hallazgo consiste en un cráneo parcialmente conservado con varios dientes y una mandíbula",
+      "hipotesis": "el alaza consisten un cráneo parcialmente conservado con varios dientes y rama antibula",
+      "duracion": 7.95,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "esta hecha a partir de materiales de piedra adobe y ladrillo",
+      "hipotesis": "está exaspartios de materiales de piedra adobe ladrillo",
+      "duracion": 5.32,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "la oruga se desarrolla muy rápidamente en primavera",
+      "hipotesis": "la oruga se desarrolla muy rápidamente en primavera",
+      "duracion": 3.81,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "sólo los machos tenían este extraño cuerno y probablemente lo utilizaron en peleas territoriales",
+      "hipotesis": "solo los machos tenían es de extraño cuerno y probablemente la utilizaron en peleas territoriales",
+      "duracion": 6.87,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "fue asesinado en barcelona al inicio de la guerra civil española",
+      "hipotesis": "fue asesinado en barcelona el inicio de la guerra civil española",
+      "duracion": 4.85,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "es considerado como uno de los mejores de su tipo en el país",
+      "hipotesis": "es considerado como uno de los mejores de su tipo en el país",
+      "duracion": 4.89,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "pintó principalmente retratos composiciones de figuras y paisajes",
+      "hipotesis": "pintó principalmente retratos composiciones de figuras y paisajes",
+      "duracion": 5.43,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "el actual director ejecutivo oficial es david michael solomon",
+      "hipotesis": "el acudier tor escoto ofició es determi kusel",
+      "duracion": 8.85,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "carmen avendaño declinó la invitación",
+      "hipotesis": "carmen atentado titin la infec",
+      "duracion": 5.68,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "es el lago de altitud más grande de europa",
+      "hipotesis": "ese viaje o tetuán de de oro",
+      "duracion": 5.57,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "se encuentran en áfrica gabón",
+      "hipotesis": "se encuentran en áfrica capo",
+      "duracion": 4.53,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "el parque se alumbra con miles de faroles y antorchas",
+      "hipotesis": "el parque se alumbra con miles de faroles y a tortas",
+      "duracion": 5.93,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "por su voluntad las escrituras existen",
+      "hipotesis": "fue su involunta bas escritura siss",
+      "duracion": 4.49,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "nombrado obispo de albarracín renunció a la mitra",
+      "hipotesis": "nombrado obispo del barras renunció a la mitra",
+      "duracion": 5.07,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "fue el tercer intento de aníbal de tomar la ciudad de nola",
+      "hipotesis": "fue el tercer intento de rival de tobar plácida de lola",
+      "duracion": 4.24,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "los enfrentamientos siempre están presentes incluso en las misiones de entrenamiento",
+      "hipotesis": "los enfrentamientos y presta presentes incluso vigente avito",
+      "duracion": 6.33,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "estuvo bajo la tutela de dos duques hasta alcanzar la mayoría de edad",
+      "hipotesis": "estuvo la tutela de dos buques hasta el cantar la mayoría de edad",
+      "duracion": 5.57,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "se fugó de la prisión y llegó a libia donde fue entrenado como guerrillero",
+      "hipotesis": "se fugó de la prisión y igual ibia donde fue enterado como derleo",
+      "duracion": 5.68,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "escribió lo siguiente",
+      "hipotesis": "escribió lo siguiente",
+      "duracion": 2.62,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "el siguiente diagrama muestra a las localidades en un radio de de garden city",
+      "hipotesis": "el siguiente de gama muestra a las localidades en un radio de de garden si",
+      "duracion": 6.33,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "sus últimas palabras fueron viva el emperador",
+      "hipotesis": "sus últimas palabras fueron viva el emperador",
+      "duracion": 4.63,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "estudió en el colegio de su barrio hasta sexto grado de primaria",
+      "hipotesis": "estudió en el colegio de su barrio hasta sexto grado de primaria",
+      "duracion": 5.46,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "según plutarco los espartanos tenían un óbolo de hierro equivalente a cuatro calcos",
+      "hipotesis": "según plutarco los espartanos tenían un abono de hierro equivalente a cuatro calco",
+      "duracion": 8.56,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "son considerados como divinamente inspirados en cierto sentido y juntos comprenden la biblia cristiana",
+      "hipotesis": "son considerados como divinamente inspirados en cierto sentido y juntos comprenden la bible cristiana",
+      "duracion": 7.95,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "habitan una variedad de ambientes boscosos o de matorrales",
+      "hipotesis": "habita una paridad de ambientes boscosos por matas",
+      "duracion": 3.48,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "landa estuvo como conductor libretista y productor ejecutivo del show",
+      "hipotesis": "landa estuvo como conductor libretista y productor ejecutivo del son",
+      "duracion": 6.97,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "solo se han podido registrar dos tránsitos de dicho planeta",
+      "hipotesis": "solo se han podido registrar dos transito s de hecho prenda",
+      "duracion": 4.74,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "esto por supuesto en apenas un segundo",
+      "hipotesis": "esto por su puesto en apenas un saulo",
+      "duracion": 4.92,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "su nombre viene de su triple destilación",
+      "hipotesis": "su nombre viene de su triple distración",
+      "duracion": 3.88,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "para sus líderes la presencia de extranjeros proporciona protección",
+      "hipotesis": "para sus líderes lampre senshi extranjeros proporciona protección",
+      "duracion": 4.74,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "la sede del condado es la junta",
+      "hipotesis": "la sede del condado es la junta",
+      "duracion": 3.66,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "escribió diversas obras de gastronomía",
+      "hipotesis": "escribió diversas obras de gastronomía",
+      "duracion": 3.48,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "se distribuyen en el mar mediterráneo salvo en argelia y marruecos",
+      "hipotesis": "se distribuye en de el marrero algo edafolo areco",
+      "duracion": 7.12,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "la fantasía para piano orquesta y coro en do menor op",
+      "hipotesis": "la fantasía para piano orquesta en coro en dominar op",
+      "duracion": 5.75,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "su hermano es el veterano productor ferry bron",
+      "hipotesis": "hermana se melero reuteman",
+      "duracion": 4.24,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "los otros capiteles no suscitan problemas interpretativos en cuanto que son puramente decorativos",
+      "hipotesis": "las olas agitados masifica problemas activos diputadamente decorativos",
+      "duracion": 7.59,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "la región está dominada por la agricultura",
+      "hipotesis": "la región está de munda por la ritua",
+      "duracion": 4.89,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "pietro se adaptó bien al ambiente cosmopolita de nueva ámsterdam",
+      "hipotesis": "mientras adaptó bien al ambiente osorita de nueva amsterdam",
+      "duracion": 7.23,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "la desaparición fue reportada media hora más tarde",
+      "hipotesis": "la desaparición fue reportada media o una mostar",
+      "duracion": 4.13,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "la provincia fue creada por ley no",
+      "hipotesis": "la provincia fue creada por lino",
+      "duracion": 3.81,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "en la actualidad figura como sexto máximo anotador de la historia de su universidad",
+      "hipotesis": "en la actualidad figura como sexto más cinnamoador de la historia de su universidad",
+      "duracion": 6.15,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "al ser cuaresma la ceremonia se realizó sin pompa alguna",
+      "hipotesis": "al ser cuaresma la ceremonia se realizó de simon parón",
+      "duracion": 4.89,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "ella trató de frenar el calentamiento global liderando programas piloto",
+      "hipotesis": "ella trato de frenar el calentamiento nova lidera no programa y roto",
+      "duracion": 6.51,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "casi todos los miembros de las familias eran socios",
+      "hipotesis": "casi todos los miembros de la familia eran socio",
+      "duracion": 5.25,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "durante la guerra civil bernhardt construyó un imperio económico",
+      "hipotesis": "durante la guerra civil benja construyó un imperio económico",
+      "duracion": 5.21,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "acuden además autoridades del ámbito turístico y celebridades nacionales",
+      "hipotesis": "acuda además autoridades del ámbito turístico y celebridades nacionales",
+      "duracion": 5.97,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "se encuentran en áfrica república del congo",
+      "hipotesis": "se encuentra en áfrica república del congo",
+      "duracion": 3.63,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "el borde de este cráter es circular y afilado con un desgaste mínimo",
+      "hipotesis": "el boro de este cráter es circular y afilado con un escasamen",
+      "duracion": 5.75,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "administrador de fincas",
+      "hipotesis": "administrador de fincas",
+      "duracion": 2.87,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "shaw se graduó del barnard college de universidad columbia con un grado en literatura",
+      "hipotesis": "su serotonina colche universidad colombia con un grado en iteratura",
+      "duracion": 6.33,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "a su regresó se mudó a hollywood donde trabajó en paul hesse studios",
+      "hipotesis": "a su regreso se mudó a holgu no me trabajó en paulsen estudios",
+      "duracion": 5.82,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "el borrego cimarrón es la mascota de la universidad autónoma de baja california",
+      "hipotesis": "el borregos marrón es la más cote la universidad autónoma de baja california",
+      "duracion": 5.75,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "hermanos no seáis niños en el sentido sino sed niños en la malicia",
+      "hipotesis": "hermanos no se ha isniños en el sentido sino ser niños en la malicia",
+      "duracion": 5.75,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "tiene una capacidad sobrehumana a resistir daño físico",
+      "hipotesis": "tiene una capacidad sobrehumana resistir daño físico",
+      "duracion": 4.24,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "porque muchos falsos profetas son salidos en el mundo",
+      "hipotesis": "porque muchos falsos profetas son salidos en el mundo",
+      "duracion": 4.24,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "hacen juntos algunos encargos para cofradías entidades y casas particulares",
+      "hipotesis": "hacen juntos algunos encargos vos para cofradías entidades y casos particulares",
+      "duracion": 6.9,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "el ingeniero encargado de la renovación fue joaquín bellido",
+      "hipotesis": "el ingeniero encargado de la renovación fue joaquim bellido",
+      "duracion": 5.32,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "actualmente los servicios de pasajeros ya no operan y el edificio está demolido",
+      "hipotesis": "actualmente los servicios de pasajeros yano eran y el edificio está demolido",
+      "duracion": 6.58,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "todos los artistas han estado en un momento bajo el sello",
+      "hipotesis": "todos los artistas en estado en un momento bajo el sello",
+      "duracion": 5.43,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "habita en aguas cálidas tropicales y subtropicales",
+      "hipotesis": "habita en aguas cálidas tropicales y sub tropicales",
+      "duracion": 4.31,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "son conocidas mundialmente como la teoría cuántica antigua",
+      "hipotesis": "son conocidos mundialmente como la teoría cuántica antigua",
+      "duracion": 5.71,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "la nueva república de armenia se vio obligada a firmar el tratado de batum",
+      "hipotesis": "la nueva república armenia se guilla a firmar el tratado de batum",
+      "duracion": 6.04,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "para albergar todo se edificó el depósito de locomotoras de san feliu",
+      "hipotesis": "para albergar todo se dificul depositad locomotora de san feliu",
+      "duracion": 6.65,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "para esta función poseen fuertes músculos especiales en el cuello y en la cabeza",
+      "hipotesis": "para esta función poseen fuertes músculo detectars en el cuello y en la cabeza",
+      "duracion": 9.93,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "estos peces son muy sociables",
+      "hipotesis": "estos peces son muy sociables",
+      "duracion": 4.67,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "kinski estaba interesado en algunos paisajes en colombia pero herzog no estaba de acuerdo",
+      "hipotesis": "siski estaba interesado en algunos paisaje en colombia pero eso no estaba a coro",
+      "duracion": 8.56,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "señaló enlaces entre la masonería y la revolución francesa",
+      "hipotesis": "señaló en la se centra la masonería y la revolución francesa",
+      "duracion": 6.11,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "el sonido subacuático probablemente ha sido empleado durante millones de años por animales marinos",
+      "hipotesis": "el sonido subacuático probablemente a siempleados durante misiones de años por animales marinos",
+      "duracion": 7.91,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "esta reactividad no se observa en los compuestos organometálicos de los elementos de transición",
+      "hipotesis": "esta reactividad nos observan los compuestos organometálicos de los elementos de transición",
+      "duracion": 7.05,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "el pasaje contiene expresiones muy apreciadas por diferentes denominaciones cristianas",
+      "hipotesis": "el pasaje contiene expresiones muy apreciadas por diferentes denominaciones cristianas",
+      "duracion": 6.58,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "los equipos son agrupados en una única zona donde se enfrentan todos contra todos",
+      "hipotesis": "los equipos son erupados en una única son actores enfrentan todos contra todos",
+      "duracion": 6.29,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "esto fue suficiente para ganarse un lugar en la nueva liga premier de rusia",
+      "hipotesis": "esto fue suficiente para ganarse un lugar en la nueva liga premier de rusia",
+      "duracion": 6.11,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "fue entonces instalada una nueva piscina",
+      "hipotesis": "fue entonces instalada una movilida",
+      "duracion": 3.88,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "su instrumentación proviene de una guitarra bajo y batería",
+      "hipotesis": "su instrumentación proviene de una guitarra bajo y batería",
+      "duracion": 5.25,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "la memoria se tituló el matrimonio",
+      "hipotesis": "la memoria se título el matrimonio",
+      "duracion": 3.91,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "ese mismo año obtuvo el tercer lugar en la copa mundial",
+      "hipotesis": "ese mismo año obtuvo en tres el lugar en la copa mundial",
+      "duracion": 5.1,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "jugaba de portero de y su primer club fue el real madrid castilla",
+      "hipotesis": "jugaba de portero de y su primer club fue el real madre castilla",
+      "duracion": 6.9,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "no lo hace",
+      "hipotesis": "no lo hace",
+      "duracion": 2.55,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "es autor de más de una docena de libros de mayor venta",
+      "hipotesis": "es autor de más de una docena de libros de mayor venta",
+      "duracion": 4.71,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "lordi es amigo de toda la infancia entre otros",
+      "hipotesis": "lordi es amigo de toda la infancia entre otros",
+      "duracion": 5.57,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "sus hábitats naturales son las zonas húmedas de arbustos",
+      "hipotesis": "sus hábitats naturales son las zonas húmedas de arbustos",
+      "duracion": 5.43,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "se encuentran en forma de pozos en pequeños cañones y bordes rocosos",
+      "hipotesis": "se encuentran en forma de pozos en pequeños cañones y bordes rocosos",
+      "duracion": 6.15,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "en corea y japón es un inmigrante escaso",
+      "hipotesis": "en corea y japón es un inigrante escaso",
+      "duracion": 4.13,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "el condado recibe su nombre en honor a thomas hart benton",
+      "hipotesis": "el condado recibe su nombre en honor a thomas arden",
+      "duracion": 5.39,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "su abuelo lo llevaba a ver películas y obras de teatro",
+      "hipotesis": "su abuelo lo llevaba de película de obras de teatro",
+      "duracion": 4.13,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "johnson de cruzar el canal de la mancha",
+      "hipotesis": "jon son de cruzar el canal de la mancha",
+      "duracion": 3.63,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "fue un importante político militar y literato",
+      "hipotesis": "fue un importante político militar y literato",
+      "duracion": 4.56,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "desde entonces se le llama paradoja francesa",
+      "hipotesis": "desde entonces se le llama paradoja francesa",
+      "duracion": 3.88,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "los sencillos de este disco son atrapados en el ascensor perestroika y el balneario",
+      "hipotesis": "los sencillos estiliscos son atrapados en ostentar perestroika y el balneario",
+      "duracion": 6.87,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "para crear carpetas se debe utilizar el carácter antibarra",
+      "hipotesis": "para crear carpetas se de utilizar el carácter ante barra",
+      "duracion": 4.71,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "destaca el torreón central con su tejado de cerámica vidriada",
+      "hipotesis": "destaca el torreón central con su tejado de cerámica vidriada",
+      "duracion": 4.92,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "los dos se hicieron amigos rápidamente en el set",
+      "hipotesis": "los dos se hicieron amigos rápidamente en el set",
+      "duracion": 4.17,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "fue presentada en el instituto polaco de cultura en madrid",
+      "hipotesis": "fue presentada en el instituto polaco de cultura en madrid",
+      "duracion": 4.49,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "la franquicia ripley aunque usted no lo crea",
+      "hipotesis": "la franquicia de play aunque esteno notre",
+      "duracion": 4.31,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "marlborough se casó dos veces",
+      "hipotesis": "madro se casó dos veces",
+      "duracion": 3.7,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "dillashaw estaba programado para pelear con mike easton en la cartelera preliminar",
+      "hipotesis": "del asestabo programado para paliar con ministe la cartelera preliminar",
+      "duracion": 6.83,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "es mencionado como padre del rey untash naprisha en una inscripción posterior del rey shilhak inshushinak",
+      "hipotesis": "es mencionado como padre del rey untar la precen una inscripción posterior de de sica insulina",
+      "duracion": 9.64,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "entonces los grecochipriotas emigraron hacia el territorio controlado por el gobierno",
+      "hipotesis": "entonces los grecochipriotas emigraron a cencerro contado por el gobierno",
+      "duracion": 6.29,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "ocurren en laderas y partes profundas de los arrecifes",
+      "hipotesis": "porrone laderas y parte profundas de los abasíes",
+      "duracion": 4.35,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "el libro consta de una colección de sesenta ilustraciones de diversos autores",
+      "hipotesis": "el libro consta de una colección de se senté los canciones de diversos autores",
+      "duracion": 5.14,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "la compañía se centra particularmente en países emergentes",
+      "hipotesis": "la compañía se centra particularmente en países emergentes",
+      "duracion": 4.71,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "se disputa sobre tierra batida",
+      "hipotesis": "se espuela sobre tierra badia",
+      "duracion": 2.87,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "la variante hembra tenía dos ametralladoras más en lugar del cañón",
+      "hipotesis": "la variante hembra tenía dos jamaa o a más el lugar de tenor",
+      "duracion": 5.25,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "la ideología del partido se centraba en la carismática figura del exalcalde",
+      "hipotesis": "la hidracina el partido se centraba la germánica figura del exalcal",
+      "duracion": 4.71,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "music core continuó apareciendo en diversos programas de música como m",
+      "hipotesis": "misere continuó apareciendo en diversas foramas de música como",
+      "duracion": 6.51,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "existen ejemplares totalmente rojos o totalmente grises",
+      "hipotesis": "existen en emplar a totalmente rojos o totalmente grises",
+      "duracion": 4.71,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "llamamos a estos procesos de apoyo",
+      "hipotesis": "llamamos a este proceso de apolo",
+      "duracion": 2.94,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "en ese rómulo rozo jr",
+      "hipotesis": "en ese rómulo rosa y uno",
+      "duracion": 3.63,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "más tarde hizo una campaña contra el cacique ramón al que consiguió someter",
+      "hipotesis": "más tarde es una campaña contra el casia ramón al que consiguió su meder",
+      "duracion": 5.53,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "la capital del distrito recae sobre la ciudad de ravensburg",
+      "hipotesis": "la capital del distrito recae sobre la ciudad de raven sur",
+      "duracion": 4.78,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "su planta es rectangular formada por tres naves",
+      "hipotesis": "su planta rectangular formada por tres naves",
+      "duracion": 5.07,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "este aceite es una mezcla compleja de un centenar de componentes",
+      "hipotesis": "esta este es una mezcla compleja por un centenar de componentes",
+      "duracion": 5.93,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "la promesa por cierto se cumplió y varios pasaron a ser ferroviarios",
+      "hipotesis": "la promesa por cierto se cumplió y varios pasaron a ser ferroviarios",
+      "duracion": 6.47,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "el hombre debía sacar su mano izquierda sobre su cintura al hacer esto",
+      "hipotesis": "el hombre de vía sacar su mansuerda sobre su sintra al hacer esto",
+      "duracion": 5.57,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "las cuatro facciones representan caballeros samuráis vikingos y chinos respectivamente",
+      "hipotesis": "las cuatro facciones representan caballero samurai y quino respectivamente",
+      "duracion": 7.59,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "hijo de emigrantes es licenciado en historia y profesor de lengua y literatura gallega",
+      "hipotesis": "hijo de emigrantes es licenciado en historia y profesor de lengua y literatura gallega",
+      "duracion": 7.66,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "ha laborado como creativo publicitario periodista y gestor cultural",
+      "hipotesis": "a la por ado como creativo publicitario periodista y gestor cultural",
+      "duracion": 6.94,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "come principalmente crustáceos y peces hueso",
+      "hipotesis": "come principalmente constancios y peces hueso",
+      "duracion": 4.6,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "el jefe del concejo es eli malka",
+      "hipotesis": "el jefe del consejo es el mac",
+      "duracion": 4.17,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "integra las comisión de constitución legislación y justicia",
+      "hipotesis": "intera la comisión de constitución de la girlación y justicia",
+      "duracion": 4.49,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "de la palabra castellum deriva la palabra castellana castillo",
+      "hipotesis": "de la balada castello deriva la palabra de afilada castillo",
+      "duracion": 4.17,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "su descendencia siguió la tradición naval llegando a ser almirantes",
+      "hipotesis": "su descender se siguió la tradición naval digand o ser al verano",
+      "duracion": 5.68,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "por ello la edad gestacional es aproximada",
+      "hipotesis": "por ello la baja estacional de haberse mora",
+      "duracion": 4.17,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "quedó segundo en su franja y fue lo tercero más visto del día",
+      "hipotesis": "quedó segundo sufran y fue lo tercer morita el día",
+      "duracion": 4.24,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "ese mismo año boorman se mudó a texas",
+      "hipotesis": "ese mismo año borman se mudó a veces",
+      "duracion": 4.6,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "luis pereyra procede de una familia humilde",
+      "hipotesis": "este de vida preselecciona",
+      "duracion": 5.03,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "fue la primera victoria de los argentinos sobre los sudafricanos en la historia",
+      "hipotesis": "fue la primera victoria de los argentinos seremos africanos e la historia",
+      "duracion": 6.87,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "debe su nombre al puente ferroviario homónimo",
+      "hipotesis": "debe su nombre al puente se rodearo omonia",
+      "duracion": 5.25,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "apareciendo con una estrella sobre su cabeza poseen el codiciado max",
+      "hipotesis": "apareciendo con un sello sobre su cabeza posee en codiciado más",
+      "duracion": 7.15,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "una canción que han utilizado muchas marcas para sus anuncios en los últimos años",
+      "hipotesis": "una canción que en utilizado muchas marcas para sus anuncios en los últimos años",
+      "duracion": 5.35,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "en todo su trayecto es el límite entre las regiones de ñuble y biobío",
+      "hipotesis": "en todo su trayecto de se limite entre las fisión es de ñuble y biobío",
+      "duracion": 5.79,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "con esta licencia se tiene software libre",
+      "hipotesis": "con esta lisancas se tiene sopor libre",
+      "duracion": 4.06,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "más adelante continuó su carrera de natación en la universidad la salle en manila",
+      "hipotesis": "más avalente continuó su carrera de natación en la universidad la sace en manila",
+      "duracion": 5.64,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "al despertar en su apartamento shino nota con alivio que está sola",
+      "hipotesis": "al respetan s apartamento sino nota con el libio que está sola",
+      "duracion": 6.07,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "en esta parte de la obra se destacan los arcos ojivales clásico del gótico",
+      "hipotesis": "en esta parte de la obra se destacan los arcos ojivales clásico del gótico",
+      "duracion": 6.51,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "tras esto ayudaron a x pac en su feudo con jeff jarrett y southern justice",
+      "hipotesis": "tras esto ayudaron a expat en su feudo con jeff jarrett y soteras es",
+      "duracion": 7.55,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "el cíngulo es un cordón negro de lana rematado en dos borlas",
+      "hipotesis": "el cíngulo es un cordonero de lana rematado en dos borlas",
+      "duracion": 6.04,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "metastasio se apoyó en fuentes escritas para crear su libreto",
+      "hipotesis": "metastasio se apoyó en fuentes escritas para crear su libreto",
+      "duracion": 5.57,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "colaborador del planetario del museo de niños tin marin",
+      "hipotesis": "colaborador del planetario del museo de niños timin",
+      "duracion": 5.39,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "se hacían pequeños altos en la ruta siendo leyda uno de ellos",
+      "hipotesis": "se hacían pequeños antoine rutas siendo leila uno esos",
+      "duracion": 6.22,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "habita en zonas del intermareal y lagunas con fuerte influencia marina",
+      "hipotesis": "habita en zonas de entrarale y lagunas con fuerte renca marina",
+      "duracion": 7.55,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "ya en la marina chilena su fragata será rebautizada con el apropiado nombre independencia",
+      "hipotesis": "son la marina chilena su fragata sora realizada con el apodo o nombre independencia",
+      "duracion": 9.17,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "el siguiente diagrama muestra a las localidades más próximas a beaver",
+      "hipotesis": "el siguiente diagrama muestra a las localidades más consintier",
+      "duracion": 7.77,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "le ayudará a levantar los edificios y las calles",
+      "hipotesis": "los lugar levantamos efigies y las casas",
+      "duracion": 5.25,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "se han encontrado otras dos enzimas relacionadas evolutivamente con la adenilato quinasa",
+      "hipotesis": "se han encontrado otras dos intima relacionadas y volutivamente con la benilato quinasa",
+      "duracion": 8.16,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "con descendencia en que siguen los marquesados de miraflores y casa pontejos",
+      "hipotesis": "con descendencia en que siguen los marquesados de miraflores y casa pontejos",
+      "duracion": 6.51,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "tiene dos hermanas",
+      "hipotesis": "tiene dos hermanas",
+      "duracion": 2.87,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "español equipo perteneciente a la liga santander primera división de españa",
+      "hipotesis": "español equipo perteneciente a la liga santander primera división de españa",
+      "duracion": 6.83,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "ésta se ordena de forma clásica con una superposición de cuerpos",
+      "hipotesis": "esto se ordena de forma clásica con una superposición de cuerpos",
+      "duracion": 6.15,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "la canción se convirtió en fun",
+      "hipotesis": "la canción se cubista en pan",
+      "duracion": 3.99,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "uno es de forma rectangular y el otro con forma de medio punto",
+      "hipotesis": "unos de formas repeler y el otro con forma de medio punto",
+      "duracion": 5.32,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "se trata de la personificación de un león africano",
+      "hipotesis": "se trata de la personificación de un donaciano",
+      "duracion": 5.79,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "una bolsa tipo momia a menudo no se puede enrollar como una bolsa rectangular",
+      "hipotesis": "una gala tipo muñ a menudo en la suped enredar con una goza rectángulaso",
+      "duracion": 6.04,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "a delgado en su obra españa citerior la sitúa en iruña de oca",
+      "hipotesis": "ha delgado en su obra españa citerior la sitúan irina de oca",
+      "duracion": 7.91,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "el partido unionista es el más antiguo de las islas feroe",
+      "hipotesis": "el partido unionista el mantuvo de la isla pero",
+      "duracion": 4.96,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "la baume cornillane",
+      "hipotesis": "la van corrigan",
+      "duracion": 3.41,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "las flores son de color blancuzco amarillento",
+      "hipotesis": "las flores son de color blancuzco amarillento",
+      "duracion": 4.71,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "lucrecia conoce al tenista jaime garay un playboy despreocupado al que dobla en edad",
+      "hipotesis": "lo crece con los altensta de garay un playboy despreocupado al que doble nevada",
+      "duracion": 6.65,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "la presa se construyó con cemento y granito",
+      "hipotesis": "la presa se construyó con cemento y ranita",
+      "duracion": 4.35,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "posteriormente fue nombrado director del departamento de parques y jardines del ayuntamiento",
+      "hipotesis": "posteriormente fue enumera director del departamento de marques y servile del ayuntamiento",
+      "duracion": 6.76,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "jeremy stephens estaba vinculado en una posible pelea con lucas martins en el evento",
+      "hipotesis": "se masters está aviculado con una posible pelea con lucas martins en el evento",
+      "duracion": 8.02,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "y perteneció a la royal society de londres",
+      "hipotesis": "y perteneció a la rorairi de monos",
+      "duracion": 4.78,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "sin argumentos cal muestra el calendario del mes actual",
+      "hipotesis": "sin argumentos calmas tres calendario del mes actual",
+      "duracion": 5.61,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "el episodio termina con tyson y kai punto de tener un último encuentro",
+      "hipotesis": "el episodio termina con taisenica junto de tener un último encuentro",
+      "duracion": 6.22,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "la costra del suelo endurecida dificulta la infiltración",
+      "hipotesis": "la costra del suelo endurecida dificultad en filtraci",
+      "duracion": 4.35,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "las sufragistas destrozaron vitrinas de tiendas exclusivas y oficinas gubernamentales",
+      "hipotesis": "las sufragista destrozaron vitrinas de tiendas de crucia y oficinas gubernamentales",
+      "duracion": 5.32,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "durante este periodo es alimentado con vertebrados pequeños tales como geckos e insectos",
+      "hipotesis": "durante este periodo es alimentado con vertebrados pequeños tales con heces",
+      "duracion": 7.95,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "el tema principal de la serie es working man de rush",
+      "hipotesis": "el tema principal de la serie de walkman de ros",
+      "duracion": 4.67,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "long evolucionó con el tiempo",
+      "hipotesis": "longevoluciona con el tiempo",
+      "duracion": 3.09,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "en esos momentos el coronel torcuato trujillo recibe un buen socorro",
+      "hipotesis": "en desobed el coronel torcuato rugido recibo muero coro",
+      "duracion": 6.69,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "es una cantautora en lengua catalana y en lengua castellana",
+      "hipotesis": "es una cantautora en lego catalana y legacaste llano",
+      "duracion": 4.78,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "aunque existen algunas similitudes entre ambos animales las diferencias son muchas",
+      "hipotesis": "aunque existen budapest de su trapos animal en la diferencia solutos",
+      "duracion": 5.21,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "a pie el dúo puede trepar nadar y realizar tareas básicas como saltos",
+      "hipotesis": "a pie el duo puede trepar lavar y realizar tade a básicas como saltos",
+      "duracion": 6.22,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "tras su retirada llegó a ser entrenador",
+      "hipotesis": "tras su retirada llegó a ser en senador",
+      "duracion": 3.95,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "según esta corriente los patriarcas no están muertos sino durmiendo",
+      "hipotesis": "según esta corriente los patriarcas no están muertos sino durmiendo",
+      "duracion": 7.59,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "anteriormente se ha desempeñado como alcalde de tierra amarilla y concejal de copiapó",
+      "hipotesis": "anteriormente se desempeñado como alcalde de tierra amarilla y concejal de copiapó",
+      "duracion": 7.48,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "en sus últimos años tempest trabajó a favor de los miembros de su profesión",
+      "hipotesis": "en sus últimos años tempesta ajó a favor de los miembros de su profesión",
+      "duracion": 6.29,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "a continuación se muestran algunas de ellas",
+      "hipotesis": "a continuación se muestran algunas de ellas",
+      "duracion": 4.78,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "empezó con las categorías menores y luego pasó a dirigir al equipo de reserva",
+      "hipotesis": "empezó con las categorías menores y luego pasó a dirigir al equipo de reserva",
+      "duracion": 6.15,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "en la actualidad larisa es un importante centro comercial e industrial de grecia",
+      "hipotesis": "en la actualidad la liza es un importante centro comercial e industrial de grecia",
+      "duracion": 6.47,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "desde entonces se considera el himno oficial de grecia",
+      "hipotesis": "desde entonces se considera el himno oficial de grecia",
+      "duracion": 5.03,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "se distribuyen por asia y nueva caledonia",
+      "hipotesis": "se distribuyen por asia y nueva caledonia",
+      "duracion": 4.85,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "sr d joaquín maría lópez que precede a sus escritos",
+      "hipotesis": "señor de joaquín maría lópez que precede a sus escritores",
+      "duracion": 6.33,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "temporada especial para ortelli con una mezcla de altas y bajas",
+      "hipotesis": "temporada especial para ortelli con una mezcla de altas y bajas",
+      "duracion": 6.47,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "la serie cuenta con dos temporadas de seis capítulos cada una",
+      "hipotesis": "la serie cuenta con dos temporadas de seis capítulos cada una",
+      "duracion": 5.03,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "su decoración es muy simple",
+      "hipotesis": "su decoración es muy simple",
+      "duracion": 3.34,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "a la tradición agricultora y ganadera se sumaron otras como la metalúrgica y alfarera",
+      "hipotesis": "a la tradición ricto la ganadera se sumaron otras como la metalúrgica y alfarera",
+      "duracion": 6.51,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "gusta de los terrenos rocosos secos con vegetación dispersa",
+      "hipotesis": "gusta de los terrenos rocosos secos cobertación de espesa",
+      "duracion": 6.04,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "es mucho más sencillo hallar esta función potencial usando coordenadas polares",
+      "hipotesis": "es mucho más sencillo alar esta función potencial usando coordenadas polares",
+      "duracion": 7.37,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "en europa el registro es la única televisión brasileña disponibles sin cuota de suscripción",
+      "hipotesis": "en europa el registro es la única televisión brasileña disponible cinco de sus fisión",
+      "duracion": 7.55,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "la banda es color oro con bordes negros",
+      "hipotesis": "la banda es de color oro con bordes migos",
+      "duracion": 4.85,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "el estilo de la construcción pertenece al orden arquitectónico jónico",
+      "hipotesis": "el estilo de la construcción pertenece al orden arquitectónico funico",
+      "duracion": 5.89,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "más adelante el club puso sus ojos en enemigos a vencer los x men",
+      "hipotesis": "más adelante el club puso sus ojos en el migos a vencer los exmin",
+      "duracion": 8.02,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "hace sus milagros de sanación con el ademán de imposición de manos",
+      "hipotesis": "hace sus milagros de sanación con el ademán de imposición de manos",
+      "duracion": 5.32,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "su porción media presenta bordes marcadamente ondulados",
+      "hipotesis": "su porción delia trecenta portes marcadamente honduras",
+      "duracion": 5.93,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "el tiempo es vital para dirigirse a los clientes",
+      "hipotesis": "el tiempo espinal para tirarse a dos clientes",
+      "duracion": 5.14,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "se calcula que estas muestras artísticas tienen una antigüedad de tres mil años",
+      "hipotesis": "se calcula que estas muestras artísticas quieren una antipers mirando",
+      "duracion": 7.48,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "el triunfo del peronismo agitó la situación interna de las fuerzas armadas",
+      "hipotesis": "el triunfo del peronismo agitó la situación interna de las fuerzas armadas",
+      "duracion": 7.91,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "tiene la dignidad de una basílica menor",
+      "hipotesis": "tiene latinidad que una basílica menor",
+      "duracion": 4.31,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "pero todos ellos han sido por el momento ninguna para la película",
+      "hipotesis": "pero todos ellos han sido por el momento ninguna para la película",
+      "duracion": 5.97,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "decide ir a la india a conseguir el cinturón negro de gong fu",
+      "hipotesis": "foro de jon",
+      "duracion": 5.32,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "estuvo integrada por los tres ganadores de la segunda ronda de este minitorneo",
+      "hipotesis": "estuvo integrada por los tres ganadores de la segunda ronda de esta mitin",
+      "duracion": 5.61,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "un año más tarde se instaló con oficinas comerciales en canadá",
+      "hipotesis": "un año más tarde se instaló con oficinas comerciales en canadá",
+      "duracion": 5.21,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "y la canción salió de esa conversación",
+      "hipotesis": "y la canción salida de esa conversación",
+      "duracion": 3.63,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "al poco tiempo de comenzar se enfocó en los esfuerzos antiesclavistas",
+      "hipotesis": "al poco tiempo de comenzar se fue cuen los escuelas antiesclavista",
+      "duracion": 5.35,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "es por ende clave para el transporte en el valle de ferganá",
+      "hipotesis": "es por ende clave para el transporte en el valle de fergana",
+      "duracion": 4.31,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "el partido tampoco concedió la necesaria importancia a la actividad sindical",
+      "hipotesis": "el partido taupo concedió la necesaria importancia a la actividad sindical",
+      "duracion": 5.57,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "pero se siente increíblemente precioso ahora",
+      "hipotesis": "pero se siente incrememente precioso ahora",
+      "duracion": 3.95,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cursó sus estudios primarios y secundarios en la provincia de la pampa",
+      "hipotesis": "cursó sus estudios primarios y secundarios en la provincia de la pampa",
+      "duracion": 5.03,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "darwinista convencido sus trabajos son la síntesis de sus investigaciones anatómicas y zoológicas",
+      "hipotesis": "debilita convencido su trabajo son la síntesis de sus investigaciones anatómicas y solón",
+      "duracion": 6.15,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "la reina mora construye nidos en forma de copa con materias vegetales variadas",
+      "hipotesis": "la reina mora construyenido en forma de copa con materia peeta es variada",
+      "duracion": 5.93,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "florece de septiembre a octubre fructifica en noviembre",
+      "hipotesis": "florece de septiembre a octubre sutica noviembre",
+      "duracion": 4.17,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "no hay computadoras ni tampoco acceso a internet",
+      "hipotesis": "no hay computadora mita poco acceso internar",
+      "duracion": 3.77,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "tiene heladas más frecuentes que en el norte de la provincia",
+      "hipotesis": "tiene la damas frecuentes que el norte de la provincia",
+      "duracion": 3.81,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "de laura cardoso hija nieta y bisnieta de portugueses",
+      "hipotesis": "de laura cardoso hija mienta y disneta de portones",
+      "duracion": 6.54,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "es además el noveno de toda la trayectoria musical de la banda",
+      "hipotesis": "es además el noveno de toda la trayectoria musical de la banda",
+      "duracion": 6.22,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "periodo donde el grupo se encontraba lanzando su primer álbum lejos del hombre",
+      "hipotesis": "periodo donde el grupo se encontraba lanzando su primer abu lejos de nombre",
+      "duracion": 6.47,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "estaba ubicado detrás de la casa de waldo y clara",
+      "hipotesis": "estaba ubicado de tras de la casa de guano y clara",
+      "duracion": 5.68,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "desde muy joven luchó por la democracia militando en el partido aprista peruano",
+      "hipotesis": "desde muy joven luchó por la democracia militando en el partido aprista peruano",
+      "duracion": 8.34,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "se recolecta durante la floración que tiene lugar a finales del verano",
+      "hipotesis": "se recolecta durante la floración que tiene lugar a finales del verano",
+      "duracion": 5.46,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "en filosofía consideró el conocimiento como conjunción entre pensamientos y experiencia",
+      "hipotesis": "en filosofía considera un conocimiento como conjunción entretenimientos y experiencia",
+      "duracion": 6.9,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "este el más abundante en el organismo",
+      "hipotesis": "este es el más abundante en el organismo",
+      "duracion": 3.95,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "son plantas perennes con el tallo corto o muy reducido",
+      "hipotesis": "son plantas perennes con el tallo corto o muy reducido",
+      "duracion": 4.78,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "tras aquello el feudo con undertaker terminó",
+      "hipotesis": "las aquelo el feudo con undertake a tonino",
+      "duracion": 4.13,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "necesita un compuesto que contenga humus y humedad suficiente en verano",
+      "hipotesis": "necesita un compuesto que contenga un musumea suficiente en verano",
+      "duracion": 6.33,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "durante la primera edad sauron sirvió a morgoth como su lugarteniente",
+      "hipotesis": "durante la primera era tzara sirvió a morgoth como su lugar teniente",
+      "duracion": 6.94,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "todos estos objetos se dividen en muchas colecciones",
+      "hipotesis": "todos esos oblatos se dividen en muchos colecciones",
+      "duracion": 4.67,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "todas compuestas por glenn danzig excepto trouble por jerry leiber y mike stoller",
+      "hipotesis": "dos compuestas por blandas exoc abol por level ver y micol",
+      "duracion": 7.48,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "su presidente es rafael fontana",
+      "hipotesis": "su presidente es rafael fontana",
+      "duracion": 4.35,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "tuvo menor kilometraje que su homónima masculina aunque con similares características que esa",
+      "hipotesis": "tuvo menorqui lo metraje que su moria masculina aunque con similares traceríticas que es",
+      "duracion": 8.27,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "colegio de estudios de computación digital",
+      "hipotesis": "colegio de estudios de cupulación gital",
+      "duracion": 3.63,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "un brazo humano en comparación tiene siete grados de libertad",
+      "hipotesis": "un brauno en comparación tiene siete grados de libertad",
+      "duracion": 5.43,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "en cuanto a otros dos manuscritos vitruvio no están directamente conectados con vitruvio",
+      "hipotesis": "en cuanto otros dos manuscritos vitruvio no está han directamente conectados con vitruvio",
+      "duracion": 8.31,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "su apodo es el cuervo",
+      "hipotesis": "su apodo es el cuerpo",
+      "duracion": 3.34,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "sus especies se distribuyen por el sur de asia y oceanía",
+      "hipotesis": "sus especies se distribuyen por el sur de asia y osadía",
+      "duracion": 4.67,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "no debe ser confundido con la familia herpesvirus",
+      "hipotesis": "no de es el bonfundio una familia herpesvirus",
+      "duracion": 5.25,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "los motores de combustión interna estaban disponibles con distintas potencias",
+      "hipotesis": "lo motores de conmoción terna estaban disponibles con distintas potencias",
+      "duracion": 5.71,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "ha dirigido y diseñado la reciente producción del teatro mariinski de el cascanueces",
+      "hipotesis": "ha dirigido y diseñado onain de producciones teatro manifi del cascanueces",
+      "duracion": 5.71,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "antes de ejecutarse un violento temporal lo hundió en su mismo fondeadero",
+      "hipotesis": "ante dejarse un directo temporal y un dio en sumido fondeadero",
+      "duracion": 5.97,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "el rechazo fue confirmado por la corte constitucional federal en el caso de lübeck",
+      "hipotesis": "el rechazo fue confirmado por la corte cocina federal casal dove",
+      "duracion": 6.29,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "además es considerado el máximo ídolo de dicho club",
+      "hipotesis": "además es considerado el máximo ídolo de hecho clave",
+      "duracion": 4.85,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "salvo en la comunidad valenciana no se fabrican en ningún otro lugar del mundo",
+      "hipotesis": "savona comida valenciana no se fabrica ninguno toluca del mundo",
+      "duracion": 5.61,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "los capiteles y canecillos están decorados con bolas figuras vegetales animales y humanas",
+      "hipotesis": "los capiteles y canecillo están decorados con bolas figuras vegetales animales y humanas",
+      "duracion": 7.77,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "la loza medieval decorada con esmaltes tiene su precedente en el extremo oriente",
+      "hipotesis": "la someramecorada con esmaltes tiene su presidente en el extremo diente",
+      "duracion": 6.11,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "sin embargo esta norma tampoco se cumplió",
+      "hipotesis": "sin embargo esta norma tampoco se cumplido",
+      "duracion": 3.99,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "por orden suya se adquirió el palacio de catete para sede de la presidencia",
+      "hipotesis": "por orden suya se arquidió el palacio de cadete para sede de la presidencia",
+      "duracion": 6.4,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "tenía el grado de capitán",
+      "hipotesis": "tenía el grado de capitán",
+      "duracion": 3.34,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "de un modo similar su novela marciano vete a casa",
+      "hipotesis": "de un modo similar su novela marciano vete a casa",
+      "duracion": 5.79,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "la población de san rafael nació como una extensión de la ciudad de heredia",
+      "hipotesis": "la población de san rafael nace como una extensión de la ciudades heredia",
+      "duracion": 6.51,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "desde ese momento finrod emprende la búsqueda de un lugar idóneo para esta misión",
+      "hipotesis": "desde ese momento finrod emprende la búsqueda de un lugar iconio para esta misión",
+      "duracion": 7.05,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "ambas localizadas en el área conocida como old town torrance",
+      "hipotesis": "ambas localizadas en el área conocida como ottorins",
+      "duracion": 6.15,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "la cabecera municipal es la villa de san salvador el verde",
+      "hipotesis": "la cabecera municipal es la villa de san salvador el verde",
+      "duracion": 5.21,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "el álbum fue producido por luciano rojas y rodrigo aboitiz",
+      "hipotesis": "el álbum fue producido por luciano rojas y rodrigo a bois",
+      "duracion": 5.93,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "sin embargo ninguna otra grabación del grupo ganó popularidad",
+      "hipotesis": "sin embargo ninguna otra grabación del grupo ganó popularidad",
+      "duracion": 5.97,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "trasladado a lima estudió en el colegio jesuita y el liceo carolino",
+      "hipotesis": "trasladado a lima estudió en el colegio jesuita y el liceo carolina",
+      "duracion": 6.94,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "quinn pelea con batman pero es derrotada y encarcelada",
+      "hipotesis": "kim pelea con batman pero es derrotada y encarcelada",
+      "duracion": 5.75,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "es famoso por su tiempo peligrosamente errático",
+      "hipotesis": "es famoso por su tiempo peligrosamente errático",
+      "duracion": 4.6,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "poseen en la garganta rayas verticales grisáceas",
+      "hipotesis": "poseen en la garganta rollos verticales grisáceas",
+      "duracion": 5.71,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "es autor de tres libros sobre la historia de la espectroscopía y la fotometría",
+      "hipotesis": "en sator de tres libros sobre la estrada en la espesosia y la foto me tría",
+      "duracion": 7.77,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "el resultado fue su comienzo en el culturismo",
+      "hipotesis": "el resultó fue su comienzo en el culturismo",
+      "duracion": 4.74,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "los temas se repiten pero el tratamiento es diferente",
+      "hipotesis": "los temas se repite en toreramiento es diferente",
+      "duracion": 4.89,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "sus ciudades tienen algo de vegetal",
+      "hipotesis": "sus ciudades tienen algo de vegetal",
+      "duracion": 4.53,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "esta especie se caracteriza por el vientre oscuro con pequeñas manchas blancas",
+      "hipotesis": "esta especie se caracteriza por el vientre oscuro con pequeñas manchas blancas",
+      "duracion": 6.65,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "se encuentra en el congo",
+      "hipotesis": "se encuentra en el congo",
+      "duracion": 3.16,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "sirve de sede habitual al sunderland association football club",
+      "hipotesis": "sirve de sede habitual al sunderlan a secesión fútbol clap",
+      "duracion": 6.11,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "posteriormente fue hombre de confianza del gobernador de chile mariano osorio",
+      "hipotesis": "posteriormente fue hombre de confianza del gobernado el chile mariano osorno",
+      "duracion": 7.33,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "finalmente la ley en cuestión repartió las tierras entre habitantes del municipio",
+      "hipotesis": "finalmente la ley en cuestión repartió las tierra entre habitantes del municipio",
+      "duracion": 6.07,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "el agua del grifo no es apta para consumo humano",
+      "hipotesis": "el agua del grifo no es apta para cuchumatan",
+      "duracion": 4.85,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "la república checa clasificó dos barcos en esta disciplina",
+      "hipotesis": "la república checa clasificó dos barcos en esta visible",
+      "duracion": 6.54,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "desde la presa sale el canal auxiliar de urgell",
+      "hipotesis": "desde la presa sale el canal auxiliar de culpa",
+      "duracion": 5.14,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "su sede se encontraba en la isla de delos",
+      "hipotesis": "su sede se encontraba en la isla de delos",
+      "duracion": 4.56,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "se aplica en estudios sobre cognición psicofísica psicometría marketing y ecología",
+      "hipotesis": "se aplica en estudios sobre consin cinco física si cometía margin y coloca",
+      "duracion": 8.16,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "estudió en la southampton solent university donde comenzó sus estudios de derecho",
+      "hipotesis": "estudió en ansano solo y university donde comenzó su intuicione hecho",
+      "duracion": 8.31,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "se interesó por orquídeas y mariposas",
+      "hipotesis": "se interesó por orquídeas y mariposas",
+      "duracion": 5.39,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "las levaduras pueden ser haploides o diploides según el estadio del ciclo",
+      "hipotesis": "las nevadas pueden ser a clures o diploide según el estadio del sí",
+      "duracion": 6.94,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "participó de forma activa como barco patrulla de los convoyes del ártico",
+      "hipotesis": "participó de formativa como barco patrulla de los convoyes de lara",
+      "duracion": 6.76,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "tiene patas cortas la parte trasera de su cuerpo es redonda",
+      "hipotesis": "tiene patas cortas la parte trasera de su cuerpo es radomo",
+      "duracion": 6.33,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "ninguno de los organizadores ni siquiera aquellos que se encontraban en activo fue perseguido",
+      "hipotesis": "ninguno de los organizadores lisier a aqueos que se encontraban en altivo fue perseguido",
+      "duracion": 7.59,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "tampoco se hace referencia a que sea prima de lafayette",
+      "hipotesis": "tampoco se ata referencia a que se ha prima de la fallece",
+      "duracion": 5.5,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "juntos escribieron y grabaron siete canciones",
+      "hipotesis": "juntos escribieron y grabaron siete canciones",
+      "duracion": 5.5,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "ésta situación ha cambiado con el paso del tiempo",
+      "hipotesis": "esta situación ha cambiado con el paso del tiempo",
+      "duracion": 5.21,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "las bases de datos pueden establecer y gestionar muchas colecciones al mismo tiempo",
+      "hipotesis": "las bases de datos pueden establecer y gestionar muchos colecciones al mismo tiempo",
+      "duracion": 7.48,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "escribió un ensayo sobre virginia woolf",
+      "hipotesis": "escribió un ensayo sobre virginia",
+      "duracion": 4.53,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "quinto pazmiño fue elegido por el canciller ricardo patiño como asesor anticorrupción",
+      "hipotesis": "incoado fue elegido para canciller ricardo partió comunes anticolon",
+      "duracion": 7.77,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "luego de que el monstruo viola a la esposa de keller la mata",
+      "hipotesis": "nueva de almacena les posadero",
+      "duracion": 5.07,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "época en que estaba en guerra nuestro país con perú",
+      "hipotesis": "putaen que estaba en guerras estupas con pero",
+      "duracion": 5.25,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "en el exterior hubo un auditorio para cien personas y un anfiteatro",
+      "hipotesis": "en el exterior hubo narito rio para simpson silente aso",
+      "duracion": 5.32,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "ha trabajado con varios artistas ha grabado con varios nombres artísticos como mr",
+      "hipotesis": "ha trabajado con varios artistas ha grabado con varios nombres artísticos como mr",
+      "duracion": 7.48,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "la imagen procesiona con trono y vestimenta",
+      "hipotesis": "la imagen procesiona con trono y vestimenta",
+      "duracion": 4.24,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "se encontraba situada en el recinto del palacio",
+      "hipotesis": "se encontraba situada en el recinto del palacio",
+      "duracion": 4.78,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "dice que le gustó más el autorretrato de émile bernard",
+      "hipotesis": "dice que le gusto más el auto retrato de milenar",
+      "duracion": 5.75,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "originaria de oahu en hawái",
+      "hipotesis": "originaria de bajo en hawai",
+      "duracion": 3.81,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "la sede del condado es elizabeth",
+      "hipotesis": "la sede del condado es el s",
+      "duracion": 6.22,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "ambos sexos experimentan un aumento del ritmo cardíaco",
+      "hipotesis": "ambas cerdos experimentan un aumento del ismo cardiaco",
+      "duracion": 5.07,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "este monte fue la única parte que no fue anegada durante las inundaciones",
+      "hipotesis": "este monte elamita parte quien no canedada de landers y tienda iones",
+      "duracion": 6.22,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "su hábitat natural son los pastizales templados",
+      "hipotesis": "su hábitat natural son los pastizales con clavos",
+      "duracion": 4.53,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "esta situación ha llevado a la actividad sísmica en el pasado",
+      "hipotesis": "es la situación ha llevado a la actividad sísmica en el asa",
+      "duracion": 6.04,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "algunas fuentes sugieren que echavarría empezó a pelear en las calles por dinero",
+      "hipotesis": "algunas fuentes sugieren que se varía empezó a pelear en la calle es por dinero",
+      "duracion": 5.86,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "era judío nacido en viena",
+      "hipotesis": "era judío nacido en viena",
+      "duracion": 3.45,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "el resto de cuerpos fueron trasladados a un lugar indeterminado",
+      "hipotesis": "el resto de cuerpos fueron trasladados a un lugar indeterminado",
+      "duracion": 6.15,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "esta facultad es una de las instituciones más antiguas de la universidad",
+      "hipotesis": "esta facultad es una de las instituciones más antiguas de la universidad",
+      "duracion": 7.48,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "la meseta forma parte de la meseta del colorado",
+      "hipotesis": "la meseta forma parte de la meseta del colorado",
+      "duracion": 4.96,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "sus dos camaradas sin embargo fueron localizados y muertos",
+      "hipotesis": "sus dos camaradas sin embargo fueron localizados y muertos",
+      "duracion": 4.6,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "está adscrito administrativamente al conservatorio profesional de música núm",
+      "hipotesis": "está asteritó administrativamente al comunerva torio profesional de música nonst",
+      "duracion": 9.64,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "olivia newton john comienza a insultar todo lo de new directions",
+      "hipotesis": "oliver ito en jon comienza a insultar todo lo dentición",
+      "duracion": 5.57,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "el trío permaneció al frente del programa hasta su retirada definitiva",
+      "hipotesis": "el trío permaneció al frente del programa hasta su retratirada definitiva",
+      "duracion": 4.89,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "presta homenaje a la serie f zero utilizando elementos de juegos similares y mayor dificultad",
+      "hipotesis": "presto melange la serie ferro utilizando elementos de juego similares y mayor dificultad",
+      "duracion": 7.55,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cada par incluye la oposición de un personaje griego a otro romano",
+      "hipotesis": "cada parece la oposición de un personaje griego a otro romano",
+      "duracion": 7.01,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "la nanotecnología es la ingeniería de sistemas funcionales a escala molecular",
+      "hipotesis": "la nanotecnología es la ingeniería de sistemas pasionales a escala molecular",
+      "duracion": 7.41,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "siendo la primera vuelta olímpica de la copa mercosur",
+      "hipotesis": "siendo la primera vuelta alipica de la copa mercosur",
+      "duracion": 5.68,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "las actuaciones en vivo del trío eran de notable calidad musical",
+      "hipotesis": "las acciones en vivo del trío eran de notable calidad musical",
+      "duracion": 5.97,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "una subespecie ssp",
+      "hipotesis": "una subespecie ssp",
+      "duracion": 4.35,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "contiene una fuente de fenilalanina",
+      "hipotesis": "contiene una fuente de fenilalanina",
+      "duracion": 4.42,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "el sostenedor del establecimiento es la corporación municipal gabriel gonzález videla",
+      "hipotesis": "el sostenedor del establecimiento es la corporación municipal gabriel gonzález videla",
+      "duracion": 7.05,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "su dirección general es sureste noroeste",
+      "hipotesis": "su dirección general es sureste noroeste",
+      "duracion": 3.77,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "colaboración cochrane es la principal organización que produce y financia revisiones sistemáticas",
+      "hipotesis": "colaboración cochrane es la principal organización que produce y financia revisiones sistemáticas",
+      "duracion": 8.92,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "orad pues que vuestra huída no sea en invierno ni en sábado",
+      "hipotesis": "hora pues que vuestra huida no se ha en invierno mienta",
+      "duracion": 5.68,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "en este pueblo nacieron la dra",
+      "hipotesis": "en este pueblo nacieron la dra",
+      "duracion": 4.2,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "personajes particulares viajeros en búsqueda de la felicidad con ambientación surrealista y estilo minimalista",
+      "hipotesis": "personajes particulares viajero en búsqueda de la felicidad con la ambientación sobrealista y estilo minimalista",
+      "duracion": 10.21,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "el lanzamiento ceremonial fue realizado por reggie jackson",
+      "hipotesis": "el lanzamiento ceremonial fue realizado por reglas",
+      "duracion": 5.86,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "se realizó un videoclip para la canción",
+      "hipotesis": "se realizó videoclip para la canción",
+      "duracion": 4.35,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "este trabajo le permitió el contacto con la realidad y desarrolló su conciencia social",
+      "hipotesis": "este trabajo le permitió el contacto con la realidad y desarrolló su conciencia social",
+      "duracion": 7.41,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "algunos de los mejores modelos de automóviles son ficticios diseñados por bizarre creations",
+      "hipotesis": "laguna de los neore malos automóviles son ficticia diseñada por visados",
+      "duracion": 5.93,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "es posible distinguir fases en el desarrollo del federalismo australiano",
+      "hipotesis": "es posible estilizaces en el desarrollo del federalismo australiano",
+      "duracion": 4.67,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "rose rita escucha que mrs",
+      "hipotesis": "rose rita escucha que mr",
+      "duracion": 4.24,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "impulsó la creación del colegio de bachilleres y de la universidad autónoma metropolitana",
+      "hipotesis": "impulsó la creación de calia de bachiller y de la uriarte metropolitana",
+      "duracion": 5.43,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "sus competidores son asistente de google microsoft cortana amazon alexa y samsung bixby",
+      "hipotesis": "sus competidores son asistente aguanto oscarta la amazona lesa y salones",
+      "duracion": 6.47,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "son elementos importantes para comprender la historia de los libros",
+      "hipotesis": "son elementos importantes para comprende la historia de los libros",
+      "duracion": 4.71,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "asimismo publicó escritos en el anonimato",
+      "hipotesis": "así mismo público credos en el animato",
+      "duracion": 4.89,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "movimiento liderados por las iglesias y estudiantes desarrollaron sus propias estructuras organizacionales sostenibles",
+      "hipotesis": "movimiento liderados por las iglesias estudiantes desarrollaron sus propias estructuras reinconales sostenibles",
+      "duracion": 9.82,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "no son muchos los restos de inscripciones que nos han llegado",
+      "hipotesis": "no son muchos los restos descripciones que no salgado",
+      "duracion": 4.13,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "esto hiere a macha sobremanera",
+      "hipotesis": "esto hiere a macha sobre manera",
+      "duracion": 3.99,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "janet maslin de the new york times dijo que mr",
+      "hipotesis": "janet maslin de de nuyts dijo que mr",
+      "duracion": 4.45,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "es nutricionista",
+      "hipotesis": "es nutricionista",
+      "duracion": 2.98,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "es miembro del equipo nutrixxion abus",
+      "hipotesis": "es miembro del equipo no creción abus",
+      "duracion": 4.02,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "fue socio fundador de la asociación de la prensa de sevilla",
+      "hipotesis": "fue socio fundador de la asociación de la prensa de sevilla",
+      "duracion": 4.17,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "dio clases en las universidades tanto de pensilvania como de oklahoma",
+      "hipotesis": "dio clases en las universidades tanto de pensilvania como de graham",
+      "duracion": 4.53,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "es despertado por su tío",
+      "hipotesis": "este expertado por su tío",
+      "duracion": 3.81,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "perdió la pelea por sumisión en la tercera ronda",
+      "hipotesis": "perdió la pelea por sumisión en la tercera ronda",
+      "duracion": 5.14,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "william white",
+      "hipotesis": "williams",
+      "duracion": 2.55,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "aquí no hay lamentos femeninos por causa de los hombres",
+      "hipotesis": "a final eventos geminadas por casa de los hombres",
+      "duracion": 4.53,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "el cráter romeo se superpone a su lado oriental",
+      "hipotesis": "el cráter y homeos superpone a su lado oriental",
+      "duracion": 5.61,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "además no se utiliza el aro",
+      "hipotesis": "además no se utiliza el aro",
+      "duracion": 4.35,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "es originaria de las molucas",
+      "hipotesis": "es originaria de las molucas",
+      "duracion": 5.14,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "además fun",
+      "hipotesis": "además fun",
+      "duracion": 3.27,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "el edificio pertenece al modelo de castillos conocido como escuela de valladolid",
+      "hipotesis": "el edificio pertenece al modelo de castillos conocido como escuela de valladolid",
+      "duracion": 7.55,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "el resto de los vanos ventanas y balcones llevaban rejería de forja",
+      "hipotesis": "el resto de los vanos ventanas y balcones llevaban rejería de forja",
+      "duracion": 7.77,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "fue elegido en ambas temporadas en el mejor quinteto defensivo de la conferencia",
+      "hipotesis": "fue elegido en ambas temporadas en el mejor quinteto defensivo de la conferencia",
+      "duracion": 6.69,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "ya que lugar está ligado a la historia de la ascensión de jesucristo",
+      "hipotesis": "y aten lugar está ligado a la historia de la censitaristo",
+      "duracion": 6.11,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "actualmente es el vicepresidente de sudán del sur",
+      "hipotesis": "actualmente es el vice presidente de sudand el sur",
+      "duracion": 5.25,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "disparó contra jackson quien sobrevivió y pasó ocho meses en prisión",
+      "hipotesis": "disparó con trajano que en sobrevivió y pasó ocho meses en prisión",
+      "duracion": 6.65,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "se parece a la moro",
+      "hipotesis": "se parece a la moro",
+      "duracion": 3.7,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "se veía las condiciones como actor voz dicción",
+      "hipotesis": "se veía las condiciones como actor boston",
+      "duracion": 5.39,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "esto parecería indicar que su función es solo la de percibir la luz",
+      "hipotesis": "esto parecería indicar que sus funciones corola de percibidos",
+      "duracion": 4.71,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "este enfoque elimina carpetas separadores y electrolitos líquidos",
+      "hipotesis": "este enfoque elimina carpetas se paradores y electrolitos litios",
+      "duracion": 5.86,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "su primera obra la novela inside la escribió durante una temporada en alicante",
+      "hipotesis": "su primera obra la novela insola escribió durante una temporada en alicante",
+      "duracion": 6.22,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "esta escultura está actualmente expuesta en el museo del louvre en parís",
+      "hipotesis": "es escultura estatualmente expuesta en el museo de lujo en parís",
+      "duracion": 6.29,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "fue un ornitólogo pionero que describió numerosas especies de aves en la india",
+      "hipotesis": "fue un ornitólogo pionero que describió numerosas especies de aves en la india",
+      "duracion": 5.5,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "acuérdate de mí dios mío para bien",
+      "hipotesis": "acuerda te de mitin para bien",
+      "duracion": 3.45,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "la probabilidad de absorción casi simultánea de dos fotones es extremadamente baja",
+      "hipotesis": "la problidad soción cases montana de dos fotones e estrenada mente baja",
+      "duracion": 5.32,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "se le ha considerado el descubridor de antonio lópez torres",
+      "hipotesis": "se la considerado el descubridor de antonia o pastora",
+      "duracion": 4.27,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "anteriormente lo había practicado en varias oportunidades con uno de sus amigos",
+      "hipotesis": "anteriormente lo vía practicado en varias oportunidades con un asumido",
+      "duracion": 4.99,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "el consejo provincial se sentó en napier",
+      "hipotesis": "el consejo provincial se sentó en la piel",
+      "duracion": 3.84,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "ha jugado con el tampico y con el cruz azul",
+      "hipotesis": "ha jugado con el tampico y con el cruza fu",
+      "duracion": 5.28,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "casi todos son cristianos católicos y hay numerosos edificios religiosos en la isla",
+      "hipotesis": "casi todos son cristianos católicos y hay numerosos edificios religiosos en la isla",
+      "duracion": 6.15,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "actualmente en azerbaiyán funciona el sistema bancario doble fundada en los principios del mercado",
+      "hipotesis": "actualmente en azerbayán función el sistema bancario doble fundada en los principios del mercado",
+      "duracion": 7.59,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "no sea que te hartes de ella y la vomites",
+      "hipotesis": "no sea que te artes de ella y la vómitos",
+      "duracion": 4.85,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "más tarde es devuelto a su propio tiempo",
+      "hipotesis": "más tarde es de vuelto su propio tiempo",
+      "duracion": 4.35,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "sin embargo hay evidencias de asentamientos durante los períodos preclásico y clásico",
+      "hipotesis": "sin embargo hay evidencias de asentamientos durante los periodos preclásico y clásico",
+      "duracion": 7.77,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "típicamente comen la pulpa y el jugo desechando las semillas y la fibra",
+      "hipotesis": "típicamente como en la pulpa y el jugo de se chando las semillas y la fibra",
+      "duracion": 7.12,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "afortunadamente pudo recuperarse y reanudar su brillante carrera",
+      "hipotesis": "afortunadamente pudo recuperar se drenadar su brillante carrera",
+      "duracion": 5.61,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "los dragones restantes pronto siguieron su ejemplo",
+      "hipotesis": "los dragones estantes pronto siguieron su ejemplo",
+      "duracion": 3.81,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "humbert fam",
+      "hipotesis": "humberto",
+      "duracion": 3.09,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "aproximadamente en la segunda quincena del mes de agosto",
+      "hipotesis": "aproximadamente la segunda genciana del mes de agosto",
+      "duracion": 4.17,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "ha sido calificado de el más fino y delicioso evangelio ilustrado conocido",
+      "hipotesis": "ha sido calificado de el más fino y delicioso evangelio ilustrado conocido",
+      "duracion": 6.33,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "su indumentaria era completamente blanca con una franja en diagonal azul",
+      "hipotesis": "su indumentaria era completamente blanca con una franja de oral azul",
+      "duracion": 5.68,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "asimismo empezó a trabajar como ingeniero en el sector de la construcción",
+      "hipotesis": "asimismo empezó a trabajar como ingeniero en el sector de la construcción",
+      "duracion": 4.96,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "clank debe demostrar la inocencia de su amigo y encontrar al verdadero ladrón",
+      "hipotesis": "frank debe de mostrar la inocencia de su amigo y contra al verdadero ladro",
+      "duracion": 5.79,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "más tarde logró la radicación de familias expulsadas de la colonia del sacramento",
+      "hipotesis": "más tarde logró la radicación de familias expulsadas de la colonia del sacramento",
+      "duracion": 6.76,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "en venezuela se tienen registros de esta especie en las siguientes localidades",
+      "hipotesis": "en venezuela se chien en registros de esta especie en las siguientes localidades",
+      "duracion": 7.41,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "es un juego de colaboración entre los amigos",
+      "hipotesis": "es un juego de jalapación entre los amigos",
+      "duracion": 4.99,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cuenta con la colaboración de pascal obispo",
+      "hipotesis": "cuenta con la colaboración de cascada obispo",
+      "duracion": 4.6,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "el edificio está coronado por una aguja decorativa",
+      "hipotesis": "el edificio está colono por una aguja de curaca",
+      "duracion": 7.08,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "en plena humanitaria labor trece de aquellos bomberos fueron apresados por una columna enemiga",
+      "hipotesis": "emplea humanitaria labor trece de aquellos poderseron apresados por una comuna enemiga",
+      "duracion": 11.51,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "llevó adelante un intenso trabajo en cine",
+      "hipotesis": "lejeune o monte su trabajo en cine",
+      "duracion": 4.96,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "por su parte disney intentó cambiar completamente el diseño del casco del traje",
+      "hipotesis": "por su parte el dieste en tentabió s completamente audicio de casco de ultras",
+      "duracion": 8.09,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "el viejo derecho gótico no conocía por ejemplo ninguna propiedad territorial privada",
+      "hipotesis": "el viejo derecho gatica no conocía por ejemplo ninguna propiedad territorial privada",
+      "duracion": 6.47,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "don cangrejo se desespera más",
+      "hipotesis": "don cangrejo se desesperamas",
+      "duracion": 3.41,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "pero nadie respondió nadie quería tomar la carga",
+      "hipotesis": "pero nadie respondió nadia quería toma la cara",
+      "duracion": 4.31,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "ella usa una cuchilla de carne gigante en la batalla",
+      "hipotesis": "ella usa una cucha de carne gigante en la batalla",
+      "duracion": 5.43,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "juntos establecieron el modelo de pareja romana",
+      "hipotesis": "juntos establecieron el modelo de pareja romana",
+      "duracion": 4.85,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "las hembras ponen un solo huevo que incuban entre mayo y julio",
+      "hipotesis": "las hembras por en un solo huevo que incuban entre mayo y julio",
+      "duracion": 7.73,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "a los siete años comenzó a tocar el violín",
+      "hipotesis": "a los siete años comenzó a tocar el violín",
+      "duracion": 5.32,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "la sociedad española de neurociencia tuvo una larga y complicada fase de creación",
+      "hipotesis": "la socieda española de neurociencia tuvo una larga y complicada fase de creación",
+      "duracion": 7.05,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "actualmente la productora está trabajando para dar el gran paso al mundo del largometraje",
+      "hipotesis": "actualmente la productora está trabajando para dar el gran paso al mundo del largometraje",
+      "duracion": 6.69,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "fue un destacado colaborador del diario el siglo futuro",
+      "hipotesis": "fue un destacado colaborador del diario el sil futuro",
+      "duracion": 5.14,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "esta agua de rosas concentrada se diluye más tarde según se requiera",
+      "hipotesis": "esta agua de rosas concentradas se diluye más tarde se consequera",
+      "duracion": 6.22,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "una vez más las espinacas estuvieron ausentes",
+      "hipotesis": "una vez más las espinaca estuvieron ausentes",
+      "duracion": 4.85,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "le antecedió en ese cargo el dr osvaldo martínez martínez",
+      "hipotesis": "le ante se vian ese cargo el doctor osvaldo martinez martínez",
+      "duracion": 6.65,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "el asterisco indica que una contraseña fue recogida en esa conexión",
+      "hipotesis": "el asterisco indica que una contraseña fue recogida en esa conexión",
+      "duracion": 6.0,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "se la puede encontrar en la república dominicana",
+      "hipotesis": "se la puede encontrar en la república dominicana",
+      "duracion": 4.81,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "durante su historia transitó por distintas posiciones entre la centro izquierda y la derecha",
+      "hipotesis": "durante su historia transito por distintas posiciones entre la centro quiera la derecho",
+      "duracion": 7.55,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "los temas pertenecen a luis alberto spinetta salvo donde se indica",
+      "hipotesis": "los temas pertenecen a luis alberto pinta salvo donde se lic",
+      "duracion": 7.51,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "llegó hasta los portales de angband luchando donde fue hecho prisionero",
+      "hipotesis": "llegó a tal osprtales de ada luchando donde fue hecho prisionero",
+      "duracion": 7.37,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "actualmente es sede de la secretaria de cultura de norte de santander",
+      "hipotesis": "actualmente es sede de la secretaría de cultura de norte de santander",
+      "duracion": 7.19,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "estos códigos cada vez son más frecuentes en otras actividades",
+      "hipotesis": "estos códigos cada de zonas frecuentes en otras actividades",
+      "duracion": 5.21,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "comenzó su carrera en las divisiones menores del deportivo independiente medellín",
+      "hipotesis": "comenzó su carrera en las visiones menores de reportero dependiente medidas",
+      "duracion": 6.22,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "en ella descansan los restos de ramón cárcano y parte de su familia",
+      "hipotesis": "en ella descansan o estos eran cacabe parte desbanda",
+      "duracion": 5.32,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "su otro hijo se llama ángel collado quien sufre de crisis de epilepsia",
+      "hipotesis": "su otro hijo se llama a de quercetin su reedicio epilepsia",
+      "duracion": 5.93,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "fue nombrado en honor al famoso naturalista david attenborough",
+      "hipotesis": "fue nombrado en honor al famoso naturalista david atempor",
+      "duracion": 5.5,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "al noroeste del municipio se encuentra el río armería y al sudeste el coahuayana",
+      "hipotesis": "al noroeste del municipio se encuentra el río armida y al sudeste el co aguana",
+      "duracion": 8.77,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "todo curso de agua está alimentado por una cuenca cuyas aguas avena",
+      "hipotesis": "todo curso de agua está alimentado por una cuenca cuyas aguas ave",
+      "duracion": 5.75,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "es sabido que estos nombramientos contribuyeron a agravar los recelos de aquel gobernador",
+      "hipotesis": "es sabido que estos nombramientos contribuyeron a grabar los recelos de acelgado",
+      "duracion": 7.55,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "en los inicios de la cartografía lunar había recibido otros nombres",
+      "hipotesis": "en los micos de la cartografió lunar había recibido otro donde",
+      "duracion": 5.21,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "murió en los angeles california",
+      "hipotesis": "murió en los aguiles california",
+      "duracion": 2.69,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "se pregunta cuánto ha de tomar de cada especie para esto",
+      "hipotesis": "se pregunta cuanto a de tomar de cada especie para esto",
+      "duracion": 4.67,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "el vídeo fue lanzado junto al de la canción gata gangster",
+      "hipotesis": "el video fue lanzado busto a la canción de ganadas",
+      "duracion": 6.11,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    }
+  ]
+}

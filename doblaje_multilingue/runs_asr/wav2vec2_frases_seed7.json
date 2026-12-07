@@ -1,0 +1,4011 @@
+{
+ "metrics": {
+  "clips": 1000,
+  "wer": 0.04683887827922404,
+  "cer": 0.012052271650077866,
+  "exactas": 716,
+  "minutos": 1.0
+ },
+ "predictions": [
+  {
+   "referencia": "además englund tiene dos hermanos",
+   "hipotesis": "además englun tiene dos hermanos"
+  },
+  {
+   "referencia": "liverpool salió campeón y lograron el ascenso",
+   "hipotesis": "liverpool salió campeón y lograron el ascenso"
+  },
+  {
+   "referencia": "aunque en ocasiones puede llegar a formar un denso matorral como especie dominante",
+   "hipotesis": "aunque en ocasiones puede llegar a formar un denso matorral como especie dominante"
+  },
+  {
+   "referencia": "de fuera vendrá quien de casa te echará",
+   "hipotesis": "de afuera vendrá quien de caza te echará"
+  },
+  {
+   "referencia": "los primeros cartógrafos lunares le dieron nombres diferentes",
+   "hipotesis": "los primeros cartógrafos lunares le dieron nombres diferentes"
+  },
+  {
+   "referencia": "sofía nació y vivió la mayor parte de su vida en caracas venezuela",
+   "hipotesis": "sofía nació y vivió la mayor parte de su vida en caracas venezuela"
+  },
+  {
+   "referencia": "dejó esposa y un hijo",
+   "hipotesis": "dejó esposa y un hijo"
+  },
+  {
+   "referencia": "y en tipos de vientos que recorren grandes distancias ocurre el mismo proceso",
+   "hipotesis": "y en tipos de vientos que recorren grandes distancias ocurre el mismo proceso"
+  },
+  {
+   "referencia": "las competiciones se realizaron en el campo de tiro pampas de la ciudad croata",
+   "hipotesis": "las competiciones se realizaron en el campo de tiro pampas de la ciudad croata"
+  },
+  {
+   "referencia": "el alto urola era una subcomarca que vivía casi totalmente de la industria siderúrgica",
+   "hipotesis": "el alto urola era una subcomarca que vivía casi totalmente de la industria psiderúrgica"
+  },
+  {
+   "referencia": "sin embargo el nombre río swan se mantuvo en uso informal durante muchos años",
+   "hipotesis": "sin embargo el nombre río suan se mantuvo en uso informal durante muchos años"
+  },
+  {
+   "referencia": "su territorio está conformado por el sistema de topoformas de la sierra alta compleja",
+   "hipotesis": "su territorio está conformado por el sistema de topoformas de la sierra alta compleja"
+  },
+  {
+   "referencia": "tenían la importancia de servir como núcleos de conexión del poblamiento",
+   "hipotesis": "tenían la importancia de servir como núcleos de conexión del poblamiento"
+  },
+  {
+   "referencia": "es parte del conglomerado grupo continental",
+   "hipotesis": "es parte del conglomerado grupo continental"
+  },
+  {
+   "referencia": "este sistema vocálico es el mismo del latín vulgar",
+   "hipotesis": "este sistema vocálico es el mismo del latín vulgar"
+  },
+  {
+   "referencia": "nombrado obispo de albarracín renunció a la mitra",
+   "hipotesis": "nombrado obispo de al barracín renunció la mitra"
+  },
+  {
+   "referencia": "en este distrito se encuentra la basílica ortodoxa epifanía del señor",
+   "hipotesis": "en este distrito se encuentra la basílica ortodoxa epifanía del sr"
+  },
+  {
+   "referencia": "perteneció a una familia de juristas y regidores de la villa de albacete",
+   "hipotesis": "perteneció a la familia de juristas y regidores de la villa de albacete"
+  },
+  {
+   "referencia": "escudo que siguió siendo el de la diputación hasta su extinción",
+   "hipotesis": "escudo que siguió siendo el de la diputación hasta su extinción"
+  },
+  {
+   "referencia": "es una planta tan útil",
+   "hipotesis": "es una planta tan útil"
+  },
+  {
+   "referencia": "la información es almacenada en una base datos relacional",
+   "hipotesis": "la información es almacenada en una base datos relacional"
+  },
+  {
+   "referencia": "se especula con la posibilidad de que fuera un liberto de cicerón",
+   "hipotesis": "se especula con la posibilidad de que fuera un liberto de cicerón"
+  },
+  {
+   "referencia": "mientras tanto se ganaba la vida como ilustrador para periódicos",
+   "hipotesis": "mientras tanto se ganaba la vida como ilustrador para periódicos"
+  },
+  {
+   "referencia": "la niña chole se interpuso gritando con angustia",
+   "hipotesis": "la niña chole se interpuso gritando con angustia"
+  },
+  {
+   "referencia": "las elecciones presidenciales de julio dieron asimismo la victoria a bouterse",
+   "hipotesis": "las elecciones presidenciales de julio dieron asimismo la victoria a buterse"
+  },
+  {
+   "referencia": "el estilo de la construcción pertenece al orden arquitectónico jónico",
+   "hipotesis": "el estilo de la construcción pertenece al orden arquitectónico jónico"
+  },
+  {
+   "referencia": "la propuesta del alcalde fue aprobada unánimemente por el ayuntamiento de stratford",
+   "hipotesis": "la propuesta del alcalde fue aprobada unánimemente por el ayuntamiento de stratford"
+  },
+  {
+   "referencia": "está enfocada para niños de entre seis y quince años",
+   "hipotesis": "está enfocada para niños en tre seis y quince años"
+  },
+  {
+   "referencia": "se encuentra desde el sur de texas hasta la argentina",
+   "hipotesis": "se encuentra desde el sur de texas hasta la argentina"
+  },
+  {
+   "referencia": "el estudio tiene una larga historia",
+   "hipotesis": "el estudio tiene una larga historia"
+  },
+  {
+   "referencia": "en derecho se refiere al momento posterior respecto de un acto o hecho jurídico",
+   "hipotesis": "en derecho se refiere al momento posterior respecto de un acto o hecho jurídico"
+  },
+  {
+   "referencia": "aparece como divagante ocasional en el noroeste de europa",
+   "hipotesis": "aparece como divagante ocasional en el noreste de europa"
+  },
+  {
+   "referencia": "toru yoshida",
+   "hipotesis": "toru yoshida"
+  },
+  {
+   "referencia": "estas inestables discusiones fronterizas causaron mucha tensión entre los dos reinos",
+   "hipotesis": "estas inestables discusiones fronterizas causaron mucha tensión entre los dos reinos"
+  },
+  {
+   "referencia": "el año siguiente se designaron los ganadores nacionales y europeos",
+   "hipotesis": "el año siguiente se designaron los ganadores nacionales y europeos"
+  },
+  {
+   "referencia": "su hermano es el veterano productor ferry bron",
+   "hipotesis": "su hermano es el veterano productor ferri bron"
+  },
+  {
+   "referencia": "chan tiene un hermano menor y su hermana",
+   "hipotesis": "chan tiene un hermano menor y su hermana"
+  },
+  {
+   "referencia": "obtiene un doctorado",
+   "hipotesis": "obtiene un doctorado"
+  },
+  {
+   "referencia": "tras los saicos flores recibió una beca para estudiar en estados unidos",
+   "hipotesis": "tras los saicos flores recibió una beca para estudiar en estados unidos"
+  },
+  {
+   "referencia": "supongamos que somos unos vendedores de coches",
+   "hipotesis": "supungamos que somos unos vendedores de coches"
+  },
+  {
+   "referencia": "ocurren en laderas y partes profundas de los arrecifes",
+   "hipotesis": "ocurren en laderas y partes profundas de los arrecifes"
+  },
+  {
+   "referencia": "en teatro ha dirigido varias obras",
+   "hipotesis": "en teatro ha dirigido varias obras"
+  },
+  {
+   "referencia": "es el lugar más viejo en shropshire adonde hay habitantes ahora",
+   "hipotesis": "es el lugar más viejo en schrofshire donde hay habitantes ahora"
+  },
+  {
+   "referencia": "siempre aparecen en áreas de fácil acceso",
+   "hipotesis": "siempre aparecen en áreas de fácil acceso"
+  },
+  {
+   "referencia": "ella trató de frenar el calentamiento global liderando programas piloto",
+   "hipotesis": "ella trató de frenar el calentamiento global liderando programas pilotos"
+  },
+  {
+   "referencia": "este proyecto ha recibido una considerable asistencia por parte de industrias militares de israel",
+   "hipotesis": "este proyecto ha recibido una considerable asistencia por parte de industrias militares de israel"
+  },
+  {
+   "referencia": "el condado fue nombrado para el ex gobernador de tennessee newton cannon",
+   "hipotesis": "el condado fue nombrado para el ex gobernador de tennessee newton cannon"
+  },
+  {
+   "referencia": "luego utilizado por su sucesor el ducado de carintia",
+   "hipotesis": "luego utilizado por su sucesor el ducado de carintia"
+  },
+  {
+   "referencia": "diputado provincial de zaragoza en representación del distrito caspe pina",
+   "hipotesis": "diputado provincial de zaragoza en representación del distrito caspepina"
+  },
+  {
+   "referencia": "son epífitas que aparecen en los bosques sombríos saturados de humedad",
+   "hipotesis": "son epífitas que aparecen en los bosques sombríos saturados de humedad"
+  },
+  {
+   "referencia": "el castillo se convirtió en un hervidero de protestantismo en la región",
+   "hipotesis": "el castillo se convirtió en un hervidero de protestantismo en la región"
+  },
+  {
+   "referencia": "es la fantasía de nueva york",
+   "hipotesis": "es la fantasía de nueva york"
+  },
+  {
+   "referencia": "en consiguió con el equipo la football league two",
+   "hipotesis": "en consiguió con el equipo la football league two"
+  },
+  {
+   "referencia": "cuando se usa un arma el tribunal es más cauteloso",
+   "hipotesis": "cuando se usa un arma el tribunal es más cautuloso"
+  },
+  {
+   "referencia": "él es un inventor talentoso y un estratega natural",
+   "hipotesis": "él es un inventor talentoso y un estratega natural"
+  },
+  {
+   "referencia": "hasta entonces sirvió todas las rutas internacionales de yakarta",
+   "hipotesis": "hasta entonces sirvió todas las rutas internacionales de yakarta"
+  },
+  {
+   "referencia": "su precio puede llegar a sobrepasar los mil dólares",
+   "hipotesis": "su precio puede llegar a sobrepasar los mildolares"
+  },
+  {
+   "referencia": "el puerto principal que comunica mitilene con el continente es el pireo",
+   "hipotesis": "el puerto principal que comunica mitelen con el continente es el pireo"
+  },
+  {
+   "referencia": "el jugador tiene que buscar pistas con oliver oken",
+   "hipotesis": "el jugador tiene que buscar pistas con oliver oken"
+  },
+  {
+   "referencia": "actualmente si fuera necesario podrían volverse a poner en servicio",
+   "hipotesis": "actualmente si fuera necesario podrían volverse a poner en servicio"
+  },
+  {
+   "referencia": "gabriel almond era hijo de inmigrantes rusos y ucranianos",
+   "hipotesis": "gabriel almond era hijo de inmigrantes rusos y ucranianos"
+  },
+  {
+   "referencia": "los singles más exitosos lanzados del álbum fueron feel y something beautiful",
+   "hipotesis": "los singles más exitosos lanzados del álbum fueron feel y sumething beautiful"
+  },
+  {
+   "referencia": "en brasil se distribuye por santa catarina y río grande do sul",
+   "hipotesis": "en brasil se distribuye por santa catarina y río grande du sul"
+  },
+  {
+   "referencia": "la clave es conseguir un equilibrio entre el sabor de las especias",
+   "hipotesis": "la clave es conseguir un equilibrio entre el sabor de las especias"
+  },
+  {
+   "referencia": "donna despierta y le da el recado de rose con las palabras lobo malo",
+   "hipotesis": "donna despierta y le da el recado de rose con las palabras lobomal"
+  },
+  {
+   "referencia": "esta versión fue más exitosa en argentina que en brasil",
+   "hipotesis": "esta versión fue más exitosa en argentina que en brasil"
+  },
+  {
+   "referencia": "eso es bueno",
+   "hipotesis": "eso es bueno"
+  },
+  {
+   "referencia": "fueron diseñados para competir con la línea de procesadores celeron de intel",
+   "hipotesis": "fueron diseñados para competir con la línea de procesadores celeron de intel"
+  },
+  {
+   "referencia": "con esta obra monumental culmina y se cierra la tradición gótica de terror",
+   "hipotesis": "con esta obra monumental culmina y se cierra la tradición gótica de terror"
+  },
+  {
+   "referencia": "tiene la posibilidad de ajustar colores y estilos",
+   "hipotesis": "tiene la posibilidad de ajustar colores y estilos"
+  },
+  {
+   "referencia": "este gol fue elegido el gol de la temporada del club londinense",
+   "hipotesis": "este gol fue elegido el gol de la temporada del club londinense"
+  },
+  {
+   "referencia": "lo siento estela",
+   "hipotesis": "lo siento estela"
+  },
+  {
+   "referencia": "el armazón es de duraluminio",
+   "hipotesis": "el armazón es de duraluminio"
+  },
+  {
+   "referencia": "por su parte disney intentó cambiar completamente el diseño del casco del traje",
+   "hipotesis": "pues su parter disney intentó cambiar completamente au diseño deucasco de utrace"
+  },
+  {
+   "referencia": "otros dominios empleados son archive li y archive fo",
+   "hipotesis": "otros dominios empleados son archively y archivefo"
+  },
+  {
+   "referencia": "los ciudadanos peruanos elegirían a cien representantes que formarían dicha asamblea",
+   "hipotesis": "los ciudadanos peruanos elegirían a cien representantes que formarían dicha asamblea"
+  },
+  {
+   "referencia": "el cuerpo de cristo se adapta pesadamente en el regazo de maría",
+   "hipotesis": "el cuerpo de cristo se adapta pesadamente en el regazo de maría"
+  },
+  {
+   "referencia": "japón parece estar muy por detrás en su compromiso para limpiar el lugar",
+   "hipotesis": "japón parece estar muy por detrás en su compromiso para elimpiado en lugar"
+  },
+  {
+   "referencia": "al alguacil local y yo parecemos estar en algún tipo de estación de combustible",
+   "hipotesis": "al alguacil local y yo parecemos estar en algún tipo de estación de combustible"
+  },
+  {
+   "referencia": "flickr ofrece una versión gratuita y otra versión de pago llamada pro",
+   "hipotesis": "flicker ofrece una versión gratuita y otra versión de pago llamada pro"
+  },
+  {
+   "referencia": "es usado principalmente para oficinas y transporte",
+   "hipotesis": "es usado principalmente para oficinas y transporte"
+  },
+  {
+   "referencia": "su alineamiento socialista no declinó en europa sino todo lo contrario",
+   "hipotesis": "su alineamiento socialista no declina en europa sino todo lo contrario"
+  },
+  {
+   "referencia": "esa lesión le mantuvo alejado de los terrenos de juegos durante seis meses",
+   "hipotesis": "esa lesión le mantuvo alejado de los terrenos de juegos durante seis meses"
+  },
+  {
+   "referencia": "la sirena del buque se hacía sonar a medio día los jueves y domingos",
+   "hipotesis": "la sirena del buque se hacía sonar a medio día los jueves y domingos"
+  },
+  {
+   "referencia": "de ambas solo sobrevivieron algunos fragmentos",
+   "hipotesis": "de ambas solo sobrevivieron algunos fragmentos"
+  },
+  {
+   "referencia": "eran tiempos de gran incoherencia política económica y social",
+   "hipotesis": "eran tiempos de gran incoherencia política económica y social"
+  },
+  {
+   "referencia": "callahan es brevemente visto oficiando el funeral de danny glick",
+   "hipotesis": "kalahan es brevemente visto oficiando el funeral de danny glick"
+  },
+  {
+   "referencia": "comprende material temático extra durante la recapitulación",
+   "hipotesis": "comprende material temático extra durante la recapitulación"
+  },
+  {
+   "referencia": "la carrera fue parada debido al empeoramiento de las condiciones climáticas",
+   "hipotesis": "la carrera fue parada debido al empeoramiento de las condiciones climáticas"
+  },
+  {
+   "referencia": "fue un líder competente evitó conflictos importantes y ganó algunas escaramuzas menores",
+   "hipotesis": "fue un líder competente editó conflictos importantes y ganó algunas escaramuzas menores"
+  },
+  {
+   "referencia": "amigo de pío baroja fue pianista amateur y esperantista",
+   "hipotesis": "amigo de pío baroja fue pianista amateur y esperantista"
+  },
+  {
+   "referencia": "cuando ambas se colocan por separado en la cavidad nasal ambas sobreviven",
+   "hipotesis": "cuando ambas se colocan por separado en la cavidad nasal ambas sobreviven"
+  },
+  {
+   "referencia": "en invierno se ocultan en fisuras",
+   "hipotesis": "en invierno se ocultan en fisuras"
+  },
+  {
+   "referencia": "el vídeo fue dirigido por pablo león",
+   "hipotesis": "el video fue dirigido por pabler lemón"
+  },
+  {
+   "referencia": "abarca tareas desde recortar imágenes hasta potentes tareas de diseño profesional",
+   "hipotesis": "abarca tareas desde recortar imágenes hasta potentes tareas de diseño profesional"
+  },
+  {
+   "referencia": "sin embargo su dedicación fundamental sería a la docencia e investigación",
+   "hipotesis": "sin embargo su dedicación fundamental sería a la docencia e investigación"
+  },
+  {
+   "referencia": "estados unidos tiene seis instalaciones localizadas al menos parcialmente en la ciudad de okinawa",
+   "hipotesis": "estados unidos tiene seis instalaciones localizadas al menos parcialmente en la ciudad de okinhawa"
+  },
+  {
+   "referencia": "sus padres fueron jorge huneeus zegers y domitila gana cruz",
+   "hipotesis": "sus padres fueron jorge huneus cegers y domitila gana cruz"
+  },
+  {
+   "referencia": "marty siempre lo llama doc en vez de llamarlo por su primer nombre",
+   "hipotesis": "marty siempre lo llama dob en vez de llamarlo por su primer nombre"
+  },
+  {
+   "referencia": "la cabecera del departamento fue lautaro",
+   "hipotesis": "la cabecera del departamento fue lautaro"
+  },
+  {
+   "referencia": "el aeropuerto frederic chopin es su base principal y principal centro de conexión",
+   "hipotesis": "el aeropuerto frederick chopin es su base principal y principal centro de conexión"
+  },
+  {
+   "referencia": "podría por ejemplo producirse una acumulación de metabolitos en cantidades peligrosas",
+   "hipotesis": "podría por ejemplo producirse una acumulación de metabolitos en cantidades peligrosas"
+  },
+  {
+   "referencia": "tuvieron dos hijos juntos",
+   "hipotesis": "tuvieron dos hijos juntos"
+  },
+  {
+   "referencia": "vitória de setúbal erigió una estatua en su homenaje",
+   "hipotesis": "vitória de setúbal erigió una estatua en su homenaje"
+  },
+  {
+   "referencia": "sin embargo su apelación fue rechazada",
+   "hipotesis": "sin embargo su apelación fue rechazada"
+  },
+  {
+   "referencia": "congregación de mena su salida es en jueves santo",
+   "hipotesis": "congregación de mena su salida es en jueves santo"
+  },
+  {
+   "referencia": "las diputaciones obtenidas por mayoría se repartieron de la siguiente manera",
+   "hipotesis": "las diputaciones obtenidas por mayoría se repartieron de la siguiente manera"
+  },
+  {
+   "referencia": "fue asimismo uno de los fundadores de la revista juan de baños",
+   "hipotesis": "fue asimismo uno de los fundadores de la revista juan de báñez"
+  },
+  {
+   "referencia": "condition roy",
+   "hipotesis": "condition roy"
+  },
+  {
+   "referencia": "ivan participó en la película de walt disney los arqueros del rey entre otras",
+   "hipotesis": "ivan participó en la película de wolt disney los arqueros del rey entre otras"
+  },
+  {
+   "referencia": "sin embargo la rivalidad más conocida es la fla flu",
+   "hipotesis": "sin embargo la rivalidad más conocida es la fla flu"
+  },
+  {
+   "referencia": "proximidad proporciona asistencia directa sin intermediarios",
+   "hipotesis": "proximida proporciona asistencia directa sin intermediarios"
+  },
+  {
+   "referencia": "finalmente la etimología popular y la tradición acabaron por imponerse",
+   "hipotesis": "finalmente la etimología popular y la tradición acabaron por imponerse"
+  },
+  {
+   "referencia": "barrio de penagos es licenciado en ciencias biológicas y farmacia",
+   "hipotesis": "barrio de penagos es licenciado en ciencias biológicas y farmacia"
+  },
+  {
+   "referencia": "durante su trayectoria en vivid janine no se limitó solo a actuar",
+   "hipotesis": "durante su trayectoria en bevid janino se limitó sólo a actor"
+  },
+  {
+   "referencia": "el último príncipe gobernante federico era el hermano de la reina holandesa consorte emma",
+   "hipotesis": "el último príncipe gobernante federico era el hermano de la reina holandesa consorte emma"
+  },
+  {
+   "referencia": "cañas retrata una sociedad de doble moral una sociedad falsa",
+   "hipotesis": "cañas retrata una sociedad de doble moral una sociedad falsa"
+  },
+  {
+   "referencia": "estos veinte volúmenes tuvieron numerosas rarezas más o menos caprichosas",
+   "hipotesis": "estos veinte volúmenes tuvieron numerosas rarezas más o menos caprichosas"
+  },
+  {
+   "referencia": "muchas de las evidencias forenses se quemaron en el fuego tras el impacto",
+   "hipotesis": "muchas de las evidencias forenses se quemaron en el fuego tras el impacto"
+  },
+  {
+   "referencia": "incluye campo blanco",
+   "hipotesis": "incluye campo blanco"
+  },
+  {
+   "referencia": "los ingresos de la isla se basan en la agricultura pesca piscicultura y turismo",
+   "hipotesis": "los ingresos de la isla se basan en la agricultura pesca fiscicultura y nea"
+  },
+  {
+   "referencia": "además de organizar diversas actividades culturales recreativas y deportivas",
+   "hipotesis": "además de organizar diversas actividades culturales recreativas y deportivas"
+  },
+  {
+   "referencia": "este mantiene en general su curso al oeste hasta su desembocadura",
+   "hipotesis": "éste mantiene en general su curso al oeste hasta su desembocadura"
+  },
+  {
+   "referencia": "actualmente milita en racing de la superliga argentina",
+   "hipotesis": "actualmente milita en racing de la superliga argentina"
+  },
+  {
+   "referencia": "qué zonas son más caras",
+   "hipotesis": "qué zonas son más caras"
+  },
+  {
+   "referencia": "actualmente es magistrado del tribunal superior de justicia",
+   "hipotesis": "actualmente es magistrado del tribunal superior de justicia"
+  },
+  {
+   "referencia": "debido a la mal coordinada resistencia china nankín cayó esa noche",
+   "hipotesis": "debido a la mal coordinada resistencia china nankín cayó esa noche"
+  },
+  {
+   "referencia": "ha publicado varios trabajos sobre la mujer en la antigüedad clásica",
+   "hipotesis": "ha publicado varios trabajos sobre la mujer en la antigüedad clásica"
+  },
+  {
+   "referencia": "cuenta con tres naves con acceso por la cara norte y un ábside",
+   "hipotesis": "cuenta con tres naves con un acceso por la cara norte y un ábside"
+  },
+  {
+   "referencia": "es originaria de las antillas",
+   "hipotesis": "es originaria de las antillas"
+  },
+  {
+   "referencia": "luego pasó cuatro meses en el museo zoológico de ámsterdam",
+   "hipotesis": "luego pasó cuatro meses en el museo zoológico de ámsterdam"
+  },
+  {
+   "referencia": "formó parte del equipo de fútbol del colegio fernández madrid",
+   "hipotesis": "formó parte del equipo de fútbol del colegio fernández madrid"
+  },
+  {
+   "referencia": "abundan los elementos de origen mesoamericano sobre todo en la cerámica",
+   "hipotesis": "abundan los elementos de origen mesoamericano sobre todo en la cerámica"
+  },
+  {
+   "referencia": "tiene su sede en santa mónica",
+   "hipotesis": "tiene su sede en santa mónica"
+  },
+  {
+   "referencia": "es un volcán con casi un cono perfecto en realidad y propiamente un cabezo",
+   "hipotesis": "es un volcán con casi un cono perfecto en realidad y propiamente un cabezo"
+  },
+  {
+   "referencia": "la cafetería de la zona superior se encuentra cerrada",
+   "hipotesis": "la cafetería de la zona superior se encuentra cerrada"
+  },
+  {
+   "referencia": "vulcan es capaz de absorber grandes cantidades de energía en cualquier forma",
+   "hipotesis": "sucas es capaz de absorber ranesas cantidades de energía en cualquier forma"
+  },
+  {
+   "referencia": "a palabras necias oídos sordos",
+   "hipotesis": "a palabras necias oídos sordos"
+  },
+  {
+   "referencia": "miguel hidalgo y en av",
+   "hipotesis": "miguel hidalgo y en av"
+  },
+  {
+   "referencia": "allí detalló los insectos en su colección en crecimiento",
+   "hipotesis": "allí detalló los insectos en su colección en crecimiento"
+  },
+  {
+   "referencia": "el apoyo lo ofrecen un equipo de supervisores de entrenamiento y práctica",
+   "hipotesis": "el apoyo lo ofrecen un equipo de supervisores de entrenamiento y práctica"
+  },
+  {
+   "referencia": "estuvo diecisiete días encarcelada en varias prisiones donde sufrió múltiples torturas y violaciones",
+   "hipotesis": "estuvo diecisiete días encarcelada en varias prisiones donde sufrió múltiples torturas y violaciones"
+  },
+  {
+   "referencia": "ginga giri giri",
+   "hipotesis": "ginga giri giri"
+  },
+  {
+   "referencia": "así quedó completo el grupo",
+   "hipotesis": "así quedó completo el grupo"
+  },
+  {
+   "referencia": "las letras fueron escritas por nocturno culto y fenriz",
+   "hipotesis": "las letras fueron escritas por nocturno culto y fenriz"
+  },
+  {
+   "referencia": "tiene tres hermanos alejandra gabriel y javier",
+   "hipotesis": "tiene tres hermanos alejandra gabriel y javier"
+  },
+  {
+   "referencia": "la obra dispone de dos patios",
+   "hipotesis": "la obra dispone de dos patios"
+  },
+  {
+   "referencia": "esto significa que no puede ser fundamentalmente justificado si no se presupone una decisión",
+   "hipotesis": "esto significa que no puede ser fundamentalmente justificado si no se presupone una decisión"
+  },
+  {
+   "referencia": "la mujer se volvió loca",
+   "hipotesis": "la mujer se volvió loca"
+  },
+  {
+   "referencia": "la primitiva imagen era un san pedro pescador",
+   "hipotesis": "la primitiva imagen era un san pedro pescador"
+  },
+  {
+   "referencia": "la banda registró tres sesiones",
+   "hipotesis": "la banda registró tres sesiones"
+  },
+  {
+   "referencia": "el área de tránsito tiene algunas tiendas cafeterías y un restaurante",
+   "hipotesis": "el área de tránsito tiene algunas tiendas cafeterías y un restaurante"
+  },
+  {
+   "referencia": "ellas pueden ser gruesas y son muchas veces bifurcadas",
+   "hipotesis": "ellas pueden ser gruesas y son muchas veces bifurcadas"
+  },
+  {
+   "referencia": "es autora del libro el secreto del amante perfecto",
+   "hipotesis": "es autora del libro el secreto del amante perfecto"
+  },
+  {
+   "referencia": "dawn niega la acusación y promete recordar el apoyo de beth",
+   "hipotesis": "down niega la acusación y promete recordar el apoyo de beath"
+  },
+  {
+   "referencia": "a diferencia de la temporada pasada solo contó con tres divisiones activas",
+   "hipotesis": "a diferencia de la temporada pasada sólo contó con tres divisiones activas"
+  },
+  {
+   "referencia": "a caperucita al final de la obra el cazador",
+   "hipotesis": "a caperucita al final de la obra el cazador"
+  },
+  {
+   "referencia": "sin embargo lograron desarrollar un estilo más bien propio",
+   "hipotesis": "sin embargo lograron desarrollar un estilo más bien propio"
+  },
+  {
+   "referencia": "estoy muy contento",
+   "hipotesis": "estoy muy contento"
+  },
+  {
+   "referencia": "en las pelis de terror",
+   "hipotesis": "en las pelis de terror"
+  },
+  {
+   "referencia": "poco a poco empieza la edificación en el pueblo",
+   "hipotesis": "poco a poco empieza la edificación en el pueblo"
+  },
+  {
+   "referencia": "thomas se graduó en las universidades de liverpool y oxford en inglaterra",
+   "hipotesis": "thomas se graduó en las universidades de liverpool y oxford en inglaterra"
+  },
+  {
+   "referencia": "otros opinan que surgió en torno a una villa de recreo romana",
+   "hipotesis": "otros opinan que surgió en torno a una villa de recreo romana"
+  },
+  {
+   "referencia": "esta última obra ha sido puesta por la cantante julissa en varias ocasiones",
+   "hipotesis": "esta última obra ha sido puesta por la cantante y ulissa en varias ocasiones"
+  },
+  {
+   "referencia": "en realidad pertenece al distrito de sarapiquí de alajuela en el cantón de alajuela",
+   "hipotesis": "en realidad pertenece al distrito de zarapiquí de alajuela en el catón de alajuela"
+  },
+  {
+   "referencia": "y según gustos se les añade o no canela",
+   "hipotesis": "y según gustos se les añade o no canela"
+  },
+  {
+   "referencia": "este ha desaparecido",
+   "hipotesis": "este ha desaparecido"
+  },
+  {
+   "referencia": "esto condujo a un renombre en aumento con los músicos de heavy metal",
+   "hipotesis": "esto condujo a un renombre en aumento con los músicos de heavy metal"
+  },
+  {
+   "referencia": "son de distribución en el nuevo mundo",
+   "hipotesis": "son de distribución en el nuevo mundo"
+  },
+  {
+   "referencia": "sin embargo su clasificación interna es compleja",
+   "hipotesis": "sin embargo su clasificación interna es compleja"
+  },
+  {
+   "referencia": "poseía una colección de obras de arte de valor inestimable",
+   "hipotesis": "poseía una colección de obras de arte de valor inestimable"
+  },
+  {
+   "referencia": "en la desintegración beta el número atómico varía en una unidad",
+   "hipotesis": "en la desintegración beta el número atómico varía en una unidad"
+  },
+  {
+   "referencia": "el personaje es interpretado por max wright",
+   "hipotesis": "el personaje es interpretado por max wright"
+  },
+  {
+   "referencia": "tuvo el objetivo de promocionar su álbum de estudio have a nice day",
+   "hipotesis": "tuvo el objetivo de promocionar su álbum de estudio hav a night day"
+  },
+  {
+   "referencia": "la región norte se convierte además en un fenómeno interesante",
+   "hipotesis": "la región norte se convierte además en un fenómeno interesante"
+  },
+  {
+   "referencia": "en tanto shaw publicó su disco como solista girls with guns",
+   "hipotesis": "en tanto shaw publicó su disco como solista girls with guns"
+  },
+  {
+   "referencia": "lo que acarreó su descenso de categoría",
+   "hipotesis": "lo que acarreó su descenso de categoría"
+  },
+  {
+   "referencia": "peter y kitty rompen su compromiso",
+   "hipotesis": "peter y kitty rompen su compromiso"
+  },
+  {
+   "referencia": "donde trabajó con la profesora marilyn farquhar de biología celular y nefrología",
+   "hipotesis": "donde trabajó con la profesora marilyne farquare de biología celular y nefrología"
+  },
+  {
+   "referencia": "para evitar que el contagio se propague por el barco",
+   "hipotesis": "para evitar que el contagio se propague por el barco"
+  },
+  {
+   "referencia": "allí en una zanja de regadío los arrojaron y los dejaron para que murieran",
+   "hipotesis": "allí en una zanja de regadío los arrojaron y los dejaron para que murieran"
+  },
+  {
+   "referencia": "estas variantes son ligeramente inferiores al modelo estándar con un paquete de manejo especial",
+   "hipotesis": "estas variantes son ligeramente inferiores al modelo estándar con un paquete de manejo especial"
+  },
+  {
+   "referencia": "la dicha en movimiento",
+   "hipotesis": "la dicha en movimiento"
+  },
+  {
+   "referencia": "el derry city es el único club radicado en irlanda del norte",
+   "hipotesis": "el derry city es el único club radicado en irlanda del norte"
+  },
+  {
+   "referencia": "se le conocía por su apodo cañón",
+   "hipotesis": "se le conocía por su apodo cañón"
+  },
+  {
+   "referencia": "sus dos camaradas sin embargo fueron localizados y muertos",
+   "hipotesis": "sus dos camaradas sin embargo fueron localizados y muertos"
+  },
+  {
+   "referencia": "sabe mucho sobre su supuesta enfermedad y maneja todo tipo de medicamentos",
+   "hipotesis": "sabe mucho sobre su supuesta enfermedad y maneja todo tipo de medicamentos"
+  },
+  {
+   "referencia": "el general heliodoro fue sepultado en el panteón de la ciudad de chilpancingo",
+   "hipotesis": "el general eliodoro fue sepultado en el panteón de la ciudad de chilpancingo"
+  },
+  {
+   "referencia": "el senador sergio onofre jarpa señaló que es como una guerra",
+   "hipotesis": "el senador sergio onofre jarpa señaló que es como una guerra"
+  },
+  {
+   "referencia": "la provincia fue administrada por un jefe comisionado designado por el gobierno federal",
+   "hipotesis": "la provincia fue administrada por un jefe comisionado designado por el gobierno federal"
+  },
+  {
+   "referencia": "escogió el nombre del personaje bernard en honor al astrónomo bernard lovell",
+   "hipotesis": "escogió el nombre del personaje bernart en honor al astrónomo bernat lovel"
+  },
+  {
+   "referencia": "desde barrio mosconi a barrio los robles",
+   "hipotesis": "desde barry mosconi a barrio los robles"
+  },
+  {
+   "referencia": "el antiguo convento fue transformado en sede de la justicia",
+   "hipotesis": "el antiguo convento fue transformado en sede de la justicia"
+  },
+  {
+   "referencia": "el cráter se halla dentro de la cuenca freundlich sharonov",
+   "hipotesis": "el cráter se halla dentro de la cuenca frewnlish sharonov"
+  },
+  {
+   "referencia": "está basada en emociones reales pero ambientada en una realidad exagerada",
+   "hipotesis": "está basada en emociones reales pero ambientada en una realidadesagirada"
+  },
+  {
+   "referencia": "puedo ir al servicio",
+   "hipotesis": "puedo ir al servicio"
+  },
+  {
+   "referencia": "es normal confundirte con quien sea",
+   "hipotesis": "es normal confundirte con quien sea"
+  },
+  {
+   "referencia": "en los años setenta formó junto a keith hartley una banda llamada mr",
+   "hipotesis": "en los años setenta formó junto a kaith harley una banda llamada mr"
+  },
+  {
+   "referencia": "darren nakamura de destructoid encontró que la brevedad del juego estaba justificada",
+   "hipotesis": "darren nakamura de destructoid encontró que la brevedad del juego estaba justificada"
+  },
+  {
+   "referencia": "cuando la canción fue lanzada digitalmente encabezó las listas de reino unido de itunes",
+   "hipotesis": "cuando la canción fue lanzada digitalmente encabezó las listas de reino unido en itunes"
+  },
+  {
+   "referencia": "está casado con angela maría uribe y tienen tres hijos juanita felipe y camilo",
+   "hipotesis": "está casada con angela maría uribe y tienen tres hijos juanita felipe y camilo"
+  },
+  {
+   "referencia": "los estudios se encuentran en el sector de agua santa de dicha ciudad",
+   "hipotesis": "los estudios se encuentran en el sector de agua santa de dicha ciudad"
+  },
+  {
+   "referencia": "con esto quería expresar su esencia genuina alejada de la cultura burguesa",
+   "hipotesis": "con esto quería expresar su esencia genomina alejada de la cultura burguesa"
+  },
+  {
+   "referencia": "en ese momento olga y otto viven una crisis de pareja y se separan",
+   "hipotesis": "en ese momento olga y otto viven una crisis de pareja y se separa"
+  },
+  {
+   "referencia": "durante su vida como deportista fue varias veces campeón nacional en bolivia",
+   "hipotesis": "durante su vida como deportista fue varias veces campeón nacional en bolivia"
+  },
+  {
+   "referencia": "este álbum marca el cambio en el sonido de la banda con elementos electrónicos",
+   "hipotesis": "este álbum marca el cambio en el sonido de la banda con elementos electrónicos"
+  },
+  {
+   "referencia": "sin embargo su paso no pudo ser más decepcionante",
+   "hipotesis": "sin embargo su paso no pudo ser más decepcionante"
+  },
+  {
+   "referencia": "la familia real inhumana lucha por mantener su control sobre el imperio kree",
+   "hipotesis": "la familia real in humana luchó por mantener su control sobre el imperio kri"
+  },
+  {
+   "referencia": "a lo que más ayudan es a entretener",
+   "hipotesis": "a lo que más ayudan es a entretener"
+  },
+  {
+   "referencia": "en este año entregó ya a la imprenta una serie de poemas",
+   "hipotesis": "en este año entregoya a la imprenta una serie de poemas"
+  },
+  {
+   "referencia": "el nido es hecho con ramillas pajas y plumas",
+   "hipotesis": "el nido es hecho con ramillas pajas y plumas"
+  },
+  {
+   "referencia": "están bajo las órdenes de the boss maestra de naked snake",
+   "hipotesis": "están bajo las órdenes de the bos maestra de naked snake"
+  },
+  {
+   "referencia": "es el creador del más popular calendario canadiense the canadian weather trivia calendar",
+   "hipotesis": "es el creador del más popular calendario canadiense de canadian weather trevia collinder"
+  },
+  {
+   "referencia": "antes que estos últimos habían dirigido el país los dioses",
+   "hipotesis": "antes que estos últimos habían dirigido al país los dioses"
+  },
+  {
+   "referencia": "del camarote de de leonor",
+   "hipotesis": "del camarote de de leonor"
+  },
+  {
+   "referencia": "las raíces se recogen una a una luego se limpian y lavan con agua",
+   "hipotesis": "las raíces se recogen una a una luego se limpian y lavan con agua"
+  },
+  {
+   "referencia": "fue uno de los bancos con mayor tradición del mercado financiero español",
+   "hipotesis": "fue uno de los bancos con mayor tradición del mercado financiero español"
+  },
+  {
+   "referencia": "para los comentaristas modernos su estilo es bárbaro",
+   "hipotesis": "para los comentaristas modernos su estilo es bárbaro"
+  },
+  {
+   "referencia": "buenos aires a su vez estaba conectado con londres y londres con nueva york",
+   "hipotesis": "buenos aires a su vez estaba conectado con londres y londres con nueva york"
+  },
+  {
+   "referencia": "en las esquinas aparecen refuerzos de cantería",
+   "hipotesis": "en las escinas aparecen refuerzos de cantería"
+  },
+  {
+   "referencia": "las fuertes lluvias provocaron inundaciones destruyendo casas matando a tres personas",
+   "hipotesis": "las fuertes lluvias provocaron inundaciones destruyendo cazas matando a tres personas"
+  },
+  {
+   "referencia": "él niega estar vinculado",
+   "hipotesis": "él niega estar vinculado"
+  },
+  {
+   "referencia": "y todos ellos pertenecieron a un solo partido el partido reformista de melquiades álvarez",
+   "hipotesis": "y todos ellos pertenecieron a un solo partido el partido reformista de melquiades álvarez"
+  },
+  {
+   "referencia": "othinus pide ayuda pero touma dice que no puede cumplir con su condición",
+   "hipotesis": "ozynus pide ayuda pero towma dice que no puede cumplir con su condición"
+  },
+  {
+   "referencia": "no es inflamable y en condiciones estándar de presión y temperatura es estable",
+   "hipotesis": "no es inflamable y en condiciones estándar depresión y temperatura es estable"
+  },
+  {
+   "referencia": "de nosotros de todas las decisiones que tomamos",
+   "hipotesis": "de nosotros de todas las decisiones que tomamos"
+  },
+  {
+   "referencia": "antes de viajar a inglaterra graban unos demos en noruega",
+   "hipotesis": "antes de viajar a inglaterra graban unos demos en noruega"
+  },
+  {
+   "referencia": "livin it up",
+   "hipotesis": "livin it up"
+  },
+  {
+   "referencia": "se encuentra en las cuevas de lava de la isla santa cruz galápagos",
+   "hipotesis": "se encuentra en las cuevas de lava de la isla santa cruz galápagos"
+  },
+  {
+   "referencia": "es la segunda entrega de la saga las crónicas de narnia",
+   "hipotesis": "es la segunda entrega de la saga las crónicas de narnio"
+  },
+  {
+   "referencia": "además se recuperó la antigua y emblemática fuente original",
+   "hipotesis": "además se recuperó la antigua y emblemática fuente original"
+  },
+  {
+   "referencia": "se encuentra ubicada al oeste del país al suroeste de roeselare",
+   "hipotesis": "se encuentra ubicada al oeste del país al suroeste de ros seller"
+  },
+  {
+   "referencia": "con un capital de bs",
+   "hipotesis": "con un capital de bolívares"
+  },
+  {
+   "referencia": "se encuentra en la cuenca de los ríos mekong y nam ma en laos",
+   "hipotesis": "se encuentra en la cuenca de los ríos mekong y namma en laos"
+  },
+  {
+   "referencia": "sus ingredientes son carne tocino y diversos ingredientes más",
+   "hipotesis": "sus ingredientes son carne tocino y diversos ingredientes más"
+  },
+  {
+   "referencia": "regula las posibles restricciones",
+   "hipotesis": "regula las posibles restricciones"
+  },
+  {
+   "referencia": "con frecuencia utiliza sus experiencias para narrar historias de ficción",
+   "hipotesis": "con frecuencia utilizan sus experiencias para narrar historias de ficción"
+  },
+  {
+   "referencia": "una segunda vuelta desastrosa",
+   "hipotesis": "una segunda vuelta desastrosa"
+  },
+  {
+   "referencia": "cada single promocional tendría un videoclip que lo acompañe",
+   "hipotesis": "cada single promocional tendría un videoclip que lo acompañe"
+  },
+  {
+   "referencia": "sus carnavales son conocidos a nivel mundial",
+   "hipotesis": "sus carnavales son conocidos a nivel mundial"
+  },
+  {
+   "referencia": "meg es la típica adolescente con problemas de autoestima",
+   "hipotesis": "met es la típica adolescente con problemas de autoestima"
+  },
+  {
+   "referencia": "muchos de los que emigraron de kerry terminaron en estados unidos e inglaterra",
+   "hipotesis": "muchos de los que emigraron de kerry terminaron en estados unidos e inglaterra"
+  },
+  {
+   "referencia": "la sede del condado es el centro",
+   "hipotesis": "la sede del condado es el centro"
+  },
+  {
+   "referencia": "ataque al túnel ferroviario de saumur",
+   "hipotesis": "ataque al túnel ferroviario de saue"
+  },
+  {
+   "referencia": "no ha sabido calcular bien los tiempos adecuados para hacerlo",
+   "hipotesis": "no ha sabido calcular bien los tiempos adecuados para hacerlo"
+  },
+  {
+   "referencia": "este tipo de construcción hace que la válvula tenga un precio reducido",
+   "hipotesis": "este tipo de construcción hace que la válvula tenga un precio reducido"
+  },
+  {
+   "referencia": "presenta coloración opaca beige a marrón clara",
+   "hipotesis": "presenta coloración opaca beige a marrón clara"
+  },
+  {
+   "referencia": "fue escenógrafo y vestuarista en los teatros independientes de santa fe y rosario",
+   "hipotesis": "fue escenógrafo y vestuarista en los teatros independientes de santa fe y rosario"
+  },
+  {
+   "referencia": "todos los partidos se jugaron en aloha stadium en honolulu hawaii",
+   "hipotesis": "todos los partidos se jugaron en aloja stadium en honolulu hawaii"
+  },
+  {
+   "referencia": "es considerado como el último de los retóricos clásicos",
+   "hipotesis": "es considerado como el último de los retóricos clásicos"
+  },
+  {
+   "referencia": "se mostró excepcionalmente dotado cubriendo sus necesidades gracias al comercio y los negocios",
+   "hipotesis": "se mostró excepcionalmente datado cubriendo sus necesidades gracias al comercio y los negocios"
+  },
+  {
+   "referencia": "la edición japonesa incluía una canción adicional al final titulada fury",
+   "hipotesis": "la emisión japonesa incluía una canción adiezon a la final titulada furi"
+  },
+  {
+   "referencia": "luego alimentó a su sistema varios cientos de letras para aprender",
+   "hipotesis": "luego alimentó su sistema varios cientos de letras para aprender"
+  },
+  {
+   "referencia": "una vez está fijado se coloca encima el circuito integrado",
+   "hipotesis": "una vez está fijado se coloca encima el circuito integrado"
+  },
+  {
+   "referencia": "estaba dirigido y presentado por juan de pablos",
+   "hipotesis": "estaba dirigido y presentado por juan de pablos"
+  },
+  {
+   "referencia": "en su mano izquierda lleva una palma blanca",
+   "hipotesis": "en su mano izquierda lleva una palma blanca"
+  },
+  {
+   "referencia": "el museo tiene la particularidad de estar ubicado en una casa antigua",
+   "hipotesis": "el museo tiene la particularidad de estar ubicado en una casa antigua"
+  },
+  {
+   "referencia": "davies considera que un viaje de solo ida a marte es una opción viable",
+   "hipotesis": "davies considera que un viaje de solo ida a marte es una opción viable"
+  },
+  {
+   "referencia": "la masa principal de data se pasa a las compañías que lo adquieren",
+   "hipotesis": "la masa principal de data se pasa a las compañías que lo adquieren"
+  },
+  {
+   "referencia": "que te vuelvas loca que seas feliz",
+   "hipotesis": "que te vuelvas loca que seas feliz"
+  },
+  {
+   "referencia": "mañana legumbre cocida",
+   "hipotesis": "mañana legumbre cocida"
+  },
+  {
+   "referencia": "entonces comenzó a flotar hacia el cielo debido a la sobredosis",
+   "hipotesis": "entonces comenzó a flotar hacia el cielo debido a la sobredosis"
+  },
+  {
+   "referencia": "su cola es negra con extremos claros en tonos del blanco al grisáceo",
+   "hipotesis": "su cola es negra con extremos claros en tonos del blanco al grisáceo"
+  },
+  {
+   "referencia": "los modelos de producción posterior se distinguen por su guardamonte agrandado y oblongo",
+   "hipotesis": "los modelos de producción posterior se distinguen por su guardamonte agrandado y oblongo"
+  },
+  {
+   "referencia": "luego decidieron establecer un imperio latino en lugar del caído griego",
+   "hipotesis": "luego decidieron establecer un imperio latino en lugar del caído griego"
+  },
+  {
+   "referencia": "entertainment en coreano y mandarín para el cuarto álbum de estudio the war",
+   "hipotesis": "entertainment en coreano y mandarín para el cuarto álbum de estudio the war"
+  },
+  {
+   "referencia": "nada realmente funcionó",
+   "hipotesis": "nada realmente funcionó"
+  },
+  {
+   "referencia": "se le atribuyen otras cuarenta piezas más basándose en el análisis de estilo",
+   "hipotesis": "se le atribuyen otras cuarenta piezas más basándose en el análisis de estilo"
+  },
+  {
+   "referencia": "además se otorgaron el poder de convocar a futuras convenciones",
+   "hipotesis": "además se otorgaron el poder de convocar a futuras convenciones"
+  },
+  {
+   "referencia": "y una receta para crear pintura",
+   "hipotesis": "y una receta para crear pintura"
+  },
+  {
+   "referencia": "de origen humilde lleva el apellido de su madre",
+   "hipotesis": "de origen humilde lleva el apellido de su madre"
+  },
+  {
+   "referencia": "su clasificación taxonómica es controvertida y depende de que concepto de especie se utilice",
+   "hipotesis": "su clasificación taxonómica es controvertida y depende de que concepto de especie se utilice"
+  },
+  {
+   "referencia": "raitt fue a verlo y rápidamente se hicieron amigos",
+   "hipotesis": "rait fue a verlo y rápidamente se hicieron amigos"
+  },
+  {
+   "referencia": "hacia el final del video confeti comienza a llover abajo en el callejón",
+   "hipotesis": "hacia el final del video confeti comienza a llover abajo en el cañejón"
+  },
+  {
+   "referencia": "está realizado al óleo sobre tabla",
+   "hipotesis": "está realizado a loleo sobre tabla"
+  },
+  {
+   "referencia": "colabora habitualmente el el diario electrónico el plural",
+   "hipotesis": "colabora habitualmente e el diario electrónico el plural"
+  },
+  {
+   "referencia": "la cantante ya había logrado esta posición previamente con closer to the truth",
+   "hipotesis": "la cantante ya había logrado esta posición previamente con closer to the truph"
+  },
+  {
+   "referencia": "ese mismo año se desvinculó del club y firmó con el three kings united",
+   "hipotesis": "ese mismo año se desvinculó del club y firmó con el three qrens united"
+  },
+  {
+   "referencia": "louis antes de ser negociado a new york donde mostró mucho de su carrera",
+   "hipotesis": "louis antes de se negociado a nueva york donde mostró mucho de su carrera"
+  },
+  {
+   "referencia": "kirito se enfrenta a ella y es derrotado",
+   "hipotesis": "kirito se enfrenta a ella y es derrotado"
+  },
+  {
+   "referencia": "estoy muy enfadado mucho",
+   "hipotesis": "estoy muy enfanado mucho"
+  },
+  {
+   "referencia": "en ese año leonidas lara e hijos cambia el nombre a compañía colombiana automotriz",
+   "hipotesis": "en ese año leonidas lara e hijos cambia el nombre a compañía colombiana automotriz"
+  },
+  {
+   "referencia": "la desesperación de ambos los lleva finalmente al suicidio",
+   "hipotesis": "la desesperación de ambos los lleva finalmente al suicidio"
+  },
+  {
+   "referencia": "ella y usher se divisan",
+   "hipotesis": "ella y usher se divisan"
+  },
+  {
+   "referencia": "el cobre nativo ha sido históricamente explotado como fuente inicial del metal",
+   "hipotesis": "el cobre nativo ha sido históricamente explotado como fuente inicial del metal"
+  },
+  {
+   "referencia": "es el doble de frecuente en varones que en mujeres",
+   "hipotesis": "sel doble pepple de frecuente en varones que en mujeres"
+  },
+  {
+   "referencia": "ante la amenaza de una nueva invasión los colonos se retiraron a coahuila",
+   "hipotesis": "ante la amenaza de una nueva invasión los colonos se retiraron a coahuila"
+  },
+  {
+   "referencia": "se puede contratar un tour especializado en embarcaciones exclusivas con guías expertos",
+   "hipotesis": "se puede contratar un tour especializado en embarcaciones istinsivas con guies expertos"
+  },
+  {
+   "referencia": "actualmente la estación está abierta y tiene jefe de estación",
+   "hipotesis": "actualmente la estación está abierta y tiene jefe de estación"
+  },
+  {
+   "referencia": "este trabajo está más relacionado con la teoría cinematográfica o los estudios de cine",
+   "hipotesis": "este trabajo está más relacionado con la teoría cinematográfica o los estudios el cine"
+  },
+  {
+   "referencia": "su paleta se limitó bastante a negros blancos y grises",
+   "hipotesis": "su paleta se limitó bastante a negros blancos y grises"
+  },
+  {
+   "referencia": "las plantas carnívoras como sarracenia prefieren suelos ácidos que carece de nutrientes",
+   "hipotesis": "las planta es carnívora como serrasinya prefieren suelos ácidos que carece de nutrices"
+  },
+  {
+   "referencia": "los jinetes silenciosos y casi desnudos avanzaban al paso con suma cautela",
+   "hipotesis": "los jinetes silenciosos y casi desnudos avanzaban al paso con suma cautela"
+  },
+  {
+   "referencia": "desde joven ha estado vinculada al partido nacionalista vasco",
+   "hipotesis": "desde joven ha estado vinculada al partido nacionalista vasco"
+  },
+  {
+   "referencia": "juntos tienen tres hijas",
+   "hipotesis": "juntos tienen tres hijas"
+  },
+  {
+   "referencia": "la novela ha recibido varios premios literarios",
+   "hipotesis": "la novela ha recibido varios premios literarios"
+  },
+  {
+   "referencia": "tiene muchas características que lo hacen diferente a las demás estatuas",
+   "hipotesis": "tiene muchas características que lo hacen diferente a las demás estatuas"
+  },
+  {
+   "referencia": "mucha gente construyó o ensambló sus propios computadores según diseños publicados",
+   "hipotesis": "mucha gente construyó y ensambló sus propios computadores según diseños publicados"
+  },
+  {
+   "referencia": "el río presenta obstáculos naturales en forma de rápidos",
+   "hipotesis": "el río presenta obstáculos naturales en forma de rápidos"
+  },
+  {
+   "referencia": "enseña en bruselas y madrid",
+   "hipotesis": "enseña en bruselas y madrid"
+  },
+  {
+   "referencia": "sus dependencias se encuentran en el distrito de akasaka en tokio japón",
+   "hipotesis": "sus dependencias se encuentran en el distrito de akasaca en tokio japón"
+  },
+  {
+   "referencia": "noche especial en oruro",
+   "hipotesis": "noche especial en oruro"
+  },
+  {
+   "referencia": "maría soledad y maría fernanda son hermanas mellizas separadas al nacer",
+   "hipotesis": "maría soledad y maría fernanda son hermanas mellizas separadas al nacer"
+  },
+  {
+   "referencia": "está ubicado en la ciudad de saraguro provincia de loja",
+   "hipotesis": "está ubicado en la ciudad de saraguro provincia de loja"
+  },
+  {
+   "referencia": "edificio catalogado como monumento de valor histórico de alava",
+   "hipotesis": "edificio catalogado como monumento de valor histórico de alava"
+  },
+  {
+   "referencia": "los límites del territorio no cambiaron durante su existencia",
+   "hipotesis": "los límites del territorio no cambiaron durante su existencia"
+  },
+  {
+   "referencia": "siendo el primer parque creado en la región de su tipo",
+   "hipotesis": "siendo el primer parque creado en la región de su tipo"
+  },
+  {
+   "referencia": "max está casado con louise adler una prominente figura de la publicación australiana",
+   "hipotesis": "max está casado con louis andler una prominente figura de la publicación australiana"
+  },
+  {
+   "referencia": "se construyó un taller de ocho bahías de mantenimiento de equipos móviles",
+   "hipotesis": "se construyó un tallar de ocho bahías de mantenimiento de equipos móviles"
+  },
+  {
+   "referencia": "no pudieron conseguir que la pensión fuese pagada",
+   "hipotesis": "no pudieron conseguir que la pensión fuese pagada"
+  },
+  {
+   "referencia": "operan en forma artesanal e informal en la exploración y explotación de la minería",
+   "hipotesis": "operan en forma artesanal e informal en la exploración y explotación de la minería"
+  },
+  {
+   "referencia": "era su segunda esposa",
+   "hipotesis": "era su segunda esposa"
+  },
+  {
+   "referencia": "además los productores prometieron enormes niveles de interactividad dentro de cada ambiente",
+   "hipotesis": "además los productores prometieron enormes niveles de interactividad dentro de cada ambiente"
+  },
+  {
+   "referencia": "la vivienda tiene un estilo colonial",
+   "hipotesis": "la vivienda tiene un estilo colonial"
+  },
+  {
+   "referencia": "epaminondas abate nació en nápoles reino de las dos sicilias ca",
+   "hipotesis": "epaminondas abate nació en nápoles reino de las dos sicilias ca"
+  },
+  {
+   "referencia": "su propósito era supervisar el sanedrín",
+   "hipotesis": "su propósito era supervisar el sanedrin"
+  },
+  {
+   "referencia": "en las indias occidentales está en flor casi todo el año",
+   "hipotesis": "en las indias occidentales está en flor casi todo el año"
+  },
+  {
+   "referencia": "la vegetación es muy variada",
+   "hipotesis": "la vegetación es muy variada"
+  },
+  {
+   "referencia": "en los blogs se observan las tres capas de esta democratización",
+   "hipotesis": "en los blockues se observan las tres capas de esta democratización"
+  },
+  {
+   "referencia": "algunas de estas otras profesiones tienen sus propias especialidades",
+   "hipotesis": "algunas de estas otras profesiones tienen sus propias especialidades"
+  },
+  {
+   "referencia": "las almohadillas de impresión son objetos tridimensionales normalmente moldeados con caucho de silicona",
+   "hipotesis": "las almodillas de ipresión son objetos tridimensionales normalmente moldeados con caucho esilicona"
+  },
+  {
+   "referencia": "hermano del futbolista de arsenal de sarandí darío espínola",
+   "hipotesis": "hermano del futbolista de arsenal de sarandí darío espínola"
+  },
+  {
+   "referencia": "es colombia es mi casa",
+   "hipotesis": "es colombia es mi casa"
+  },
+  {
+   "referencia": "fue en navarra donde se utilizó por primera vez antes que en castilla",
+   "hipotesis": "fue en navarra donde se utilizó por primera vez antes que en castilla"
+  },
+  {
+   "referencia": "la real armada española había quedado diezmada así como los medios para reconstruirla",
+   "hipotesis": "la real armada española había quedado diezmada así como los medios para reconstruirla"
+  },
+  {
+   "referencia": "el debut de tiffany fue en el programa musical m",
+   "hipotesis": "el debut de tiffany fue en el programa musical m"
+  },
+  {
+   "referencia": "como bailarina ha aparecido en algunas campañas publicitarias de la marca nike",
+   "hipotesis": "como bailarina ha aparecido en algunas campañas publicitarias de la marca knight"
+  },
+  {
+   "referencia": "el actual editor jefe es robin d rogers",
+   "hipotesis": "el actual editor jefe es robin d rogers"
+  },
+  {
+   "referencia": "éste corto fue dirigido por peter chung",
+   "hipotesis": "éste corto fue dirigido por peter chung"
+  },
+  {
+   "referencia": "luego jugo en varios equipos venezolanos y mexicanos",
+   "hipotesis": "luego jugó en varios equipos venezolanos y mexicanos"
+  },
+  {
+   "referencia": "sus obras se encuentran en el museo de historia alemana",
+   "hipotesis": "sus obras se encuentran en el museo de historia alemana"
+  },
+  {
+   "referencia": "una niña le comenta a su tío que ha llegado carabineros a la localidad",
+   "hipotesis": "una niña le comenta a su tío que ha llegado carabineros a la localidad"
+  },
+  {
+   "referencia": "colombia venezuela y la hispaniola",
+   "hipotesis": "colombia venezuela y la hispaniola"
+  },
+  {
+   "referencia": "su libro el cuerpo como espejo del mundo",
+   "hipotesis": "su libro el cuerpo como espejo del mundo"
+  },
+  {
+   "referencia": "el parque se alumbra con miles de faroles y antorchas",
+   "hipotesis": "el parque se alumbra con miles de farores y antortas"
+  },
+  {
+   "referencia": "la cabeza me da vueltas cuando entras por esa puerta",
+   "hipotesis": "la cabeza me da vueltas cuando entras por esa puerta"
+  },
+  {
+   "referencia": "jenna es la única que se alegra de que asista a la fiesta",
+   "hipotesis": "jenna es la única que se alegra de que asista a la fiesta"
+  },
+  {
+   "referencia": "lo sabremos",
+   "hipotesis": "lo sabremos"
+  },
+  {
+   "referencia": "éste donó parte de su fortuna para la fundación de una escuela industrial",
+   "hipotesis": "éste donó parte de su fortuna para la fundación de una escuela industrial"
+  },
+  {
+   "referencia": "actualmente el film no está disponible para verse instantáneamente en netflix",
+   "hipotesis": "actualmente el filme está disponible para verse instantáneamente en nefli"
+  },
+  {
+   "referencia": "su construcción y su titularidad es estatal",
+   "hipotesis": "su construcción y su titularidad es estatal"
+  },
+  {
+   "referencia": "por sus vías pasan trenes de carga de la empresa ferrosur roca",
+   "hipotesis": "por sus vías pasan trenes de carga de la empresa ferrosur roca"
+  },
+  {
+   "referencia": "anteriormente trabajaba como asistente del entrenador en el equipo",
+   "hipotesis": "anteriormente trabajaba como asistente del entrenador en el equipo"
+  },
+  {
+   "referencia": "se encuentra en mauricio y madagascar",
+   "hipotesis": "se encuentra en mauricio y madagascar"
+  },
+  {
+   "referencia": "vino un cazador y pensó que krisna era un ciervo",
+   "hipotesis": "vino un cazador y pensó que krisna era un ciervo"
+  },
+  {
+   "referencia": "pasión viviente en el drama de la cruz del monte calvario",
+   "hipotesis": "pasión viviente en el drama de la cruz del monte calvario"
+  },
+  {
+   "referencia": "el cerco",
+   "hipotesis": "el cerco"
+  },
+  {
+   "referencia": "no había nada que hacer era como barrer en el desierto",
+   "hipotesis": "no había nada que hacer era como barrer en el desierto"
+  },
+  {
+   "referencia": "se inició futbolísticamente en las divisiones inferiores del club",
+   "hipotesis": "se inició futbolísticamente en las divisiones inferiores del club"
+  },
+  {
+   "referencia": "otra variante de las carreras contrarreloj es su modalidad por equipos",
+   "hipotesis": "otra variante de las carreras contrarreloj es su modalidad por equipos"
+  },
+  {
+   "referencia": "garcía de paredes decía la verdad había ganado una vez más",
+   "hipotesis": "garcía de paredes decía la verdad había ganado una vez más"
+  },
+  {
+   "referencia": "cuando era más joven fue un talentoso pianista",
+   "hipotesis": "cuando era más joven fue un talentoso pionista"
+  },
+  {
+   "referencia": "se encuentra en los bosques además de en áreas más abiertas con arboledas diseminadas",
+   "hipotesis": "se encuentra en los bosques además de en áreas más abiertas con arboledas diseminadas"
+  },
+  {
+   "referencia": "prefiere la sombra parcial en climas calurosos",
+   "hipotesis": "prefiere la sombra parcial en climas calurosos"
+  },
+  {
+   "referencia": "se distribuye por costa rica honduras panamá oeste de colombia y noroeste de ecuador",
+   "hipotesis": "se distribuye por costa rica honduras panamá oeste de colombia y noroeste de ecuador"
+  },
+  {
+   "referencia": "en este libro muestra su rostro de poeta combatiente e idealista",
+   "hipotesis": "en este libro muestra su rostro de poeta combatiente e idealista"
+  },
+  {
+   "referencia": "cuando los habitantes se rehusaron incendió partes de la ciudad",
+   "hipotesis": "cuando los habitantes se rehusaron incendió parte de la ciudad"
+  },
+  {
+   "referencia": "actualmente es el entrenador del juve stabia",
+   "hipotesis": "actualmente es el entrenador de hubestavia"
+  },
+  {
+   "referencia": "además murió un custodio",
+   "hipotesis": "además murió un custodio"
+  },
+  {
+   "referencia": "su sistema radical es extenso de ahí que prefiera los espacios abiertos",
+   "hipotesis": "su sistema radical es extenso de ahí que prefiera los espacios abiertos"
+  },
+  {
+   "referencia": "generalmente la blusa se encaja en la falda",
+   "hipotesis": "generalmente la blusa se encaja en la falda"
+  },
+  {
+   "referencia": "entre estos otro proceso de desarrollo del software ha sido establecido en código abierto",
+   "hipotesis": "entre estos otro proceso de desarrollo del software ha sido establecido en código abierto"
+  },
+  {
+   "referencia": "tras esto el digimon androide decide quedarse al cuidado de dicha ciudad",
+   "hipotesis": "tras esto el digimon androide decide quedarse al cuidado de dicha ciudad"
+  },
+  {
+   "referencia": "es posible que se haya generado por colapso jerárquico",
+   "hipotesis": "es posible que se haya generado por colapso jerárquico"
+  },
+  {
+   "referencia": "aún en la actualidad en españa hay clubes de admiradores del llamado charro cantor",
+   "hipotesis": "aún en la actualidad en españa hay clubes de admiradores del llamado charro cantor"
+  },
+  {
+   "referencia": "sin embargo la confusión persiste en muchas obras de divulgación",
+   "hipotesis": "sin embargo la confusión persiste en muchas obras de divulgación"
+  },
+  {
+   "referencia": "mira adelante y no caerás atrás",
+   "hipotesis": "mira adelante y no caerás atrás"
+  },
+  {
+   "referencia": "marais entra entonces en la leyenda",
+   "hipotesis": "maraíce entra entonces en la leyenda"
+  },
+  {
+   "referencia": "su hábitat natural son los bosques tropicales de tierras bajas",
+   "hipotesis": "su hábitat natural son los bosques tropicales de tierras bajas"
+  },
+  {
+   "referencia": "desde entonces ha participado en numerosas novilladas sin picadores",
+   "hipotesis": "desde entonces ha participado en numerosas novilladas sin picadores"
+  },
+  {
+   "referencia": "porque muchos falsos profetas son salidos en el mundo",
+   "hipotesis": "porque muchos falsos profetas son salidos en el mundo"
+  },
+  {
+   "referencia": "los nombres en cursiva corresponden a una de las transliteraciones en uzbeko",
+   "hipotesis": "los nombres en cursiva corresponden a una de las transliteraciones en uzbeko"
+  },
+  {
+   "referencia": "el ateneo rumano está ligeramente apartado de la calle con un parque entre medias",
+   "hipotesis": "el ateneo rumano está ligeramente apartado de la calle con un parque entre medias"
+  },
+  {
+   "referencia": "es originario de brasil argentina y paraguay",
+   "hipotesis": "es originario de brasil argentina y paraguay"
+  },
+  {
+   "referencia": "la d intervocálica caída es bastante generalizada en la costa de dialectos americanos",
+   "hipotesis": "la d intervocalica caída es bastante generalizada en la costa de dialectos americanos"
+  },
+  {
+   "referencia": "hay artefactos recreados objetos máquinas ropa muebles maquetas que señalan esa evolución",
+   "hipotesis": "hay artefactos recreados objetos máquinas ropa muebles maquetas que señalan esa evolución"
+  },
+  {
+   "referencia": "entre sus alumnos destaca isabel macario brito",
+   "hipotesis": "entre sus alumnos destaca izabel vacario brito"
+  },
+  {
+   "referencia": "sus flores son pequeñas axilares de color marrón o rojizo",
+   "hipotesis": "sus flores son pequeñas axilares de color marrón o rojizo"
+  },
+  {
+   "referencia": "tiene un origen castellano procedente de los montes de león",
+   "hipotesis": "tiene un origen castellano procedente de los montes de león"
+  },
+  {
+   "referencia": "la iglesia de san salvador está reflejada muchos documentos antiguos",
+   "hipotesis": "la iglesia de san salvador está reflejada muchos documentos antiguos"
+  },
+  {
+   "referencia": "la iglesia se asemeja a la catedral de wawel fundada por vladislao i herman",
+   "hipotesis": "la iglesia se asemeja a la catedral de wawel fundada por vladislao i herman"
+  },
+  {
+   "referencia": "por encontrarse en zona de montaña tiende a adaptarse mejor el ganado caprino",
+   "hipotesis": "por encontrarse en zona de montaña tiende a adaptarse mejor el ganado caprino"
+  },
+  {
+   "referencia": "se considera que no es una diosa importante debido a su ascendencia mixta",
+   "hipotesis": "se considera que no es una diosa importante debido a su ascendencia mixta"
+  },
+  {
+   "referencia": "asimismo recibió varias condecoraciones navales",
+   "hipotesis": "asimismo recibió varias condecoraciones navales"
+  },
+  {
+   "referencia": "la vida de annabel es bastante desconocida",
+   "hipotesis": "la vida de annabel es bastante desconocida"
+  },
+  {
+   "referencia": "tiene la mayor colección de alfombras turcomanas de cualquier museo",
+   "hipotesis": "tiene la mayor colección de alfombras turcomanas de cualquier museo"
+  },
+  {
+   "referencia": "programa de adquisición de una segunda lengua por inmersión parcial",
+   "hipotesis": "programa de adquisición de una segunda lengua por inmersión parcial"
+  },
+  {
+   "referencia": "el oro y la plata eran abundantes",
+   "hipotesis": "el oro y la plata eran abundantes"
+  },
+  {
+   "referencia": "es la máxima autoridad administrativa en la materia electoral en la república de chile",
+   "hipotesis": "es la máxima autoridad administrativa en la materia electoral en la república de chile"
+  },
+  {
+   "referencia": "tamar trató de continuó dichas políticas",
+   "hipotesis": "tamar trató de continuó dichas políticas"
+  },
+  {
+   "referencia": "llegando a salvar el efecto de valle inquietante",
+   "hipotesis": "llegando a salvar el efecto de valle inquietante"
+  },
+  {
+   "referencia": "el resto de los vanos ventanas y balcones llevaban rejería de forja",
+   "hipotesis": "el resto de los vanos ventanas y balcones llevaban regería de forja"
+  },
+  {
+   "referencia": "se desempeñaba en las posiciones de defensa y centrocampista",
+   "hipotesis": "se desempeñaba en las posiciones de defensa y centrocampista"
+  },
+  {
+   "referencia": "espere a que el agua entre",
+   "hipotesis": "espere a que el agua entre"
+  },
+  {
+   "referencia": "esta banda sonora fue la que consolidó su nombre",
+   "hipotesis": "esta banda sonora fue la que consolidó su nombre"
+  },
+  {
+   "referencia": "quinto pazmiño fue elegido por el canciller ricardo patiño como asesor anticorrupción",
+   "hipotesis": "vuinto pasmiño fue elegido por el canciller ricardo partiño como asesor anticorrupción"
+  },
+  {
+   "referencia": "posteriormente estudió publicidad en la universidad de santiago de chile",
+   "hipotesis": "posteriormente estudió publicidad en la universidad de santiago de chile"
+  },
+  {
+   "referencia": "la última la dejo para ti",
+   "hipotesis": "la última la dejo para ti"
+  },
+  {
+   "referencia": "es blanco y presenta un color rosado en su base",
+   "hipotesis": "es blanco y presenta un color rosado en su base"
+  },
+  {
+   "referencia": "ha sido internacional con la selección de fútbol de españa",
+   "hipotesis": "ha sido internacional con la selección de fútbol de españa"
+  },
+  {
+   "referencia": "con ellos funda esta nueva banda y graba tres discos en seis años",
+   "hipotesis": "con ellos funda esta nueva banda y graba tres discos en seis años"
+  },
+  {
+   "referencia": "estas gestiones dieron sus frutos y la compañía se recuperó",
+   "hipotesis": "estas gestiones dieron sus frutos y la compañía se recuperó"
+  },
+  {
+   "referencia": "para otro ejemplo sea g el grupo de los cuaterniones",
+   "hipotesis": "para otro ejemplo cea g el grupo de los cuaterniones"
+  },
+  {
+   "referencia": "varias compañías de seguros se basan en folkestone",
+   "hipotesis": "varias compañías de seguros se basan en forkistone"
+  },
+  {
+   "referencia": "los puntos cuánticos y puntos fluorescentes se consideran para este propósito",
+   "hipotesis": "los puntos cuánticos y puntos florescentes se consideran para este propósito"
+  },
+  {
+   "referencia": "conversión de una categoría gramatical a un adverbio",
+   "hipotesis": "conversión de una categoría gramatical a un adverbio"
+  },
+  {
+   "referencia": "tras su renuncia fue sucedido interinamente por francisco carvajal",
+   "hipotesis": "tras su renuncia fue sucedido interinamente por francisco carvajal"
+  },
+  {
+   "referencia": "un ejemplo de un cambio físico es un cambio en la apariencia externa",
+   "hipotesis": "un ejemplo de un cambio físico es un cambio en la apariencia externa"
+  },
+  {
+   "referencia": "fue miembro de la sociedad económica de amigos del país",
+   "hipotesis": "fue miembro de la sociedad económica de amigos del país"
+  },
+  {
+   "referencia": "el fruto es una silicua",
+   "hipotesis": "el fruto es una siliqui"
+  },
+  {
+   "referencia": "países tanto establecidos como emergentes mantienen y financian sus pabellones de maneras diferentes",
+   "hipotesis": "países tanto establecidos como emergentes mantienen y financia en sus pabellones de maneras diferentes"
+  },
+  {
+   "referencia": "nomad le pregunta a uhura acerca de esa extraña forma de comunicación",
+   "hipotesis": "nomad le pregunta a uhura acerca de esa extraña forma de comunicación"
+  },
+  {
+   "referencia": "además cuenta con pequeños arroyos de afluente temporal",
+   "hipotesis": "además cuenta con pequeños arroyos de afluente temporal"
+  },
+  {
+   "referencia": "por ello fue fortificado en tiempos del imperio sueco durante la edad media",
+   "hipotesis": "por ello fue fortificado en tiempos del imperio sueco durante la edad media"
+  },
+  {
+   "referencia": "estas facies afloran en gran parte de europa",
+   "hipotesis": "estas facies afloren en gran parte de europa"
+  },
+  {
+   "referencia": "juventus ganó su primer scudetto",
+   "hipotesis": "juventuz ganó su primer scudetto"
+  },
+  {
+   "referencia": "consiste de dos segmentos sin conectar en el área metropolitana de los ángeles",
+   "hipotesis": "consiste de dos segmentos sin conectar el área metropolitana de los ángeles"
+  },
+  {
+   "referencia": "en febrero dan su último concierto",
+   "hipotesis": "en febrero dan su último concierto"
+  },
+  {
+   "referencia": "el actor de voz que lo interpreta es dan castellaneta",
+   "hipotesis": "el actor de voz que lo interpreta es dan castellaneta"
+  },
+  {
+   "referencia": "el banco de drogas es una de las actividades más conocidas de la corporación",
+   "hipotesis": "el banco de drogas es una de las actividades más conocidas de la corporación"
+  },
+  {
+   "referencia": "a pesar de su herencia hebrea ibn sahl fue un musulmán devoto",
+   "hipotesis": "a pesar de su herencia hebrea ibn sahl fue un musulmán devoto"
+  },
+  {
+   "referencia": "fue enterrado en el cementerio de la sacramental de san isidro",
+   "hipotesis": "fue enterrado en el cementerio de la sacramental de san isidro"
+  },
+  {
+   "referencia": "en plena humanitaria labor trece de aquellos bomberos fueron apresados por una columna enemiga",
+   "hipotesis": "en plena johumanitaria labor trece de aquelos bomberos fueron apresados por una coluna enemiga"
+  },
+  {
+   "referencia": "me duele la espalda si estoy mucho tiempo sentado",
+   "hipotesis": "me duelen las paldas y estoy mucho tiempo sentrado"
+  },
+  {
+   "referencia": "en estuvo en la barca sin pescador",
+   "hipotesis": "en estuvo en la barca sin pescador"
+  },
+  {
+   "referencia": "el diseño interior lo hizo brennan beer gorman monk architects",
+   "hipotesis": "el diseño interior lo hizo brennan beer gorman monk architects"
+  },
+  {
+   "referencia": "pues yo no quiero seguir jugando a este juego de mierda",
+   "hipotesis": "pues yo no quiero seguir jugando este juego de mierda"
+  },
+  {
+   "referencia": "en segundo plano una roca aun sobresale de la superficie de las aguas",
+   "hipotesis": "en segundo plano un errocauno sobresale a la superficie de las aguas"
+  },
+  {
+   "referencia": "por tres conciertos que coal chamber tocaba habían múltiples devoluciones de entradas",
+   "hipotesis": "por tres conciertos que coal chamber tocaba habían múltiples evoluciones de entradas"
+  },
+  {
+   "referencia": "la película ha sido clasificada r por horror violencia y lenguaje",
+   "hipotesis": "la película ha sido clasificada r por horror violencia y lenguaje"
+  },
+  {
+   "referencia": "tiene heladas más frecuentes que en el norte de la provincia",
+   "hipotesis": "tienes ladas más frecuentes qu en el norte de la provincia"
+  },
+  {
+   "referencia": "el resultado fue espectacular",
+   "hipotesis": "el resultado fue espectacular"
+  },
+  {
+   "referencia": "oscar morales lópez",
+   "hipotesis": "oscar morales lópez"
+  },
+  {
+   "referencia": "y en el aire todo el calor de las fraguas de vulcano",
+   "hipotesis": "y en el aire todo el calor de las fraguas de vulcano"
+  },
+  {
+   "referencia": "el congreso de los diputados era la cámara baja de las cortes",
+   "hipotesis": "el congreso de los diputados era la cámara baja de las cortes"
+  },
+  {
+   "referencia": "en su estadía conoció a federico garcía lorca",
+   "hipotesis": "en su estadía conoció a federico garcía lorca"
+  },
+  {
+   "referencia": "vestíbulo julián besteiro",
+   "hipotesis": "vestíbulo julián besteiro"
+  },
+  {
+   "referencia": "es de suponer que lo hicieron con otros",
+   "hipotesis": "es de suponer que lo hicieron con otros"
+  },
+  {
+   "referencia": "aquí se encuentran además el depósito municipal de vehículos y un helipuerto",
+   "hipotesis": "aquí se encuentran además el depósito municipal de vehículos y un helipuerto"
+  },
+  {
+   "referencia": "en un centro comercial",
+   "hipotesis": "en un centro comercial"
+  },
+  {
+   "referencia": "en la segunda temporada oliver ha prometido detener el crimen sin matar criminales",
+   "hipotesis": "en la segunda temporada oliver ha prometido detener al crimen sin matar criminales"
+  },
+  {
+   "referencia": "fue uno de los creadores del lied alemán",
+   "hipotesis": "fue uno de los creadores del leed alemán"
+  },
+  {
+   "referencia": "asimismo denuncian que no se hayan realizado excavaciones de contraste",
+   "hipotesis": "asimismo denuncian que no se hayan realizado excavaciones de contracte"
+  },
+  {
+   "referencia": "desde chico siempre fue un hombre de carácter y arriesgado",
+   "hipotesis": "desde chico siempre fue un hombre de carácter y arriesgado"
+  },
+  {
+   "referencia": "en el pasado la plaza se llamaba plaza escondida",
+   "hipotesis": "en el pasado la plaza se llamaba plaza escondida"
+  },
+  {
+   "referencia": "dirigió las campañas de represión masiva llevada a cabo en esa república",
+   "hipotesis": "dirigió las campañas de represión masiva llevada a cabo en esa república"
+  },
+  {
+   "referencia": "existe una comunidad de artistas que viven todo el año pintores poetas y escritores",
+   "hipotesis": "existe una comunidad de artistas que viven todo el año pintores poetas y escritores"
+  },
+  {
+   "referencia": "fue profesor de la universidad militar nueva granada en bogotá",
+   "hipotesis": "fue profesor de la universidad militar nueva granada en bogotá"
+  },
+  {
+   "referencia": "pero esta ascensión le costará un alto precio al perder a su verdadero amor",
+   "hipotesis": "pero esta ascensión le costará un alto precio al perder a su verdadero amor"
+  },
+  {
+   "referencia": "este se centra en los pies de sus víctimas",
+   "hipotesis": "este se centra en los pies de sus víctimas"
+  },
+  {
+   "referencia": "entonces los ingleses iniciaron un contraataque ya cerca del anochecer",
+   "hipotesis": "entonces los ingleses iniciaron un contraataque ya cerca dela anochecer"
+  },
+  {
+   "referencia": "la ruta está a la derecha de bain de sang",
+   "hipotesis": "la ruta está a la derecha de bain de sang"
+  },
+  {
+   "referencia": "toma su nombre del palacio de westminster sede del parlamento británico",
+   "hipotesis": "toma su nombre del palacio de westminster sede del parlamento británico"
+  },
+  {
+   "referencia": "suele ser usual en países pequeños en donde no son necesarios prefijos regionales",
+   "hipotesis": "suele ser usual en países pequeños en donde no son necesarios prefijos regionales"
+  },
+  {
+   "referencia": "sus servicios funerarios y entierro ocurrieron en la catedral vieja de san luis",
+   "hipotesis": "sus servicios funerarios y entierro ocurrieron en la catedral vieja de san luis"
+  },
+  {
+   "referencia": "la película es distribuida por lionsgate",
+   "hipotesis": "la película es distribuida por lyons gate"
+  },
+  {
+   "referencia": "sus especies se distribuyen por áfrica",
+   "hipotesis": "sus especies se distribuyen por áfrica"
+  },
+  {
+   "referencia": "actualmente ocupa el cargo de presidente de la asamblea legislativa",
+   "hipotesis": "actualmente ocupa el cargo de presidente de la asamblea legislativa"
+  },
+  {
+   "referencia": "incluso en algunos países latinoamericanos donde los secuestros son frecuentes",
+   "hipotesis": "incluso en algunos países latomomuricanos donde los secuestros son frecuentes"
+  },
+  {
+   "referencia": "desde entonces se ha convertido en un portavoz de los niños de crianza",
+   "hipotesis": "desde entonces se ha convertido en un portavoz de los niños de crianza"
+  },
+  {
+   "referencia": "estaba rodeada de jardines y de un prado arbolado",
+   "hipotesis": "estaba rodeado de jardines y de un prado arbolado"
+  },
+  {
+   "referencia": "en algunos casos muchos de estos problemas no se solucionaron del todo",
+   "hipotesis": "en algunos casos muchos de estos problemas no se solucionaron del todo"
+  },
+  {
+   "referencia": "la camisa de tela blanca llana y sin cuello",
+   "hipotesis": "la camisa de tela blanca llana y sin cuello"
+  },
+  {
+   "referencia": "este lanzamiento se concentra en el material que el grupo editó con elektra records",
+   "hipotesis": "este lanzamiento se concentra en el material que el grupo editó con elektra records"
+  },
+  {
+   "referencia": "el caballo de color bayo montado por el jinete de la muerte",
+   "hipotesis": "el caballo de color bayo montado por el jinete de la muerte"
+  },
+  {
+   "referencia": "sus sesiones en conjunto fueron la base de la novela sybil",
+   "hipotesis": "sus sesiones en conjunto fueron la base de la novela civil"
+  },
+  {
+   "referencia": "sunny intenta hablar con ella para entablar una amistad pero se empeoran las cosas",
+   "hipotesis": "zunny intenta hablar con ella para entablar una amistad pero se empeoran las cosas"
+  },
+  {
+   "referencia": "es un lugar de peregrinación religiosa",
+   "hipotesis": "es un lugar de peregrinación religiosa"
+  },
+  {
+   "referencia": "en la actualidad la casa es la residencia de los embajadores de españa",
+   "hipotesis": "en la actualidad la casa es la residencia de los embajadores de españa"
+  },
+  {
+   "referencia": "al darse cuenta del error que ha cometido zao se quita la vida",
+   "hipotesis": "al darse cuenta del error que ha cometido zao se quita la vida"
+  },
+  {
+   "referencia": "toda la unidad del gatillo tiene cuatro pasadores que le otorgan su modularidad",
+   "hipotesis": "toda la unidad del gatillo tienen cuatro pasadores que le otorgan su modularidad"
+  },
+  {
+   "referencia": "la mayor diferencia entre ambos es el ámbito",
+   "hipotesis": "la mayor diferencia entre ambos es el ámbito"
+  },
+  {
+   "referencia": "las extensiones de outlook no se admiten en outlook web app",
+   "hipotesis": "las extensiones de outlook no se admiten en out look web ap"
+  },
+  {
+   "referencia": "así resultó subcampeón de pilotos a tres puntos de maurício",
+   "hipotesis": "así resultó subcampeón de pilotos a tres puntos de mauricio"
+  },
+  {
+   "referencia": "descansa sobre un pedestal cúbico escalonado hecho en granito",
+   "hipotesis": "descansa sobre un pdestal cúbicoescalonado hecho en granito"
+  },
+  {
+   "referencia": "la posible inclinación en caso de terremoto ha sido la principal preocupación",
+   "hipotesis": "la posible inclinación en caso de terremoto ha sido la principal preocupación"
+  },
+  {
+   "referencia": "es una planta herbácea con tallo de pocas hojas presente en el pirineo",
+   "hipotesis": "es una planta herbácea con tallo de pocas hojas presente en el pirineo"
+  },
+  {
+   "referencia": "el final de su mandato coincidió con la sucesión real",
+   "hipotesis": "el final de su mandato coincidió con la sucesión real"
+  },
+  {
+   "referencia": "el tallo exuda una savia de color blanco lechoso tóxico",
+   "hipotesis": "el tallo axuda una sabia de color blanco lechoso tóxico"
+  },
+  {
+   "referencia": "la desastrosa derrota del rey zhao tuvo serias repercusiones políticas para la dinastía zhou",
+   "hipotesis": "la desastrosa derrota del rey zhao tuvo serias repercusiones políticas para la dinastía zho"
+  },
+  {
+   "referencia": "el superior fue separado del grupo y llevado a la cárcel del pueblo",
+   "hipotesis": "el superior fue separado del grupo y llevado a la cárcel del pueblo"
+  },
+  {
+   "referencia": "sonia siempre quiere mandar",
+   "hipotesis": "zonia siempre quiere mandar"
+  },
+  {
+   "referencia": "el juego se basa en un sistema de puzzles",
+   "hipotesis": "el juego se basa en un sistema de passles"
+  },
+  {
+   "referencia": "juniper la nueva maestra de música",
+   "hipotesis": "júniper la nueva maestra de música"
+  },
+  {
+   "referencia": "fue uno de los primeros leones de escandinavia",
+   "hipotesis": "fue uno de los primeros leones de escandinavia"
+  },
+  {
+   "referencia": "se trata de una edificación de tipo militar",
+   "hipotesis": "se trata de una edificación de tipo militar"
+  },
+  {
+   "referencia": "los muros no sólo proporcionan privacidad sino que además protegen del sol",
+   "hipotesis": "los muros no solo proporcionan privacidad sino que además protegen del sol"
+  },
+  {
+   "referencia": "este diseño fue muy influyente en el desarrollo de los templos hindúes posteriores",
+   "hipotesis": "este diseño fue muy influyente en el desarrollo de los templos hindúes posteriores"
+  },
+  {
+   "referencia": "thomas jefferson tenía un ejemplar del libro en su biblioteca de monticello",
+   "hipotesis": "thomas jefferson tenía un ejemplar del libro en su biblioteca de monticelo"
+  },
+  {
+   "referencia": "es el rey del decadente mundo de dark souls",
+   "hipotesis": "es el rey del decadente mundo de dark souls"
+  },
+  {
+   "referencia": "vamos a lanzarles un cabo hagan el favor de asirlo",
+   "hipotesis": "vamos a lanzarles un cabo hagan el favor de acirlo"
+  },
+  {
+   "referencia": "en este periodo el nombre de la ciudad fue tomado como apellido",
+   "hipotesis": "en este periodo el nombre de la ciudad fue tomado como apellido"
+  },
+  {
+   "referencia": "era el especialista de los lanzamientos de penalti",
+   "hipotesis": "era el especialista de los lanzamientos de penalti"
+  },
+  {
+   "referencia": "inició su carrera como becaria en la emisora local de cadena ser",
+   "hipotesis": "inició su carrera como becaria en la emisora local de cadenacer"
+  },
+  {
+   "referencia": "madsen fue acusado del asesinato de wall juzgado y condenado a cadena perpetua",
+   "hipotesis": "madsen fue acusado del asesinato de wall juzgado y condenado a cadena perpetua"
+  },
+  {
+   "referencia": "tiene secciones de fútbol baloncesto voleibol remo atletismo natación y tenis de mesa",
+   "hipotesis": "tiene secciones de fútbol baloncesto voleibol remo atletismo natación y tenis de mesa"
+  },
+  {
+   "referencia": "todos proveen a su propio sustento",
+   "hipotesis": "todos proveen a su propio sustento"
+  },
+  {
+   "referencia": "habita en taiwán china",
+   "hipotesis": "habita en taiwán china"
+  },
+  {
+   "referencia": "regresa al hotel y toma una larga siesta",
+   "hipotesis": "regresa al hotel y toma una larga siesta"
+  },
+  {
+   "referencia": "hubo uniones entre mujeres vietnamitas y soldados africanos de las que nacieron niños",
+   "hipotesis": "hubo uniones entre mujeres vietnamitas y soldados africanos de los que nacieron niños"
+  },
+  {
+   "referencia": "el matrimonio solo duró dos años y no tuvieran descendencia",
+   "hipotesis": "el matrimonio sólo duró dos años y no tuvieron descendencia"
+  },
+  {
+   "referencia": "forma parte de las murallas del castillo medieval",
+   "hipotesis": "forma parte de las murallas del castillo medieval"
+  },
+  {
+   "referencia": "ambas tienen antecedentes musicales de sus padres",
+   "hipotesis": "ambas tienen antecedentes musicales de sus padres"
+  },
+  {
+   "referencia": "louisa era una niña algo frágil con un defecto cardíaco",
+   "hipotesis": "louicy era una niña algo frágil con un defecto cardíaco"
+  },
+  {
+   "referencia": "creo que la segunda noche debió de estar mucho mejor",
+   "hipotesis": "creo que la segunda noche debió de estar mucho mejor"
+  },
+  {
+   "referencia": "se ubica en la localidad madrileña de fuenlabrada",
+   "hipotesis": "se ubica en la localidad madrileña de fuenlabrada"
+  },
+  {
+   "referencia": "periodo donde el grupo se encontraba lanzando su primer álbum lejos del hombre",
+   "hipotesis": "periodo donde el grupo se encontraba lanzando su primer álbum lejos del hombre"
+  },
+  {
+   "referencia": "su doble matrimonio estaba permitido bajo las leyes de poligamia del estado de utah",
+   "hipotesis": "su doble matrimonio estaba permitido bajo las leyes de poligamia del estado de utah"
+  },
+  {
+   "referencia": "para aumentar la visibilidad por lo general son pintados en blanco",
+   "hipotesis": "para aumentar la visibilidad por lo general son pintados en blanco"
+  },
+  {
+   "referencia": "no expresa juicios sobre su entorno",
+   "hipotesis": "no expresa juicios sobre su entorno"
+  },
+  {
+   "referencia": "posteriormente estudio comercio en la universidad",
+   "hipotesis": "posteriormente estudió comercio en la universidad"
+  },
+  {
+   "referencia": "debido al proceso expansión económica el turismo interno ha crecido significativamente mientras fue ministro",
+   "hipotesis": "debido al proceso expansión económica el turismo interno ha crecido significativamente mientras fue ministro"
+  },
+  {
+   "referencia": "la figura menos apreciable posee tocado y parece hallarse en actitud de danza",
+   "hipotesis": "la figura menos apreciable posee tocado y parece hallarse en actitud de danza"
+  },
+  {
+   "referencia": "la huerta y los jardines quedaron arrasados y únicamente se salvó la biblioteca",
+   "hipotesis": "la huerta y los jardines quedaron arrasados y únicamente se salvó la biblioteca"
+  },
+  {
+   "referencia": "en saqqara hizo el importante descubrimiento de un zoológico de restos de animales momificados",
+   "hipotesis": "en sakara hizo el importante descubrimiento de un zoológico de restos animales momificados"
+  },
+  {
+   "referencia": "esta transformación o humanización del sátiro aparece en el arte griego tardío",
+   "hipotesis": "esta transformación o humanización del sátiro aparece en el arte griego tardío"
+  },
+  {
+   "referencia": "se consume durante todo el año principalmente asado y frito",
+   "hipotesis": "se consume durante todo el año principalmente asado y frito"
+  },
+  {
+   "referencia": "debutó en la posición no",
+   "hipotesis": "debutó en la posición no"
+  },
+  {
+   "referencia": "en la iglesia de san francisco se guardan las reliquias del milagro",
+   "hipotesis": "en la iglesia de san francisco se guardan las reliquias del milagro"
+  },
+  {
+   "referencia": "se trata de una planicie aluvial levemente inclinada de oeste a suroeste",
+   "hipotesis": "se trata de una planicie aluvial levemente inclinada de oeste a suroeste"
+  },
+  {
+   "referencia": "ellos corren hacia la meta realizando un sprint",
+   "hipotesis": "ellos corren hacia la meta realizando un sprint"
+  },
+  {
+   "referencia": "el paisajismo del eje monumental fue hecho por roberto burle marx",
+   "hipotesis": "el paisajismo del eje monumental fue hecho por roberto burle mars"
+  },
+  {
+   "referencia": "asistió al millikan high school situado en long beach california",
+   "hipotesis": "asistió al millican high school situado en long beach california"
+  },
+  {
+   "referencia": "trabajó en los jardines hortícolas del museo nacional de historia natural de francia",
+   "hipotesis": "trabajó en los jardines hortícolas del museo nacional de historia natural de francia"
+  },
+  {
+   "referencia": "norberto roman batería",
+   "hipotesis": "norberto román bateríe"
+  },
+  {
+   "referencia": "ambos equipos logran su pase a cuartos de final",
+   "hipotesis": "ambos equipos logran su pase a cuartos de final"
+  },
+  {
+   "referencia": "el níquel se utiliza como el metal de los tubos en el informe original",
+   "hipotesis": "el níquel se utiliza como el metal de los tubos en el informe original"
+  },
+  {
+   "referencia": "el valle del miera es el valle más angosto de los valles cántabros",
+   "hipotesis": "el valle del miera es el valle más angosto de los valles cántabros"
+  },
+  {
+   "referencia": "tienen casi todas las autoridades de un agente de la policía regular",
+   "hipotesis": "tienen casi todas las autoridades de un agente de la policía regular"
+  },
+  {
+   "referencia": "las sales de baño son muy frecuentemente consumidas con bebidas alcohólicas",
+   "hipotesis": "las sales de baño son muy frecuentemente consumidas con bebidas alcohólicas"
+  },
+  {
+   "referencia": "el campeonato se jugó al estilo de los torneos de la primera división mexicana",
+   "hipotesis": "el campeonato se jugó al estilo de los torneos de la primera división mexicana"
+  },
+  {
+   "referencia": "trinity huye del lugar",
+   "hipotesis": "trinity huye del lugar"
+  },
+  {
+   "referencia": "juega de defensor en talleres de perico",
+   "hipotesis": "juega de defensor en talleres de perico"
+  },
+  {
+   "referencia": "adecuó el kenpo a sus circunstancias y conservó lo tradicional solo cuando era útil",
+   "hipotesis": "adecúa el tiempo a sus circunstancias y conservó lo tradicional solo cuando era útil"
+  },
+  {
+   "referencia": "pronto se hicieron novios",
+   "hipotesis": "pronto se hicieron novios"
+  },
+  {
+   "referencia": "tiene un carácter honorífico y carecen de dotación económica",
+   "hipotesis": "tiene un carácter honorífico y carece de dotación económica"
+  },
+  {
+   "referencia": "su madre siempre animó a sus hijos a leer",
+   "hipotesis": "su madre siempre animó a sus hijos a leer"
+  },
+  {
+   "referencia": "los detectives descubrieron huellas en la ventana",
+   "hipotesis": "los detectives descubrieron huellas en la ventana"
+  },
+  {
+   "referencia": "la tradición popular tiene a vuk como un traidor",
+   "hipotesis": "la tradición popular tiene a wack como un traedor"
+  },
+  {
+   "referencia": "ella le conviene por igual al padre al hijo y al espíritu santo",
+   "hipotesis": "ella le femena por igual al padre al hijo y el pinin santo"
+  },
+  {
+   "referencia": "de cualquier modo el disco aparece siempre sólo con cuatro sencillos",
+   "hipotesis": "de cualquier modo el disco aparece siempre sólo con cuatro sencillos"
+  },
+  {
+   "referencia": "el conmutador podía manejar su porción de tantas llamadas como niveles o verticales",
+   "hipotesis": "el conmutador podía manejar su porción de tantas llamadas como niveles o verticales"
+  },
+  {
+   "referencia": "este modelo vio su vida tanto como coche particular como coche de servicio público",
+   "hipotesis": "este modelo vio su vida tanto como coche particular como coche de servicio público"
+  },
+  {
+   "referencia": "actualmente es embajador honorífico del casco vello de la ciudad de vigo",
+   "hipotesis": "actualmente es embajador honorífico del casco bello de la ciudad de rigo"
+  },
+  {
+   "referencia": "quieres que te diga algo",
+   "hipotesis": "quieres que te diga algo"
+  },
+  {
+   "referencia": "durante este feudo algunos títulos cambiaron de manos al bando enemigo",
+   "hipotesis": "durante este feudo algunos títulos cambiaron de manos al bando enemigo"
+  },
+  {
+   "referencia": "es un alumino silicato de bario que cristaliza en el sistema cristalino monoclínico",
+   "hipotesis": "es un aluminio silicato de bario que cristaliza en el sistema cristalino monoclínico"
+  },
+  {
+   "referencia": "su carrera inicia cuando comienza a entrenar porque quería bajar de peso",
+   "hipotesis": "su carrera inicia cuando comienza a entrenar porque quería bajar de peso"
+  },
+  {
+   "referencia": "esta iglesia ha sufrido diversas mutilaciones y añadidos a lo largo del tiempo",
+   "hipotesis": "esta iglesia ha sufrido diversas mutilaciones y añadidos a lo largo del tiempo"
+  },
+  {
+   "referencia": "vieron un cartel que ponía guaraná",
+   "hipotesis": "vieron un cartel que ponía guaraná"
+  },
+  {
+   "referencia": "los motores de gasolina son de manufactura reciente",
+   "hipotesis": "los motores de gasolina son de manufactura reciente"
+  },
+  {
+   "referencia": "ensayando con el viejo equipo que encontraron en una primaria",
+   "hipotesis": "ensayando con el viejo equipo que encontraron en una primaria"
+  },
+  {
+   "referencia": "el doodle fue difundido en todos los países del mundo árabe",
+   "hipotesis": "el douodel fue difundido en todos los países del mundo árabe"
+  },
+  {
+   "referencia": "el exterior juega con volúmenes que combinan el arte románico y el barroco",
+   "hipotesis": "el exterior juega con volúmenes que combinan el arte románico y el barroco"
+  },
+  {
+   "referencia": "espere un momento bajamos con usted",
+   "hipotesis": "espere un momento bajamos con usted"
+  },
+  {
+   "referencia": "es un organismo capaz de oxidar metano",
+   "hipotesis": "es un organismo capaz de oxidar metano"
+  },
+  {
+   "referencia": "los vientos son fuertes durante casi todo el año",
+   "hipotesis": "los vientos son fuertes durante casi todo el año"
+  },
+  {
+   "referencia": "en tales casos hizo papeles de reparto",
+   "hipotesis": "en tales casos hizo papeles de reparto"
+  },
+  {
+   "referencia": "national football league et al new york state supreme court new york county no",
+   "hipotesis": "national football league et al new york state supreme cort new york county no"
+  },
+  {
+   "referencia": "por aquel entonces realizaba presentaciones para cumpleaños fiestas y pequeños eventos",
+   "hipotesis": "por aquel entonces realizaba presentaciones para cumpliaños fiestas y pequeños enventos"
+  },
+  {
+   "referencia": "tal facultad fue una de las primeras de la universidad de zaragoza",
+   "hipotesis": "esada facultad fue una de las cimeras de la modducidad de zaraboza"
+  },
+  {
+   "referencia": "la película recibió el premio nacional a la mejor película regional en ese año",
+   "hipotesis": "la película recibió el premio nacional a la mejor película regional en ese año"
+  },
+  {
+   "referencia": "en la actualidad ambas son las únicas competiciones europeas de clubes",
+   "hipotesis": "en la actualidad ambas son las únicas competiciones europeas de clubes"
+  },
+  {
+   "referencia": "cada órgano es suministrado por una arteria que se ramifica desde la aorta",
+   "hipotesis": "cada órgano es suministrado por una arteria que se ramifica desde la ahorta"
+  },
+  {
+   "referencia": "allí se graduó en el new trier high school",
+   "hipotesis": "allí se graduó en el new trie high school"
+  },
+  {
+   "referencia": "actualmente dirige a la selección de gibraltar",
+   "hipotesis": "actualmente dirige a la selección de gibraltar"
+  },
+  {
+   "referencia": "durante la primera fase llegó a liderar la clasificación",
+   "hipotesis": "durante la primera fase llegó a liderar la clasificación"
+  },
+  {
+   "referencia": "es sede de la asociación amigos de san antón",
+   "hipotesis": "es sede de la asociación amigos de san antón"
+  },
+  {
+   "referencia": "las distribuciones de cartan son completamente no integrables",
+   "hipotesis": "las distribuciones de cartan son completamente no integrables"
+  },
+  {
+   "referencia": "aunque hay variaciones en que los valores se mantienen al baloncesto normal",
+   "hipotesis": "aunque hay variaciones en que los valores se mantienen al baloncesto normal"
+  },
+  {
+   "referencia": "el libreto en sueco es obra de rafael herzberg",
+   "hipotesis": "el libreto en sueco es obra de rafael herzberg"
+  },
+  {
+   "referencia": "desde entonces se le llama paradoja francesa",
+   "hipotesis": "desde entonces se le llama paradoja francesa"
+  },
+  {
+   "referencia": "ambas localidades conforman una zona que aglutina la casi totalidad de la población municipal",
+   "hipotesis": "ambas localidades conforman una zona que aglutina la casi totalidad de la población municipal"
+  },
+  {
+   "referencia": "el resto de cuerpos fueron trasladados a un lugar indeterminado",
+   "hipotesis": "el resto de cuerpos fueron trasladados a un lugar indeterminado"
+  },
+  {
+   "referencia": "en este juego axl aparece hasta bien entrada la historia",
+   "hipotesis": "en este juego a hele aparece hasta bien entrada la historia"
+  },
+  {
+   "referencia": "menos ruido mejores canciones pop",
+   "hipotesis": "menos ruido mejores canciones pop"
+  },
+  {
+   "referencia": "está en la tonalidad de do mayor",
+   "hipotesis": "está en la tonalidad de do mayor"
+  },
+  {
+   "referencia": "necesito un camarote para la luna de miel",
+   "hipotesis": "necesito un camarote para la luna de miel"
+  },
+  {
+   "referencia": "come detritus gusanos y insectos",
+   "hipotesis": "come detritus gusanos y insectos"
+  },
+  {
+   "referencia": "la respuesta inicial es simple no",
+   "hipotesis": "la respuesta inicial es simple no"
+  },
+  {
+   "referencia": "continuo sus estudios en el conservatorio nacional para iniciar estudios de armonía y composición",
+   "hipotesis": "continuó sus estudios en el conservatorio nacional para iniciar estudios de armonía y composición"
+  },
+  {
+   "referencia": "crías de color gris claro",
+   "hipotesis": "crías de color gris claro"
+  },
+  {
+   "referencia": "o de manera similar para los objetos que oscilan en un fluido en reposo",
+   "hipotesis": "o de manera similar para los objetos que oscilan en un fluido en reposo"
+  },
+  {
+   "referencia": "ese mismo año boorman se mudó a texas",
+   "hipotesis": "ese mismo año borman se mudó a fexa"
+  },
+  {
+   "referencia": "ya bajo su hijo tuvo el control y supervisión de diferentes provincias",
+   "hipotesis": "ya bajo su hijo tuvo el control y supervisión de diferentes provincias"
+  },
+  {
+   "referencia": "actualmente reside en su ciudad natal",
+   "hipotesis": "actualmente reside en su ciudad natal"
+  },
+  {
+   "referencia": "comenzó como suplente pero en su cuarto encuentro logró la titularidad",
+   "hipotesis": "comenzó como suplente pero en su cuarto encuentro logró la titularidad"
+  },
+  {
+   "referencia": "finalmente ceuta y melilla fueron excluidas del nuevo marco autonómico andaluz",
+   "hipotesis": "finalmente ceuta y melilla fueron excluidas del nuevo marco autonómico andaluz"
+  },
+  {
+   "referencia": "la primera edición fue gratuita y se desarrolló únicamente durante una sola jornada",
+   "hipotesis": "la primera edición fue gratuita y se desarrolló únicamente durante una sola jornada"
+  },
+  {
+   "referencia": "en tres caídas vencieron a coco azul la diabólica y magia negra",
+   "hipotesis": "en tres caídas vencieron a coco azul la diabólica y magia negra"
+  },
+  {
+   "referencia": "practicó handball en su colegio",
+   "hipotesis": "practicó hunt ball en su colegio"
+  },
+  {
+   "referencia": "muy poco se sabe sobre la vida de nuno marques pereira",
+   "hipotesis": "muy poco se sabe sobre la vida de nuno márquez pereira"
+  },
+  {
+   "referencia": "el estadio alberga instalaciones de ciclismo y atletismo",
+   "hipotesis": "el estadio alberga instalaciones de ciclismo y atletismo"
+  },
+  {
+   "referencia": "esto le sirvió como salto oportuno para trabajar en este tipo de proyectos",
+   "hipotesis": "esto le sirvió como salto oportuno para trabajar en este tipo de proyectos"
+  },
+  {
+   "referencia": "dixon se quedó con su única hija marianna",
+   "hipotesis": "dixon se quedó con su única hija mariana"
+  },
+  {
+   "referencia": "la encontró brutalmente golpeada en el comedor de la casa",
+   "hipotesis": "la encontró brutalmente golpeada en el comedor de la casa"
+  },
+  {
+   "referencia": "no más nada menos tampoco",
+   "hipotesis": "no más nada menos tampoco"
+  },
+  {
+   "referencia": "la posibilidad de vincular distintos elementos o estructuras en un mismo complejo funerario",
+   "hipotesis": "la posibilidad de vincular distintos elementos o estructuras en un mismo complejo funerario"
+  },
+  {
+   "referencia": "reggie aseguró en su autobiografía que tenía sangre negra irlandesa india y caribeña",
+   "hipotesis": "reggie aseguró en su autobiografía que tenía sangre negra irlandesa india y caribeña"
+  },
+  {
+   "referencia": "esta facultad es una de las instituciones más antiguas de la universidad",
+   "hipotesis": "esta facultad es una de las instituciones más antiguas de la universidad"
+  },
+  {
+   "referencia": "corola blanca o rosada con bandas más oscuras o rojizas",
+   "hipotesis": "corola blanca o rosada con bandas más oscuras o rojizas"
+  },
+  {
+   "referencia": "entonces comienza a tocar la guitarra de su padre",
+   "hipotesis": "entonces comienza a tocar la guitarra de su padre"
+  },
+  {
+   "referencia": "el fenómeno inverso de marcus gunn es una rara condición",
+   "hipotesis": "el fenómeno inverso de marcus gunn es una rara condición"
+  },
+  {
+   "referencia": "la hambruna era generalizada y la situación humanitaria para los civiles era catastrófica",
+   "hipotesis": "la mbruna era generalizada en la situación uminataria para los civiles de la catastrófica"
+  },
+  {
+   "referencia": "estos códigos cada vez son más frecuentes en otras actividades",
+   "hipotesis": "estos códigos cada vez son más frecuentes en otras actividades"
+  },
+  {
+   "referencia": "tras concluir sus estudios en buenos aires benjamín franklin rawson regresó a san juan",
+   "hipotesis": "tras concluir sus estudios en buenos aires benjamin franki rauson regresó a san juan"
+  },
+  {
+   "referencia": "el primer ministro no está obligado a aceptar las consideraciones del consejo",
+   "hipotesis": "el primer ministro no está obligado a aceptar las consideraciones del consejo"
+  },
+  {
+   "referencia": "son sus primeras esculturas realizadas en españa",
+   "hipotesis": "son sus primeras esculturas realizadas en españa"
+  },
+  {
+   "referencia": "se autodenomina distrito rural y fronterizo",
+   "hipotesis": "se autodedenomina distrito rural y fronterizo"
+  },
+  {
+   "referencia": "la correspondiente embajada de los estados unidos se encuentra en colombo sri lanka",
+   "hipotesis": "la correspondiente embajada de los estados unidos se encuentra en colombo sri lanka"
+  },
+  {
+   "referencia": "llegó a caer gravemente enfermo durante su cautiverio",
+   "hipotesis": "llegó a caer gravemente enfermo durante su cautiverio"
+  },
+  {
+   "referencia": "tras morir uno a uno recuperan su forma humana",
+   "hipotesis": "tras morir uno a uno recupera su forma humana"
+  },
+  {
+   "referencia": "ven con nosotros",
+   "hipotesis": "ven con nosotros"
+  },
+  {
+   "referencia": "la empresa tiene que pagar una cuota de licencia de rs",
+   "hipotesis": "la empresa tiene que pagar una vota de licencia de r s"
+  },
+  {
+   "referencia": "estas aparecen en proporciones similares independientemente de dichas conclusiones",
+   "hipotesis": "estas aparecen en proporciones similares independientemente de dichas conclusiones"
+  },
+  {
+   "referencia": "en una de esas expediciones llegaron a northumberland en inglaterra donde fundaron un asentamiento",
+   "hipotesis": "en una de esas expediciones llegaron a northhamperland en inglaterra donde fundaron un asentamiento"
+  },
+  {
+   "referencia": "estas sustancias son altamente inestables y no eran explosivos prácticos",
+   "hipotesis": "estas sustancias son altamente inestables no eran explosivos prácticos"
+  },
+  {
+   "referencia": "televisión películas grabaciones de sonido y la radio fueron citados como ejemplos",
+   "hipotesis": "televisión películas grabaciones de sonido y las radio fueron citados como ejemplos"
+  },
+  {
+   "referencia": "éstas tomarán el rol de marcapasos",
+   "hipotesis": "estas tomarán el rol de marcapazos"
+  },
+  {
+   "referencia": "el monarca de fiyi llevaba el título de tui viti",
+   "hipotesis": "el monarca de fiyi llevaba el título de tui viti"
+  },
+  {
+   "referencia": "entertainment especializada en grupos de k pop",
+   "hipotesis": "entertainment especializada en grupos de kei pop"
+  },
+  {
+   "referencia": "el juego como esto permite un arreglo más complejo para el baile",
+   "hipotesis": "el juego como esto permite un arreglo más complejo para el baile"
+  },
+  {
+   "referencia": "al día siguiente van a relajarse en la playa",
+   "hipotesis": "al día siguiente van a relajarse en la playa"
+  },
+  {
+   "referencia": "d angelo juega principalmente la segunda base",
+   "hipotesis": "diángelo juega principalmente en la segunda base"
+  },
+  {
+   "referencia": "una adaptación en cómic fue publicada por boom",
+   "hipotesis": "una adaptación en cómic fue publicada por bom"
+  },
+  {
+   "referencia": "administrativamente pertenece a la provincia de van en turquía",
+   "hipotesis": "administrativamente pertenece a la provincia de van en turquía"
+  },
+  {
+   "referencia": "a la par de la disputa del ascenso se determina el descenso",
+   "hipotesis": "a la par de la disputa del ascenso se determina el descenso"
+  },
+  {
+   "referencia": "su rival en postemporada son los boston celtics actuales campeones",
+   "hipotesis": "su rival en pos temporada son los boston peltics actuales campeones"
+  },
+  {
+   "referencia": "se utilizaron dobles para mia deborah y otros",
+   "hipotesis": "se utilizaron dobles para mía de ora y otros"
+  },
+  {
+   "referencia": "su padre le enseñó griego latín y teología",
+   "hipotesis": "su padre le enseñó griego latín y teología"
+  },
+  {
+   "referencia": "incluso en japón disputa el campo con el s video",
+   "hipotesis": "incluso en japón disputa el campo con el svideo"
+  },
+  {
+   "referencia": "rose nació en uno de los distritos metropolitanos de nueva york",
+   "hipotesis": "rose nació en uno de los distritos metropolitanos de new york"
+  },
+  {
+   "referencia": "el lugar fue destruido y contaminado por la radiactividad",
+   "hipotesis": "el lugar fue destruido y contaminado por la radiactividad"
+  },
+  {
+   "referencia": "la especie fue descubierta en un humedal en una antigua base militar",
+   "hipotesis": "la especie fue descubierta en un humedal en una antigua base militar"
+  },
+  {
+   "referencia": "sin embargo la facultad logró cerrar su curso",
+   "hipotesis": "sin embargo la facultad logró cerrar su curso"
+  },
+  {
+   "referencia": "se encuentra ubicada entre la calles ingavi y general trigo",
+   "hipotesis": "se encuentra ubicada entre las calles ingabi y general trigo"
+  },
+  {
+   "referencia": "sus costas son bajas e inundables",
+   "hipotesis": "sus costas son bajas e inundables"
+  },
+  {
+   "referencia": "actualmente vive en florence texas",
+   "hipotesis": "actualmente vive en florence texas"
+  },
+  {
+   "referencia": "la niña chole sonrió con languidez",
+   "hipotesis": "la niña chole sonrió con languidez"
+  },
+  {
+   "referencia": "las lanzas fueron el arma principal favorita de la infantería china a corto alcance",
+   "hipotesis": "las lanzas fueron el arma principal favorita de la infantería china a corto alcance"
+  },
+  {
+   "referencia": "la colección representa la importancia que esta herramienta tiene en relación a su trabajo",
+   "hipotesis": "la colección representa la importancia que esta herramienta tiene en relación a su trabajo"
+  },
+  {
+   "referencia": "dejaros de estupideces e iros a dormir",
+   "hipotesis": "dejaros de estupideces e iros a dormir"
+  },
+  {
+   "referencia": "sur municipio monseñor iturriza y oeste los municipios unión y petit",
+   "hipotesis": "sur municipio monseñor i turiza y oeste los municipios unión y petí"
+  },
+  {
+   "referencia": "en israel se considera una película clásica",
+   "hipotesis": "en israel se considera una película clásica"
+  },
+  {
+   "referencia": "se conserva parcialmente y en mal estado",
+   "hipotesis": "se conserva parcialmente y en mal estado"
+  },
+  {
+   "referencia": "dicha gira contribuyó a promocionar el escultismo en venezuela",
+   "hipotesis": "dicha gira contribuyó a promocionar el escultismo en venezuela"
+  },
+  {
+   "referencia": "los pilares antiguos muestran por su parte trofeos militares y escudos de armas imperiales",
+   "hipotesis": "los pilares antiguos muestran por su parte trofeos militares y escudos de armas imperiales"
+  },
+  {
+   "referencia": "la ciudad es una de las dos sedes del condado de franklin",
+   "hipotesis": "la ciudad es una de las dos sedes del condado de franklin"
+  },
+  {
+   "referencia": "en esos años comenzó a desarrollar su actividad intelectual por toda españa",
+   "hipotesis": "en esos años comenzó a desarrollar su actividad intelectual por toda españa"
+  },
+  {
+   "referencia": "terrax comparó el descubrimiento de nuevos planetas a la sensación de conquista",
+   "hipotesis": "terrax comparó el descubrimiento de nuevos planetas a la sensación de conquista"
+  },
+  {
+   "referencia": "tenía un vacío inmenso en la barriga y no era de hambre",
+   "hipotesis": "tenía un vacío inmenso en la barriga y no era de hambre"
+  },
+  {
+   "referencia": "la capital es la ciudad de sokal",
+   "hipotesis": "la capital es la ciudad de sokal"
+  },
+  {
+   "referencia": "lanza tres proyectiles que pueden dar a distintos objetivos",
+   "hipotesis": "lanza tres proyectiles que pueden dar a distintos objetivos"
+  },
+  {
+   "referencia": "la mayor diversidad de la tribu se encuentra en las regiones tropicales",
+   "hipotesis": "la mayor diversidad de la tribu se encuentra en las regiones tropicales"
+  },
+  {
+   "referencia": "además de un consumado mago del mundo del espectáculo luchaba contra criminales y malhechores",
+   "hipotesis": "además de un consumado mago del mundo del espectáculo luchaba contra criminales y malhechores"
+  },
+  {
+   "referencia": "las fachadas se estructuran en tres calles",
+   "hipotesis": "las fachadas se estructuran en tres calles"
+  },
+  {
+   "referencia": "probablemente su muerte habría tenido lugar ese año",
+   "hipotesis": "probablemente su muerte habría tenido lugar ese año"
+  },
+  {
+   "referencia": "él consigue entonces la copa de la ligue",
+   "hipotesis": "él consigue entonces la copa de la ligue"
+  },
+  {
+   "referencia": "en ese año fue nombrado miembro de macarthur",
+   "hipotesis": "en ese año fue nombrado miembro de mac arthor"
+  },
+  {
+   "referencia": "el juego de trivia está disponible para jugar en cualquier momento",
+   "hipotesis": "el juego de trivia está disponible para jugar en cualquier momento"
+  },
+  {
+   "referencia": "este museo contiene los peones de ajedrez más antiguos de la historia",
+   "hipotesis": "este museo contiene los peones de ajedrez más antiguos de la historia"
+  },
+  {
+   "referencia": "se la venera como beata por la iglesia católica",
+   "hipotesis": "se la venera como beata por la iglesia católica"
+  },
+  {
+   "referencia": "su intención es evocar diversión y admiración de sus audiencias en lugar de miedo",
+   "hipotesis": "su intención es evocar diversión y admiración de sus audiencias en lugar de miedo"
+  },
+  {
+   "referencia": "en segunda ronda venció al australiano bernard tomic",
+   "hipotesis": "en segunda ronda venció al australiano bernard tomic"
+  },
+  {
+   "referencia": "debido a sus heridas renunció a su responsabilidad militar",
+   "hipotesis": "debido a sus heridas renunció a su responsabilidad militar"
+  },
+  {
+   "referencia": "este hecho hizo que no fuera muy conocido fuera en el resto del país",
+   "hipotesis": "este hecho hizo que no fuera muy conocido fuera en el resto del país"
+  },
+  {
+   "referencia": "en la actualidad existen pocas referencias y estudios sobre tan peculiar personaje",
+   "hipotesis": "en la actualidad existen pocas referencias y estudios sobre tan peculiar personaje"
+  },
+  {
+   "referencia": "el principal sector económico del departamento de canindeyú es la agricultura",
+   "hipotesis": "el principal sector económico del departamento de canín de yu es la agricultura"
+  },
+  {
+   "referencia": "muy popular en su país ha actuado en filmes del movimiento dogma",
+   "hipotesis": "muy popular en su país ha actuado en filmes del movimiento dogma"
+  },
+  {
+   "referencia": "él se negó a inclinarse ante adán y se apartó de alá",
+   "hipotesis": "él se negó a inclinarse ante adán y se apartó de alá"
+  },
+  {
+   "referencia": "trabaja con el nombre de jim johnston james a johnston y james alan johnston",
+   "hipotesis": "trabaja con el nombre de jim johnston james a johnston y james alan johnston"
+  },
+  {
+   "referencia": "burbuja sabe ruso",
+   "hipotesis": "burbuja sabe ruso"
+  },
+  {
+   "referencia": "su apariencia recuerda un poco a la de charlot",
+   "hipotesis": "su apariencia recuerda un poco a la de charlote"
+  },
+  {
+   "referencia": "mauricio rocha busca en sus proyectos una arquitectura transparente con una escala humana",
+   "hipotesis": "mauricio rocha busca en sus proyectos una arquitectura transparente con una escala humana"
+  },
+  {
+   "referencia": "cuando se forma un israel más cualitativo y lo personal aflora en variadas manifestaciones",
+   "hipotesis": "cuando se forma un israel más cualitativo y lo personal aflora en variadas manifestaciones"
+  },
+  {
+   "referencia": "en este tipo de disciplinas los altos mandos quedan liberados de las decisiones tácticas",
+   "hipotesis": "en este tipo de disciplinas los altos mandos quedan liberados de las decisiones tácticas"
+  },
+  {
+   "referencia": "al entrar al salón independencia se encontró con el cadáver de salvador allende",
+   "hipotesis": "al entrar al salón independencia se encontró con el cadáver de salvador allende"
+  },
+  {
+   "referencia": "ella trabaja en el centro southside community organizando bodas para personas necesitadas",
+   "hipotesis": "ella trabaja en el centro south side community organizando bodas para personas necesitadas"
+  },
+  {
+   "referencia": "la mujer era perseguida por tres hombres que acusándola de robo iban a matarla",
+   "hipotesis": "la mujer era perseguida por tres hombres que acusándola de robo iban a matarla"
+  },
+  {
+   "referencia": "el mozo sin apartar los ojos del viejo exclamó",
+   "hipotesis": "el mozo sin apartar los ojos del viejo exclamó"
+  },
+  {
+   "referencia": "esta segunda forma fue común en la asia menor helenística",
+   "hipotesis": "esta segunda forma fue común en la asia menor helenística"
+  },
+  {
+   "referencia": "el siguiente diagrama muestra a las localidades en un radio de de oriental",
+   "hipotesis": "el siguiente diagrama muestra a las localidades en un radio de de oriental"
+  },
+  {
+   "referencia": "una tormenta acaba con la carrera de donovan y culmina con su muerte",
+   "hipotesis": "una tormenta caba con la carrera de donno van y culmina con su muerte"
+  },
+  {
+   "referencia": "adiós cara bonita",
+   "hipotesis": "adiós cara bonita"
+  },
+  {
+   "referencia": "además dirigió el cortometraje el campesino elocuente",
+   "hipotesis": "además dirigió el cortometraje el campesino elocuente"
+  },
+  {
+   "referencia": "fue presentada en el instituto polaco de cultura en madrid",
+   "hipotesis": "fue presentada en el instituto polaco de cultura en madrid"
+  },
+  {
+   "referencia": "asimismo planteó que el pueblo debía acceder al poder por la vía pacífica",
+   "hipotesis": "asimismo planteó que el pueblo debía acceder al poder por la vía pacífica"
+  },
+  {
+   "referencia": "la mayor parte de sus investigaciones las ha dedicado a la ciudad de teotihuacán",
+   "hipotesis": "la mayor parte de sus investigaciones las ha dedicado a la ciudad de teotegocán"
+  },
+  {
+   "referencia": "de lo contrario se expulsan del organismo sin digerir",
+   "hipotesis": "de lo contrario se expulsan del organismo sin digerif"
+  },
+  {
+   "referencia": "la elección del mejor atributo se establece mediante la entropía",
+   "hipotesis": "la elección del mejor atributo se establece mediante la entropía"
+  },
+  {
+   "referencia": "las orugas en sus primeros estados hibernan en grupo",
+   "hipotesis": "las orugas en sus primeros estados hibernan en grupo"
+  },
+  {
+   "referencia": "es autor de tres libros sobre la historia de la espectroscopía y la fotometría",
+   "hipotesis": "es autor de tres libros sobre la historia de la expestocospia y la fotometría"
+  },
+  {
+   "referencia": "existen varios tipos de diseños cuasi experimentales cada uno con diferentes fortalezas debilidades y aplicaciones",
+   "hipotesis": "existen varios tipos de diseños cuasi experimentales cada uno con diferentes fortalezas debilidades y aplicaciones"
+  },
+  {
+   "referencia": "fue liberado por gestión del cardenal raúl silva henríquez",
+   "hipotesis": "fue liberado por gestión del cardenal raúl silva henríquez"
+  },
+  {
+   "referencia": "trovador huasteco",
+   "hipotesis": "trovador huasteco"
+  },
+  {
+   "referencia": "los zapatos de tacón poseen diversas categorías",
+   "hipotesis": "los zapatos de tacón poseen diversas categorías"
+  },
+  {
+   "referencia": "la longitud de los palos machos varía",
+   "hipotesis": "la longitud de los palos machos varía"
+  },
+  {
+   "referencia": "la erección de masas de piedra exigió ayuda de doce hombres a la vez",
+   "hipotesis": "la erección de masas de piedras exigió ayuda de doce hombres a la vez"
+  },
+  {
+   "referencia": "extra clones cantantes debbie edwards taka khan gary cooper",
+   "hipotesis": "extra clones cantantes debie edwards taka khan gary cooper"
+  },
+  {
+   "referencia": "es trasladado al hospital militar de cannes donde fallece",
+   "hipotesis": "es trasladado al hospital militar de kannes donde fallece"
+  },
+  {
+   "referencia": "ainhoa se merece ser feliz",
+   "hipotesis": "ainhoas que merece ser feliz"
+  },
+  {
+   "referencia": "además descubrió muchas supernovas en otras galaxias",
+   "hipotesis": "además descubrió muchas supernovas en otras galaxias"
+  },
+  {
+   "referencia": "reside en nueva york con su marido y sus perros",
+   "hipotesis": "reside en nueva york con su marido y sus perros"
+  },
+  {
+   "referencia": "julio escámez carrasco pintor grabador y muralista chileno",
+   "hipotesis": "julios cámez carrasco pintor grabador y muralista chileno"
+  },
+  {
+   "referencia": "migrador parcial",
+   "hipotesis": "migrador parcial"
+  },
+  {
+   "referencia": "para explicarlo algunos suponen que recibe una pensión",
+   "hipotesis": "para para explicarlo algunos suponen que recibe una pensión"
+  },
+  {
+   "referencia": "ensayo para homenaje a prince",
+   "hipotesis": "ensayo para homenaje a prince"
+  },
+  {
+   "referencia": "tiene dos ábsides cosa única entre las iglesias románicas de aragón",
+   "hipotesis": "tiene dos ábsides cosa única entre las iglesias románicas de aragón"
+  },
+  {
+   "referencia": "la reforma protestante incrementó los lectores de panfletos religiosos periódicos y diarios",
+   "hipotesis": "la reforma protestante incrementó los lectores de panfletos religiosos periódicos y diarios"
+  },
+  {
+   "referencia": "luego de la independencia la división política administrativa se hacía por distritos",
+   "hipotesis": "luego de la independencia la división política administrativa se hacía por distritos"
+  },
+  {
+   "referencia": "su hábitat natural son las montañas húmedas subtropicales o tropicales",
+   "hipotesis": "su hábitat natural son las montañas húmedas subtropicales o tropicales"
+  },
+  {
+   "referencia": "tras completar los estudios secundarios en haarlem estudió derecho en la universidad de ámsterdam",
+   "hipotesis": "tras completar los estudios secundarios en harlem estudió derecho en la universidad de ámsterdam"
+  },
+  {
+   "referencia": "gender and the european union",
+   "hipotesis": "gender and the european union"
+  },
+  {
+   "referencia": "aprendí muchas cosas en el exterior",
+   "hipotesis": "aprendí muchas cosas en me noxeriaro"
+  },
+  {
+   "referencia": "la principal estrategia sin embargo fue la disuasión en lugar de luchar",
+   "hipotesis": "la principal estrategia sin embargo fue la disuasión en lugar de luchar"
+  },
+  {
+   "referencia": "es egresado de la universidad de syracuse",
+   "hipotesis": "es egresado de la universidad de syrakuse"
+  },
+  {
+   "referencia": "los suelos tienen un complejo sistema de calefacción hídrica",
+   "hipotesis": "los suelos tienen un complejo sistema de calefacción hídrica"
+  },
+  {
+   "referencia": "más tarde fue elegido canónigo del cabildo catedralicio de la prelatura",
+   "hipotesis": "más tarde fue elegido canónigo del cabildo catedralicio de la prelatura"
+  },
+  {
+   "referencia": "ha cantado con el grupo the wailers",
+   "hipotesis": "ha cantado con el grupo the wailers"
+  },
+  {
+   "referencia": "qué os dije no había por qué preocuparse",
+   "hipotesis": "qué os dije no había por qué preocuparse"
+  },
+  {
+   "referencia": "a este nombre se le denomina marca",
+   "hipotesis": "a este nombre se le denomina marca"
+  },
+  {
+   "referencia": "ha laborado como gerente general de las cooperativas agrícolas la papaya ltda",
+   "hipotesis": "ha elaborado como gerente general de las cooperativas agrícolas la papaya eltdeana"
+  },
+  {
+   "referencia": "su base circular está hecha de mármol blanco",
+   "hipotesis": "su base circular está hecha de mármol blanco"
+  },
+  {
+   "referencia": "posteriormente se trasladó a tokio",
+   "hipotesis": "posteriormente se trasladó a tokio"
+  },
+  {
+   "referencia": "destaca la iglesia parroquial con su mezcla de estilos y que originariamente fue románica",
+   "hipotesis": "destaca la iglesia parroquial con su mezcla de estilos y que originalmente fue románica"
+  },
+  {
+   "referencia": "fue el primer artista alemán en especializarse en este tipo de cuadros",
+   "hipotesis": "fue el primer artista alemán en especializarse en este tipo de cuadros"
+  },
+  {
+   "referencia": "el poema concluye al inicio del combate dejando sin explicar la resolución del mismo",
+   "hipotesis": "el poema concluye al inicio del combate dejando sin explicar la resolución del mismo"
+  },
+  {
+   "referencia": "estas aves no llevan bien la soledad",
+   "hipotesis": "estas aves no llevan bien la soledad"
+  },
+  {
+   "referencia": "tiene su costa en el lago superior",
+   "hipotesis": "tiene su costa en el lago superior"
+  },
+  {
+   "referencia": "atraviesa el sector norte de la comuna de quinta normal",
+   "hipotesis": "atraviesa el sector norte de la comuna de quinta normal"
+  },
+  {
+   "referencia": "realizó estudios para ser sacerdote por la decisión de sus padres",
+   "hipotesis": "realizó estudios para hacer sacerdote por la decisión de sus padres"
+  },
+  {
+   "referencia": "pertenece a la fundación del patrimonio cultural judeo marroqui",
+   "hipotesis": "pertenece a la fundación de patrimonio cultural cudeo marroquí"
+  },
+  {
+   "referencia": "la constante es que dios utiliza al hombre como instrumento para sus fines",
+   "hipotesis": "la constante es que dios utiliza al hombre como instrumento para sus fines"
+  },
+  {
+   "referencia": "empezó en la regional preferente provincial",
+   "hipotesis": "empezó en la regional preferente provincial"
+  },
+  {
+   "referencia": "a ver te estoy diciendo que esto es gel",
+   "hipotesis": "al verte estoy diciendo que esto es helly"
+  },
+  {
+   "referencia": "los socialistas y comunistas celebraban aquí manifestaciones con frecuencia",
+   "hipotesis": "los socialistas y comunistas celebran aquí manifestaciones con frecuencia"
+  },
+  {
+   "referencia": "el premio puede ser ganado hasta tres veces por el mismo autor",
+   "hipotesis": "el premio puede ser ganado hasta tres veces por el mismo autor"
+  },
+  {
+   "referencia": "en el punto en que aterrizó se erigió un obelisco",
+   "hipotesis": "en el punto en que aterrizó se erigió un ovelisco"
+  },
+  {
+   "referencia": "esto es un fraude demasiado peligroso para cumplir con mis ideas pasadas de moda",
+   "hipotesis": "esto es un fraude demasiado peligroso para cumplir con mis ideas pasadas de moda"
+  },
+  {
+   "referencia": "la descripción de las huellas descubiertas en broome fue publicada en la revista gaia",
+   "hipotesis": "la descripción de las huellas descubiertas en brom fue publicada en la revista gaia"
+  },
+  {
+   "referencia": "el contrato fue firmado en abril",
+   "hipotesis": "el contrato fue firmado en abril"
+  },
+  {
+   "referencia": "hill es frecuentemente descrito como un poeta difícil y exigente",
+   "hipotesis": "hill es frecuentemente descrito como un poeta difícil y exigente"
+  },
+  {
+   "referencia": "no era ese sin embargo el camino que aquel joven iba a seguir",
+   "hipotesis": "no era ese sin embargo el camino que aquel joven iba a seguir"
+  },
+  {
+   "referencia": "esta es una guía simplificada del sistema mccune oreischauer",
+   "hipotesis": "esta es una guía simplificada del sistema mcune o reishawer"
+  },
+  {
+   "referencia": "se criaban asimismo vacas ovejas y gallinas",
+   "hipotesis": "se criaban asimismo vacas ovejas y gallinas"
+  },
+  {
+   "referencia": "tendría como destinatarios a los godos derogando en consecuencia la obra de eurico",
+   "hipotesis": "tendría como destinatarios a los godos derogando en consecuencia la obra de eurico"
+  },
+  {
+   "referencia": "el parque cuenta con una diversidad muy rica en flora y fauna",
+   "hipotesis": "el parque cuenta con una diversidad muy rica en flora y fauna"
+  },
+  {
+   "referencia": "la explotación del lago se divide principalmente entre el turismo y la industria pesquera",
+   "hipotesis": "la explotación del lago se divide principalmente entre el turismo y la industria pesquera"
+  },
+  {
+   "referencia": "se distribuye por china y kirguistán",
+   "hipotesis": "se distribuye por china y kirgistán"
+  },
+  {
+   "referencia": "un ejemplo habitual es la propagación de una carga en presencia de un solenoide",
+   "hipotesis": "un ejemplo habitual es la propagación de una carga en presencia de un solenoide"
+  },
+  {
+   "referencia": "mateo se apodera del documento y corre a avisar al juez",
+   "hipotesis": "mateo se apodera del documento y corre a visar al juez"
+  },
+  {
+   "referencia": "a pesar de que continuó exhibiendo no ganó más medallas y vendió pocas pinturas",
+   "hipotesis": "a pesar de que continuó exhibiendo no ganó más medallas y vendió pocas pinturas"
+  },
+  {
+   "referencia": "nunca se pudo demostrar ni desmentir fehacientemente la culpabilidad de godunov",
+   "hipotesis": "nunca se pudo demostrar ni desmentir peacientemente la culpabilidad de godunov"
+  },
+  {
+   "referencia": "en prisión permaneció durante tres meses",
+   "hipotesis": "en prisión permaneció durante tres meses"
+  },
+  {
+   "referencia": "agricultura producción de leche jarabe de arce miel y frambuesa",
+   "hipotesis": "agricultura producción de leche jarabe de arce miel y frambuesa"
+  },
+  {
+   "referencia": "en ese tiempo la emisión de monedas quedó como una responsabilidad del estado",
+   "hipotesis": "en ese tiempo la misión de monedas quedó como una respongeliral del estado"
+  },
+  {
+   "referencia": "al amparo de su aislado acantonamiento se conservó y evolucionó como animal de trabajo",
+   "hipotesis": "al amparo de su aislado acantonamiento se conserví evolucionado como animal de trabajo"
+  },
+  {
+   "referencia": "la auroras boreales se observaron y probablemente impresionaron mucho a los antiguos",
+   "hipotesis": "las auroras boreales se observaron y probablemente impresionaron mucho a los antiguos"
+  },
+  {
+   "referencia": "desde ese entonces ha alternado su carrera con las labores de madre y esposa",
+   "hipotesis": "desde ese entonces ha alternado su carrera con las labores de madre y esposa"
+  },
+  {
+   "referencia": "el estadio está patrocinado por mercedes benz en un acuerdo de diez años",
+   "hipotesis": "el estadio está patrocinado por mercedes benz en un acuerdo de diez años"
+  },
+  {
+   "referencia": "su descendencia siguió la tradición naval llegando a ser almirantes",
+   "hipotesis": "su descendencia siguió la tradición naval llegando a ser almirante"
+  },
+  {
+   "referencia": "brácteas externas estrechamente ovadas obtusas ciliadas",
+   "hipotesis": "brácteas externas estrechamente ovadas optusas siliadas"
+  },
+  {
+   "referencia": "la oratoria los gestos los movimientos y el slogan basta ya",
+   "hipotesis": "la oratoria los gestos los movimientos y el eslogan basta ya"
+  },
+  {
+   "referencia": "interesante por su retablo barroco y algunos otros elementos antiguos de relativa importancia",
+   "hipotesis": "interesante por su retablo bárroco y algunos otros elementos antiguos de relativa importancia"
+  },
+  {
+   "referencia": "estudió en el seminario conciliar de santiago",
+   "hipotesis": "estudió en el seminario conciliar de santiago"
+  },
+  {
+   "referencia": "desde aquí veo el mar tan azul tan dormido",
+   "hipotesis": "desde aquí veo el mar tan azul tan dormido"
+  },
+  {
+   "referencia": "éste se transformó en una montaña con un agujero en el centro",
+   "hipotesis": "éste se transformó en una montaña con un aujero en el centro"
+  },
+  {
+   "referencia": "las patas son grises parduzcas",
+   "hipotesis": "las patas son grises barduzcas"
+  },
+  {
+   "referencia": "publicó tres libros de poesía y un libro de cuentos entre otros escritos",
+   "hipotesis": "publicó tres libros de poesía y un libro de cuentos entre otros escritos"
+  },
+  {
+   "referencia": "fijó la capital del condado de ribagorza en benabarre",
+   "hipotesis": "fijó la capital del condado de ribagorza en benabarre"
+  },
+  {
+   "referencia": "se considera arquetípica de los nazarenos el romanticismo religioso alemán",
+   "hipotesis": "se considera arquetípica de los nazarenos el romanticismo religioso alemán"
+  },
+  {
+   "referencia": "esta zona es muy inaccesible y se suele recorrer sólo a pie",
+   "hipotesis": "esta zona es muy inaccesible y se suele recorrer sólo a pie"
+  },
+  {
+   "referencia": "los septa son muy salientes",
+   "hipotesis": "los septa son muy salientes"
+  },
+  {
+   "referencia": "el abdomen presenta una pequeña quilla entre la aleta media y el ano",
+   "hipotesis": "el abdomen presenta una pequeña quilla entre la aleta media y el ano"
+  },
+  {
+   "referencia": "se protege con pórtico de doble arco apuntado sobre pilar central",
+   "hipotesis": "se protege con pórtico de doble arco apuntando sobre pilar central"
+  },
+  {
+   "referencia": "durante toda su existencia salvo en los años iniciales su capital fue santa fe",
+   "hipotesis": "durante toda su existencia salvo a los años iniciales su capital fue santa fe"
+  },
+  {
+   "referencia": "liga promotion la tercer liga de fútbol más importante del país",
+   "hipotesis": "liga promotion la tercer liga de fútbol más importante del país"
+  },
+  {
+   "referencia": "las dos siguientes unidades fueron destinadas al mercado norteamericano",
+   "hipotesis": "las dos siguientes unidades fueron destinadas al mercado norteamericano"
+  },
+  {
+   "referencia": "un príncipe ruso",
+   "hipotesis": "un príncipe ruso"
+  },
+  {
+   "referencia": "las áreas circundantes al distrito comercial han sido beneficiadas con la re urbanización del sector",
+   "hipotesis": "las áreas circulantes al distrito comercial han sido beneficiadas con la reurbanización del sector"
+  },
+  {
+   "referencia": "la camisola tiene fuelles en la espalda para una mayor comodidad y ajuste",
+   "hipotesis": "la camisola tiene fuelles en la espalda para mayor comudidad y ajuste"
+  },
+  {
+   "referencia": "fecha de estreno",
+   "hipotesis": "fecha de estreno"
+  },
+  {
+   "referencia": "chihuahua durango zacatecas san luis potosí y guanajuato",
+   "hipotesis": "chihuahua durango zacatecas san luis potosí y guanajuato"
+  },
+  {
+   "referencia": "es además licenciado en periodismo",
+   "hipotesis": "es además licenciada en periodismo"
+  },
+  {
+   "referencia": "el proyecto generó objeciones políticas que tuvieron su correlato en la justicia",
+   "hipotesis": "el proyecto generó objeciones políticas que tuvieron su correlato en la justicia"
+  },
+  {
+   "referencia": "berta ha sido sujeto de dos documentales a la fecha",
+   "hipotesis": "berta ha sido sujeto de dos documentales a la fecha"
+  },
+  {
+   "referencia": "habita en el este de españa baleares andorra córcega y sur de francia",
+   "hipotesis": "habita en el este de españa baleares andorra córcega y sur de francia"
+  },
+  {
+   "referencia": "una capa delgada de agua luego era añadida para crear nuevo hielo",
+   "hipotesis": "una capa delgada de agua luego era añadida para crear nuevo hielo"
+  },
+  {
+   "referencia": "la doncella de la sra",
+   "hipotesis": "la doncella de la sra"
+  },
+  {
+   "referencia": "su definición de la escala de tiempo geológico se sigue utilizando hoy en día",
+   "hipotesis": "su definición de la escala de tiempo geológico se siguió utilizando hoy en día"
+  },
+  {
+   "referencia": "el instituto llegó a lituania por encargo de los mismo fundadores",
+   "hipotesis": "el instituto llegó a lituania por encargo de los mismos fundadores"
+  },
+  {
+   "referencia": "la orquesta funciona como un ente público dependiente del municipio libertador de caracas",
+   "hipotesis": "la orquesta funciona como unente público dependiente del municipio libertador de caracas"
+  },
+  {
+   "referencia": "es de planta cuadrada y posee dos pisos",
+   "hipotesis": "es de planta cuadrada y posee dos pisos"
+  },
+  {
+   "referencia": "su composición es siempre en latín y llena de signos y cifras",
+   "hipotesis": "su composición es siempre en latín y llena de signos y cifras"
+  },
+  {
+   "referencia": "se encuentra ubicada entre las estaciones enrique carbó y irazusta",
+   "hipotesis": "se encuentra ubicada entre las estaciones en ríue carbo e irasusta"
+  },
+  {
+   "referencia": "inició su carrera como actor en espectáculos en carpas y en barcos fluviales",
+   "hipotesis": "inicia su carrera como autor en espectáculos en cargas y en barcos fluviales"
+  },
+  {
+   "referencia": "el presidente no dispone de poderes ejecutivos directos",
+   "hipotesis": "el presidente no dispone de poderes ejecutivos directos"
+  },
+  {
+   "referencia": "y hago lo que puedo para superarlo",
+   "hipotesis": "y hago lo que puedo para superarlo"
+  },
+  {
+   "referencia": "los que aparecen en las plantas ofrecen una referencia adecuada",
+   "hipotesis": "los que aparecen en las plantas ofrecen una referencia adecuada"
+  },
+  {
+   "referencia": "cada país tiene su propio arsenal de unidades lo que refleja su doctrina militar",
+   "hipotesis": "cada país tiene su propio xenal de unidades lo que refleja su doctrina militar"
+  },
+  {
+   "referencia": "necesito tenerlo todo controlado y huyo de situaciones embarazosas",
+   "hipotesis": "necesito tenerlo todo controlado y huyo de situaciones embarazosas"
+  },
+  {
+   "referencia": "tenía un tren de aterrizaje fijo de rueda de cola",
+   "hipotesis": "tenía un tren de aterrizaje fijo de rueda de cola"
+  },
+  {
+   "referencia": "tiene un bigote en las solapas nasales anteriores",
+   "hipotesis": "tiene un bigote en las solapas nasales anteriores"
+  },
+  {
+   "referencia": "es aquí donde empieza a dar forma a su primer estilo tan característico",
+   "hipotesis": "es aquí donde empieza a dar forma a su primer estilo tan característico"
+  },
+  {
+   "referencia": "ha sido internacional con la selección de fútbol de canadá en cuatro ocasiones",
+   "hipotesis": "ha sido internacional con la selección de fútbol de canadá en cuatro ocasiones"
+  },
+  {
+   "referencia": "fue educada en houston texas",
+   "hipotesis": "fue educada en houston texas"
+  },
+  {
+   "referencia": "cornualles constituyó un foco importante de soporte para la causa realista",
+   "hipotesis": "cornuales constituyó un foco importante de soporte para la causa realista"
+  },
+  {
+   "referencia": "asgard es la tierra del norte de europa sometida al dios nórdico odín",
+   "hipotesis": "asgard es la tierra del norte de europa sometida al dios nórdico odín"
+  },
+  {
+   "referencia": "la causa de la muerte fue una sobredosis de cocaína combinada con medicamento",
+   "hipotesis": "la causa de la muerte fue una sobredosis de cocaína combinada con medicamento"
+  },
+  {
+   "referencia": "al ser una misión altamente peligrosa deciden enviar a samus aran",
+   "hipotesis": "al ser una misión altamente peligrosa deciden enviar a samus aran"
+  },
+  {
+   "referencia": "su protagonismo varia dependiendo de las novelas",
+   "hipotesis": "su protagonismo varia dependiende de las novelas"
+  },
+  {
+   "referencia": "john y marc jacobs",
+   "hipotesis": "john y marc jacobs"
+  },
+  {
+   "referencia": "ha habido mucha discusión sobre la legalidad de este movimiento",
+   "hipotesis": "ha habido mucha discusión sobre la legalidad de este movimiento"
+  },
+  {
+   "referencia": "este portón incluye el vidrio trasero y el voladizo trasero es relativamente corto",
+   "hipotesis": "este portón incluye el vidrio trasero y el voladizo trasero es relativamente corto"
+  },
+  {
+   "referencia": "una roca en particular es conocida localmente como la roca de la sirena",
+   "hipotesis": "una roca en particular es conocida localmente como la roca de la sirena"
+  },
+  {
+   "referencia": "los alemanes estaban sorprendidos por el repentino cese de la persecución",
+   "hipotesis": "los alemanes estaban sorprendidos por el repentino cese de la persecución"
+  },
+  {
+   "referencia": "sin embargo la apariencia de este valor es dinero como una expresión de valor",
+   "hipotesis": "sin embargo la apariencia de este valor es dinero como una expresión de valor"
+  },
+  {
+   "referencia": "en la última escena paris y elena se preparan para embarcar hacia troya",
+   "hipotesis": "en la última escena parís y elena se preparan para embarcar hacia troya"
+  },
+  {
+   "referencia": "de dicha experiencia surge esta autobiografía",
+   "hipotesis": "de dicha experiencia surge esta autobiografía"
+  },
+  {
+   "referencia": "la palabra pop significa estera o petate",
+   "hipotesis": "la palabra pop significa estera o petate"
+  },
+  {
+   "referencia": "se incorporó al teatro universitario y recibió clases de canto y composición",
+   "hipotesis": "se incorporó al teatro universitario y recibió clases de canto y composición"
+  },
+  {
+   "referencia": "ouija recibió críticas negativas por parte de la crítica y la audiencia",
+   "hipotesis": "wuija recibió críticas negativas por parte de la crítica y la audiencia"
+  },
+  {
+   "referencia": "la directora cree que sólo la severidad puede curarla",
+   "hipotesis": "la directora cree que solo la severidad puede curarla"
+  },
+  {
+   "referencia": "sus hojas basales son orbiculares y profundamente divididas las caulinares sin peciolo y lineares",
+   "hipotesis": "sus hojas basales son urbiculares y profundamente divididas las caulinares impeciolo y lineares"
+  },
+  {
+   "referencia": "durante sus últimos años fue profesor en el curtis institute of music en filadelfia",
+   "hipotesis": "durante sus últimos años fue profesora en el curtis institute of music en filadelfia"
+  },
+  {
+   "referencia": "es la disentería el principal padecimiento contra el cual se usa esta planta",
+   "hipotesis": "es la disentería el principal padecimiento contra el cual se usa esta planta"
+  },
+  {
+   "referencia": "sin embargo lo interesante de este modelo son sus modos o funciones",
+   "hipotesis": "sin embargo lo interesante de este modelo son sus modos o funciones"
+  },
+  {
+   "referencia": "igualmente contiene un ave y diversos animales como símbolo de fuente avícola y ganadera",
+   "hipotesis": "igualmente contiene un ave y diversos animales como símbolo de fuente avícola y ganadera"
+  },
+  {
+   "referencia": "los miembros llaman unos a los otros perros brothers",
+   "hipotesis": "los miembros llaman unos a los otros perros brothels"
+  },
+  {
+   "referencia": "se hizo conocido por escribir el guion de argo dirigida por ben affleck",
+   "hipotesis": "se hizo conocido por escribir el guion de argo dirigida por den affleck"
+  },
+  {
+   "referencia": "algunos profesores fueron arrestados y deportados a campos",
+   "hipotesis": "algunos profesores fueron arrestados y deportados a campos"
+  },
+  {
+   "referencia": "los cupones móviles son muy populares entre los clientes estadounidenses de comida rápida",
+   "hipotesis": "los cupones móviles son muy populares entre los clientes estadounidenses de comida rápida"
+  },
+  {
+   "referencia": "durante las presentaciones el público tiró rosas de varios colores en señal de respeto",
+   "hipotesis": "durante las presentaciones el público tiró rosas de varios colores en señal de respeto"
+  },
+  {
+   "referencia": "o sea que quieres ser mi amigo por conveniencia",
+   "hipotesis": "o sea que quieres ser mi amigo por conveniencia"
+  },
+  {
+   "referencia": "se comparó la canción con la labor de florence and the machine",
+   "hipotesis": "se comparó la canción con la labor de florence and the machine"
+  },
+  {
+   "referencia": "trabajó en farmacias de friburgo ginebra payerne de suiza y en estrasburgo de francia",
+   "hipotesis": "trabajó en farmacias de friburgo ginebra payerne de suiza y en estrasburgo de francia"
+  },
+  {
+   "referencia": "se encuentra en nueva guinea y en la cercana isla yule",
+   "hipotesis": "se encuentra en nueva guinea y en la cercana isla yule"
+  },
+  {
+   "referencia": "aparte de otros departamentos como comercialización exterior recepción y ahorro de energía",
+   "hipotesis": "aparte de otros departamentos como comercialización exterior recepción y ahorro de energía"
+  },
+  {
+   "referencia": "es la sede de los festivales de salzburgo",
+   "hipotesis": "es la sede de los festivales de salsurgo"
+  },
+  {
+   "referencia": "desde el mes de julio hasta su finalización se emitió de martes a jueves",
+   "hipotesis": "desde el mes de julio hasta su finalización se emitió de martes a jueves"
+  },
+  {
+   "referencia": "otro aspecto es la improvisación",
+   "hipotesis": "otro aspecto es la improvisación"
+  },
+  {
+   "referencia": "está construido con hojas parcialmente caídas unidas y forradas con fibras finas oscuras",
+   "hipotesis": "está construido con hojas parcialmente caídas unidas y forradas con fibras finas oscuras"
+  },
+  {
+   "referencia": "produce madera sólida de alta calidad bajo estrictas normas de manejo ambiental",
+   "hipotesis": "produce medera sólida de alta caridad bajo estrictas normas de manejo ambiental"
+  },
+  {
+   "referencia": "fue el padre del diplomático y político popular gustavo de arístegui",
+   "hipotesis": "fue el padre del diplomático y político popular gustavo aristegui"
+  },
+  {
+   "referencia": "otros marcos permiten el ajuste de la altura de la cama bar",
+   "hipotesis": "otros marcos permiten el ajuste de la altura de la cama bar"
+  },
+  {
+   "referencia": "se añadió la buzón de instrumentos de eclipse",
+   "hipotesis": "se añadió el abusón de instrumentos de clipxe"
+  },
+  {
+   "referencia": "en medio de largas disputas privadas los miembros deciden retirarse",
+   "hipotesis": "en medio de largas disputas privadas los miembros deciden retirarse"
+  },
+  {
+   "referencia": "apenas escapa con vida dejando el tesoro sin ser tocado",
+   "hipotesis": "apenas escapa con vida dejando el tesoro sin ser tocado"
+  },
+  {
+   "referencia": "matthews llega al sótano donde ve el cuerpo descompuesto de jonás",
+   "hipotesis": "matthews llega al sótano donde ve el cuerpo descompuesto de jonás"
+  },
+  {
+   "referencia": "su padre lo azota con un cinturón",
+   "hipotesis": "su padre lo asota con un cinturón"
+  },
+  {
+   "referencia": "luego huyó desesperadamente siendo perseguido por huan",
+   "hipotesis": "luego huyó desesperadamente siendo perseguido por huan"
+  },
+  {
+   "referencia": "casas levantadas con las características principales del somontano aunque no siguen un carácter unitario",
+   "hipotesis": "casas levantadas con las características principales del somontano aunque no siguen un carácter unitario"
+  },
+  {
+   "referencia": "tiene un comportamiento bentopelágico y no migrador",
+   "hipotesis": "tiene un comportamiento bentopelágico y no migrador"
+  },
+  {
+   "referencia": "categoría en la que permaneció durante las dos temporadas siguientes",
+   "hipotesis": "categoría en la que permaneció durante las dos temporadas siguientes"
+  },
+  {
+   "referencia": "los bienes los distribuyó en partes iguales entre sus dos hijos y su hija",
+   "hipotesis": "los bienes los distribuyó en partes iguales entre sus dos hijos y su hija"
+  },
+  {
+   "referencia": "ofrece una gerencia remota y una suite de monitoreo basada en web",
+   "hipotesis": "ofrece una gerencia remota y una suit de monitorio basada en web"
+  },
+  {
+   "referencia": "lista de roles interpretados durante su carrera",
+   "hipotesis": "lista de roles interpretados durante su carrera"
+  },
+  {
+   "referencia": "nos forzó a cuestionar todo lo que habíamos aprendido acerca del diseño",
+   "hipotesis": "nos forzó a cuestionar todo lo que habíamos aprendido acerca del diseño"
+  },
+  {
+   "referencia": "ella es de ascendencia libanesa",
+   "hipotesis": "ella es de ascendencia libanesa"
+  },
+  {
+   "referencia": "según algunas fuentes fue crucificado por sus propios hombres",
+   "hipotesis": "según algunas fuentes fue crucificado por sus propios hombres"
+  },
+  {
+   "referencia": "en este período transcurrieron diez años de labor productiva",
+   "hipotesis": "en este período transcurrieron diez años de labor productiva"
+  },
+  {
+   "referencia": "está dedicado a nuestra señora de las mercedes patrona de la ciudad",
+   "hipotesis": "está dedicado a nuestra señora de las mercedes patrona de la ciudad"
+  },
+  {
+   "referencia": "es admirada por su meticulosidad en los detalles",
+   "hipotesis": "es admirada por su meticulosidad en los detalles"
+  },
+  {
+   "referencia": "el jamón crudo salado y secado es una preparación tradicional en muchas zonas",
+   "hipotesis": "el jamón crudo salado y secado es una preparación tradicional en muchas zonas"
+  },
+  {
+   "referencia": "desde ahí han participado anualmente en todas las versiones del evento",
+   "hipotesis": "desde ahí han participado anualmente en todas las versiones del emento"
+  },
+  {
+   "referencia": "díaz del castillo no aparece en ambas sesiones",
+   "hipotesis": "díaz del castillo no aparece en ambas sesiones"
+  },
+  {
+   "referencia": "en la cita olímpica no defraudó",
+   "hipotesis": "en la cita olímpica no defraudó"
+  },
+  {
+   "referencia": "al tener esta opción cada jugador es único incluso su propia arma",
+   "hipotesis": "al tener esta opción cada jugador es único incluso su propia arma"
+  },
+  {
+   "referencia": "esto es particularmente evidente en mercancías electrónicas",
+   "hipotesis": "esto es particularmente evidente en mercancías electrónicas"
+  },
+  {
+   "referencia": "como tal lesoto cuenta con uno de los mayores índices de alfabetización en áfrica",
+   "hipotesis": "como tal lesoto cuenta con uno de los mayores índices de alfabetización en áfrica"
+  },
+  {
+   "referencia": "son tramas de información",
+   "hipotesis": "son tramas de información"
+  },
+  {
+   "referencia": "la segunda es una lista de discusión general sobre lenguas artificiales",
+   "hipotesis": "la segunda es una lista de discusión general sobre lenguas artificiales"
+  },
+  {
+   "referencia": "tony así lo considera y se lo hace saber a la doctora melfi",
+   "hipotesis": "tony así lo considera y se lo hace saber a la doctora melphi"
+  },
+  {
+   "referencia": "escenas de la película i know where i m going",
+   "hipotesis": "escenas de la película i know where ime going"
+  },
+  {
+   "referencia": "los premios nacieron sin valor económico pero con vocación de tenerlo algún día",
+   "hipotesis": "los premios nacieron sin valor económico pero con vocación detenerlo algún día"
+  },
+  {
+   "referencia": "fue diputado provincial en bahia",
+   "hipotesis": "fue diputado provincial en bahía"
+  },
+  {
+   "referencia": "él es el líder el creador y locutor de radio favela",
+   "hipotesis": "él es el líder el creador y locutor de radio favela"
+  },
+  {
+   "referencia": "antes de que aprenda a montar en bicicleta",
+   "hipotesis": "antes de que aprenda a montar en bicicleta"
+  },
+  {
+   "referencia": "la gran iniciativa",
+   "hipotesis": "la gran iniciativa"
+  },
+  {
+   "referencia": "el nombre común en nueva zelanda es cormorán negro pequeño",
+   "hipotesis": "el nombre común en nueva zelanda es cormorán negro pequeño"
+  },
+  {
+   "referencia": "los buenos estudios nunca se analizan solo una vez",
+   "hipotesis": "los buenos estudios nunca se analizan solo una vez"
+  },
+  {
+   "referencia": "fernando alonso ganó y felipe massa fue segundo completando un doblete para la scuderia",
+   "hipotesis": "fernando alonso ganó y felipe maza fue segundo completando un doblete para la escudería"
+  },
+  {
+   "referencia": "trabajó durante cuatro años estudiando los archivos desclasificados sobre henry kissinger",
+   "hipotesis": "trabajó durante cuatro años estudiando los archivos desclasificados sobre henry kissenger"
+  },
+  {
+   "referencia": "esta fue la primera vez que se presentó una candidata mujer en las elecciones",
+   "hipotesis": "esta fue la primera vez que se presentó una candidata mujer en las elecciones"
+  },
+  {
+   "referencia": "tiene buenas cosas ahí",
+   "hipotesis": "tiene buenas cosas ahí"
+  },
+  {
+   "referencia": "jugaba de portero de y su primer club fue el real madrid castilla",
+   "hipotesis": "jugaba de portero de y su primer club fue el real madrid castilla"
+  },
+  {
+   "referencia": "usáis combustible o conocéis la fusión de cristales",
+   "hipotesis": "usáis combustible o conocéis la fusión de cristales"
+  },
+  {
+   "referencia": "posteriormente hortensia fue figura invitada en los sucesivos gobiernos de la concertación",
+   "hipotesis": "posteriormente hortensia fue figura invitada en los sucesivos gobiernos de la concertación"
+  },
+  {
+   "referencia": "ambos tipos están cubiertas de cuero marrón",
+   "hipotesis": "ambos tipos están cubiertas de cuero marrón"
+  },
+  {
+   "referencia": "yo sin embargo lo llevaba con paciencia",
+   "hipotesis": "yo sin embargo lo llevaba con paciencia"
+  },
+  {
+   "referencia": "es miembro de la real academia de jurisprudencia y legislación",
+   "hipotesis": "es miembro de la real academia de jurisprudencia y legislación"
+  },
+  {
+   "referencia": "la raza humana está colonizando el espacio a un ritmo fantástico",
+   "hipotesis": "la raza humana está colonizando el espacio a un ritmo fantástico"
+  },
+  {
+   "referencia": "mancha blanca grande y amarillenta",
+   "hipotesis": "mancha blanca grande y amarilyepta"
+  },
+  {
+   "referencia": "se emplea en la elaboración de algunas masas como la brisa",
+   "hipotesis": "se emplea en la elaboración de algunas masas con la brisa"
+  },
+  {
+   "referencia": "varios grupos de ciudadanos surgieron para financiar el parque y organizar iniciativas de voluntariado",
+   "hipotesis": "varios grupos de ciudadanos surgieron para financiar el parque y urganizar iniciativas de voluntariado"
+  },
+  {
+   "referencia": "sofía nació en italia y tenía tres hijas",
+   "hipotesis": "sofía nació en italia y tenía tres hijas"
+  },
+  {
+   "referencia": "plant breed",
+   "hipotesis": "plant breed"
+  },
+  {
+   "referencia": "algunas eran producciones de organizaciones nudistas conocidas pero otras de origen menos claro",
+   "hipotesis": "algunas eran producciones de organización en mudistas conocidas pero otras de origen me nos claro"
+  },
+  {
+   "referencia": "la película protagoniza a edward arnold walter huston y james craig",
+   "hipotesis": "la película protagoniza a edwards arnold waltor houston y james craig"
+  },
+  {
+   "referencia": "su capital fue la ciudad de detroit",
+   "hipotesis": "su capital fue la ciudad de detroit"
+  },
+  {
+   "referencia": "se la enclavo señor",
+   "hipotesis": "se la enclavo señor"
+  },
+  {
+   "referencia": "ruta antiguamente utilizada por los colonos de la región",
+   "hipotesis": "ruta antiguamente utilizada por los colonos de la región"
+  },
+  {
+   "referencia": "el diseño multimedia puede ser comparado directamente con diseño audiovisual",
+   "hipotesis": "el diseño multimedia puede ser comparado directamente con diseño audiovisual"
+  },
+  {
+   "referencia": "el claustro a la derecha con la casa conventual las accesorias y los servicios",
+   "hipotesis": "el claus a la derecha con la casa conventual las accesores y los servicios"
+  },
+  {
+   "referencia": "se la considera la primera pintora serbia de la historia del arte moderno",
+   "hipotesis": "se la considera la primera pintora serbia de la historia del arte moderno"
+  },
+  {
+   "referencia": "árbol de mediano desarrollo follaje denso ramificación media",
+   "hipotesis": "árbol de mediano desarrollo follaje denso ramificación media"
+  },
+  {
+   "referencia": "tiene su residencia en parís",
+   "hipotesis": "tiene su residencia en parís"
+  },
+  {
+   "referencia": "la calle pio nono en sí concentra una gran cantidad de bares populares",
+   "hipotesis": "la calle pionono en sí concentra una gran cantidad de bares populares"
+  },
+  {
+   "referencia": "la versión predeterminada de orbiter no posee sonido",
+   "hipotesis": "la versión predeterminada de orbiter no posee sonidos"
+  },
+  {
+   "referencia": "la vuelta se disputó en el estadio atanasio girardot",
+   "hipotesis": "la vuelta se disputó en el estadio atanasio girardot"
+  },
+  {
+   "referencia": "el caso de dos peones en la misma columna es el más simple",
+   "hipotesis": "el caso de dos peones en la misma columna es el más simple"
+  },
+  {
+   "referencia": "forma parte entre otros de los municipios ubicados en el valle de ricote",
+   "hipotesis": "forma parte entre otros de los municipios ubicados en el valle de ricote"
+  },
+  {
+   "referencia": "las actividades agrícolas principales son el cultivo del maíz y del frijol",
+   "hipotesis": "las actividades agrícolas principales son el cultivo del maíz y del frijol"
+  },
+  {
+   "referencia": "hill rara vez habla de su vida privada",
+   "hipotesis": "hill hill rara vez habla de su vida privada"
+  },
+  {
+   "referencia": "para evitarlo necesitan una poción que rompa el sello que la protege",
+   "hipotesis": "para evitarlo necesitan una poción que rompa el sello que la protege"
+  },
+  {
+   "referencia": "para celebrar la victoria sacrificó doce bueyes en honor a zeus",
+   "hipotesis": "para celebrar la victoria sacrificó doce bueyes en honor a zeus"
+  },
+  {
+   "referencia": "fue influenciado por el trabajo de ralph waldo emerson",
+   "hipotesis": "fue influenciado por el trabajo de ralph waldo emerson"
+  },
+  {
+   "referencia": "volvió a casarse y tuvo dos hijos con su segunda esposa",
+   "hipotesis": "volvió a casarse y tuvo dos hijos con su segunda esposa"
+  },
+  {
+   "referencia": "él y otros líderes fueron encarcelados de nuevo pero esta vez en puerto rico",
+   "hipotesis": "él y otros líderes fueron encarcelados de nuevo pero esta vez en puerto rico"
+  },
+  {
+   "referencia": "el iris es marrón y el pico es negro con patas negras",
+   "hipotesis": "el iris es marrón y el pico es negro con patas negras"
+  },
+  {
+   "referencia": "los padres de beck eran inmigrantes judíos",
+   "hipotesis": "los padres de beck eran inmigrantes judíos"
+  },
+  {
+   "referencia": "el primer gol en la historia de la franquicia fue anotado por alfonso cavazos",
+   "hipotesis": "el primer gol en la historia de la franquicia fue anotado por alfonso cavazos"
+  },
+  {
+   "referencia": "se transmitía una vez a la semana en el espacio de una hora",
+   "hipotesis": "se transmitía una vez a la semana en el espacio de una hora"
+  },
+  {
+   "referencia": "ambos gozan de una reputación de experiencia la estabilidad y fuerza",
+   "hipotesis": "ambos gozan de una reputación de experiencia la estabilidad y fuerza"
+  },
+  {
+   "referencia": "hace que no me leo un libro y menos de tapa dura",
+   "hipotesis": "hace que no me leo un libro y menos de tapa dura"
+  },
+  {
+   "referencia": "recuerda a uno de los viejos tiempos",
+   "hipotesis": "recuerda a uno de los viejos tiempos"
+  },
+  {
+   "referencia": "escribió guiones para documentales y largometrajes",
+   "hipotesis": "escribió guiones para documentales y largometrajes"
+  },
+  {
+   "referencia": "esto la sumió en la desesperación",
+   "hipotesis": "esto la asumió la desesperación"
+  },
+  {
+   "referencia": "anck su namun intenta escapar pero muere al caerse en un pozo lleno de escorpiones carnívoros",
+   "hipotesis": "ank su namun intenta escapar pero muere al caerse en un pozo lleno de escorpiones carnívoros"
+  },
+  {
+   "referencia": "posteriormente escribió un tercer artículo la lucha por la legalidad",
+   "hipotesis": "posteriormente escribió un tercer artículo la lucha por la legalidad"
+  },
+  {
+   "referencia": "cuando su expedición con el submarino hr",
+   "hipotesis": "cuando su expedición con el submarino hr"
+  },
+  {
+   "referencia": "tras esto ayudaron a x pac en su feudo con jeff jarrett y southern justice",
+   "hipotesis": "tras esto ayudaron a ix pack en su feudo con jeff jarret y souther justis"
+  },
+  {
+   "referencia": "o no se hubiera arriesgado a coger las gafas para mi hija",
+   "hipotesis": "o no se hubiera arriesgado a coger las gafas para mi hija"
+  },
+  {
+   "referencia": "el met ofrece un servicio de transmisión radiofónica en directo",
+   "hipotesis": "el met ofrece un servicio de transmisión radiofónica en directo"
+  },
+  {
+   "referencia": "le pavillon sainte julie",
+   "hipotesis": "le pavillon sainte julie"
+  },
+  {
+   "referencia": "el salvador es la cabeza de la diócesis de goulburn y canberra",
+   "hipotesis": "el salvador es la cabeza de la diócesis de goulburn y canberra"
+  },
+  {
+   "referencia": "este incidente marcaría el inicio de una rivalidad entre ambos soldados",
+   "hipotesis": "este incidente marcaría el inicio de una rivalidad entre ambos soldados"
+  },
+  {
+   "referencia": "dispone de cámara termómetro y barómetro",
+   "hipotesis": "dispone de cámara termómetro y barómetro"
+  },
+  {
+   "referencia": "son concurrentes",
+   "hipotesis": "son concurrentes"
+  },
+  {
+   "referencia": "esto particularmente favoreció la muerte heroica",
+   "hipotesis": "esto particularmente favoreció la muerte heroica"
+  },
+  {
+   "referencia": "turner no tuvo un papel importante en la misma",
+   "hipotesis": "tarner no tuvo un papel importante en la misma"
+  },
+  {
+   "referencia": "acurrucadas al borde del camino como si tiritasen bajo aquel sol ardiente",
+   "hipotesis": "acurrucadas al borde del camino como si tiritasen bajo aquel sol ardiente"
+  },
+  {
+   "referencia": "en esta playa antes había muchas conchas",
+   "hipotesis": "en esta playa antes había muchas conchas"
+  },
+  {
+   "referencia": "existe una correspondencia próxima y cercana para ornitisquios saurisquios y los respectivos subgrupos",
+   "hipotesis": "existe una correspondencia próxima y cercana para ornitisquios saurisquios y los respectivos ugrupos"
+  },
+  {
+   "referencia": "su pasión por la ciencia derivaba de su gran amor por los caballos",
+   "hipotesis": "su pasión por la ciencia derivaba de su gran amor por los caballos"
+  },
+  {
+   "referencia": "tiene formato estándar dividido en tres cuerpos actualmente se imprime en color",
+   "hipotesis": "tiene formato estándar dividido en tres cuerpos actualmente se imprime en color"
+  },
+  {
+   "referencia": "el fervor por sinatra en el país se extendió por las calles",
+   "hipotesis": "el fervor por sinatra en el país se extendió por las calles"
+  },
+  {
+   "referencia": "mowgli apoyado por los lobos lo hace huir y termina su trabajo",
+   "hipotesis": "mauleie apoyado por los lobos lo hace huir y termina su trabajo"
+  },
+  {
+   "referencia": "una cosa es predicar y otra dar trigo",
+   "hipotesis": "una cosa es predicar y otra dar trigo"
+  },
+  {
+   "referencia": "ha aparecido en the drew carey show y matrimonio con hijos",
+   "hipotesis": "ha aparecido en the drew cary show y matrimonio con hijos"
+  },
+  {
+   "referencia": "debuta así en la liga de fútbol profesional de la mano del conjunto granate",
+   "hipotesis": "debuta así en la liga de fútbol profesional de la mano del conjunto granate"
+  },
+  {
+   "referencia": "los japoneses no desprenden olor a perfumes igual que las tiendas",
+   "hipotesis": "los japoneses no desprenden olor a perfumes igual que las tiendas"
+  },
+  {
+   "referencia": "esto se puede hacer sin alterar las porciones más grandes de la construcción",
+   "hipotesis": "esto se puede hacer sin alterar las porciones más grandes de la construcción"
+  },
+  {
+   "referencia": "el artesonado central del techo de la iglesia podría ser obra de gaudí",
+   "hipotesis": "el artesonado central del techo de la iglesia podría ser obra de geudí"
+  },
+  {
+   "referencia": "sus escritos nos dan una pista sobre el origen",
+   "hipotesis": "sus escritos nos dan una pista sobre el origen"
+  },
+  {
+   "referencia": "el episodio recibió reseñas positivas en su mayoría",
+   "hipotesis": "el episodio recibió reseñas positivas en su mayoría"
+  },
+  {
+   "referencia": "la base del estribo es la más externa de la cruz de huesecillos auriculares",
+   "hipotesis": "la base del estribo es la más externa de la cruz de huesecillos auriculares"
+  },
+  {
+   "referencia": "lordi es amigo de toda la infancia entre otros",
+   "hipotesis": "lordi es amigo de toda la infancia entre otros"
+  },
+  {
+   "referencia": "se elige la canción que se quiere cantar y el escenario donde cantarla",
+   "hipotesis": "se elige la canción que se quiere cantar y el escenario donde cantarla"
+  },
+  {
+   "referencia": "durante la guerra de los treinta años el rey de suecia tomó la ciudad",
+   "hipotesis": "durante la guerra de los treinta años el rey de suecia tomó la ciudad"
+  },
+  {
+   "referencia": "el pico es rojo suavemente arqueado y comprimido",
+   "hipotesis": "el pico es rojo suavemente arqueado y comprimido"
+  },
+  {
+   "referencia": "en el ejido tres piedras se encuentra otra zona arqueológica",
+   "hipotesis": "en el ejido tres piedras se encuentra otra zona arqueológica"
+  },
+  {
+   "referencia": "fue ocupado por el batallón costero shapsug de la hueste de cosacos del kubán",
+   "hipotesis": "fue ocupado por el batallón costero chapsur de la oeste de cosaco del cuano"
+  },
+  {
+   "referencia": "fernández del riego perteneció a la generación de intelectuales surgidos alrededor del grupo nós",
+   "hipotesis": "fernández del riego perteneció a la generación de intelectuales surgidos alrededor del grupo nos"
+  },
+  {
+   "referencia": "fue declarado traidor tras lo que huyó a inglaterra",
+   "hipotesis": "fue declarado traidor tras lo que huyó a inglaterra"
+  },
+  {
+   "referencia": "dos clanes se disputaban el poder",
+   "hipotesis": "dos clanes se disputaban el poder"
+  },
+  {
+   "referencia": "está decorado con yeso pintado al temple",
+   "hipotesis": "está decorado con yeso pintado al temple"
+  },
+  {
+   "referencia": "así muy pocas piezas originales pudieron ser salvadas",
+   "hipotesis": "así muy pocas piezas originales pudieron ser salvadas"
+  },
+  {
+   "referencia": "su concepto de artificial incluía lo artístico",
+   "hipotesis": "su concepto de artificial incluía lo artístico"
+  },
+  {
+   "referencia": "es utilizado para la práctica del fútbol",
+   "hipotesis": "es utilizado para la práctica del fútbol"
+  },
+  {
+   "referencia": "es licenciada en periodismo por la universidad complutense",
+   "hipotesis": "es licenciada en periodismo por la universidad complutense"
+  },
+  {
+   "referencia": "a lo pasado no hay consejo ninguno",
+   "hipotesis": "a lo pasado no hay consejo ninguno"
+  },
+  {
+   "referencia": "sus primeros experimentos científicos se centraron en el comportamiento del fósforo en el suelo",
+   "hipotesis": "sus primeros experimentos científicos se centraron en el comportamiento del fósforo en el suelo"
+  },
+  {
+   "referencia": "aun así la reserva está bajo presión de leñadores y cazadores para alimentarse",
+   "hipotesis": "aun así la reserva está bajo presión de leñadores y cazadores para alimentarse"
+  },
+  {
+   "referencia": "los factores secundarios se agregan como tallos y así sucesivamente",
+   "hipotesis": "los factores secundarios se agregan como tallos y así sucesivamente"
+  },
+  {
+   "referencia": "manuel de eguía fue rehabilitado tras la celebración de un consejo de guerra",
+   "hipotesis": "manuel de guía fue rehabilitado tras la celebración de un consejo de guerra"
+  },
+  {
+   "referencia": "su economía se basa en el vino queso aceite cereal y huerta",
+   "hipotesis": "su economía se basa en el vino queso aceite cereal y huerta"
+  },
+  {
+   "referencia": "las paredes poseen tres alturas",
+   "hipotesis": "las paredes poseen tres alturas"
+  },
+  {
+   "referencia": "se puede observar el mar por ambos lados del camino",
+   "hipotesis": "se puede observar el mar por ambos lados del camino"
+  },
+  {
+   "referencia": "la gira fue la primera gira encabezada por rihanna",
+   "hipotesis": "la gira fue la primera gira encabezada por rihenna"
+  },
+  {
+   "referencia": "sin embargo no pudo ascender perdiendo en semifinales del torneo de ascenso",
+   "hipotesis": "sin embargo no pudo ascender perdiendo en semifinales del torneo de ascenso"
+  },
+  {
+   "referencia": "cursó la secundaria y la preparatoria en el instituto tecnológico de sonora",
+   "hipotesis": "cursó la secundaria y la preparatoria en el instituto tecnológico de sonora"
+  },
+  {
+   "referencia": "mientras que de manera explícita defiende el movimiento hip hop y sus elementos esenciales",
+   "hipotesis": "mientras que de manera explícita defiende el movimiento hip hop y sus elementos esenciales"
+  },
+  {
+   "referencia": "por otra parte gi inhibe a la adenilato ciclasa",
+   "hipotesis": "por otra parte ji inhibe a la adenilato ciclasa"
+  },
+  {
+   "referencia": "ella está trabajando en un bachelor of business",
+   "hipotesis": "ella está trabajando en un bachellore of business"
+  },
+  {
+   "referencia": "la bombas tienen un cable trampa",
+   "hipotesis": "la bombas tienen un cable trampa"
+  },
+  {
+   "referencia": "ofrece cursos de grado posgrado de doctorado e investigación",
+   "hipotesis": "ofrece cursos de grado posgrado de doctorado e investigación"
+  },
+  {
+   "referencia": "al acabar la temporada fue repescado por el club verdiblanco para jugar en primera",
+   "hipotesis": "al acabar la temporada fue repescado por el club verdiblanco para jugar en primera"
+  },
+  {
+   "referencia": "situado en la fachada principal está construido en sillería",
+   "hipotesis": "situado en la fachada principal está construido en sillería"
+  },
+  {
+   "referencia": "asimismo volvió a caer en primera ronda en buenos aires y auckland",
+   "hipotesis": "asimismo volvió a caer en primera ronda en buenos aires y aackland"
+  },
+  {
+   "referencia": "ha aparecido en varias portadas de revista tales como maxim y h para hombres",
+   "hipotesis": "ha aparecido en varias portadas de revista tales como maxim y h para hombres"
+  },
+  {
+   "referencia": "tiene una población indígena mayo muy importante cuenta con todos los servicios básicos",
+   "hipotesis": "tiene una población indígena mayo muy importante cuenta con todos los servicios básicos"
+  },
+  {
+   "referencia": "está catalogada como en peligro de extinción",
+   "hipotesis": "está catalogada como en peligro de extinción"
+  },
+  {
+   "referencia": "realizó sus estudios primarios y secundarios en el colegio santa ana de angol",
+   "hipotesis": "realizó sus estudios primarios y secundarios en el colegio santa ana de angol"
+  },
+  {
+   "referencia": "se encuentra ubicado en la comuna de providencia en santiago de chile",
+   "hipotesis": "se encuentra ubicado en la comunia de providencias en santiago de chile"
+  },
+  {
+   "referencia": "se graduó como de doctor en derecho en la universidad de la república",
+   "hipotesis": "se graduó como de doctor en derecho en la universidad de la república"
+  },
+  {
+   "referencia": "su hábitat natural son los bosques secos y bosques húmedos",
+   "hipotesis": "su hábitat natural son los bosques secos y bosques húmedos"
+  },
+  {
+   "referencia": "cuando vio a vulcano se desmayó y tuvieron que llevarla a casa",
+   "hipotesis": "cuando vio a vulcano se desmayó y tuvieron que llevarla a casa"
+  },
+  {
+   "referencia": "en estos lugares no se sirven bebidas alcohólicas",
+   "hipotesis": "en estos lugares no se sirven bebidas alcohólicas"
+  },
+  {
+   "referencia": "es originario de ecuador hasta el norte de argentina",
+   "hipotesis": "es originario de ecuador hasta el norte de argentina"
+  }
+ ]
+}

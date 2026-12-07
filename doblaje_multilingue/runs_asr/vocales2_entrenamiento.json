@@ -1,0 +1,53 @@
+{
+  "modelo": "C:\\Users\\monte\\doblaje-multilingue-main\\actualizacion\\modelo\\vocales.npz",
+  "grabaciones": 220,
+  "validacion_hablante_nuevo": {
+    "hablantes": 22,
+    "precision": 0.9636,
+    "grabaciones": 220,
+    "por_vocal": {
+      "a": 0.9773,
+      "e": 1.0,
+      "i": 0.9545,
+      "o": 0.9318,
+      "u": 0.9545
+    },
+    "confusion": {
+      "a": {
+        "a": 43,
+        "e": 0,
+        "i": 0,
+        "o": 1,
+        "u": 0
+      },
+      "e": {
+        "a": 0,
+        "e": 44,
+        "i": 0,
+        "o": 0,
+        "u": 0
+      },
+      "i": {
+        "a": 0,
+        "e": 0,
+        "i": 42,
+        "o": 0,
+        "u": 2
+      },
+      "o": {
+        "a": 2,
+        "e": 0,
+        "i": 0,
+        "o": 41,
+        "u": 1
+      },
+      "u": {
+        "a": 0,
+        "e": 0,
+        "i": 0,
+        "o": 2,
+        "u": 42
+      }
+    }
+  }
+}

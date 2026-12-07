@@ -1,0 +1,4011 @@
+{
+ "metrics": {
+  "clips": 1000,
+  "wer": 0.139,
+  "cer": 0.08908569940088565,
+  "exactas": 897,
+  "minutos": 0.68
+ },
+ "predictions": [
+  {
+   "referencia": "seis",
+   "hipotesis": "seis"
+  },
+  {
+   "referencia": "tres",
+   "hipotesis": "tres"
+  },
+  {
+   "referencia": "seis",
+   "hipotesis": "seis"
+  },
+  {
+   "referencia": "tres",
+   "hipotesis": "tres"
+  },
+  {
+   "referencia": "cinco",
+   "hipotesis": "cinco"
+  },
+  {
+   "referencia": "sí",
+   "hipotesis": "ci"
+  },
+  {
+   "referencia": "cinco",
+   "hipotesis": "cinco"
+  },
+  {
+   "referencia": "nueve",
+   "hipotesis": "mue ver"
+  },
+  {
+   "referencia": "no",
+   "hipotesis": "no"
+  },
+  {
+   "referencia": "siete",
+   "hipotesis": "siete"
+  },
+  {
+   "referencia": "cuatro",
+   "hipotesis": "cuatro"
+  },
+  {
+   "referencia": "cinco",
+   "hipotesis": "cinco"
+  },
+  {
+   "referencia": "seis",
+   "hipotesis": "seis"
+  },
+  {
+   "referencia": "seis",
+   "hipotesis": "seisse"
+  },
+  {
+   "referencia": "cinco",
+   "hipotesis": "cinco"
+  },
+  {
+   "referencia": "nueve",
+   "hipotesis": "nueve"
+  },
+  {
+   "referencia": "no",
+   "hipotesis": "no"
+  },
+  {
+   "referencia": "no",
+   "hipotesis": "no"
+  },
+  {
+   "referencia": "cuatro",
+   "hipotesis": "cuatro"
+  },
+  {
+   "referencia": "siete",
+   "hipotesis": "siete"
+  },
+  {
+   "referencia": "cuatro",
+   "hipotesis": "cuatro"
+  },
+  {
+   "referencia": "siete",
+   "hipotesis": "siete"
+  },
+  {
+   "referencia": "tres",
+   "hipotesis": "tres"
+  },
+  {
+   "referencia": "cero",
+   "hipotesis": "sero"
+  },
+  {
+   "referencia": "dos",
+   "hipotesis": "dos"
+  },
+  {
+   "referencia": "dos",
+   "hipotesis": "dulse epodo oolot"
+  },
+  {
+   "referencia": "sí",
+   "hipotesis": "sí"
+  },
+  {
+   "referencia": "cinco",
+   "hipotesis": "cinco"
+  },
+  {
+   "referencia": "dos",
+   "hipotesis": "dos"
+  },
+  {
+   "referencia": "cinco",
+   "hipotesis": "cinco"
+  },
+  {
+   "referencia": "dos",
+   "hipotesis": "dos"
+  },
+  {
+   "referencia": "nueve",
+   "hipotesis": "nueve"
+  },
+  {
+   "referencia": "nueve",
+   "hipotesis": "nueve"
+  },
+  {
+   "referencia": "sí",
+   "hipotesis": "sí"
+  },
+  {
+   "referencia": "tres",
+   "hipotesis": "tres"
+  },
+  {
+   "referencia": "nueve",
+   "hipotesis": "nueve"
+  },
+  {
+   "referencia": "cinco",
+   "hipotesis": "cinco"
+  },
+  {
+   "referencia": "dos",
+   "hipotesis": "dos"
+  },
+  {
+   "referencia": "uno",
+   "hipotesis": "unauna"
+  },
+  {
+   "referencia": "nueve",
+   "hipotesis": "nueve"
+  },
+  {
+   "referencia": "cuatro",
+   "hipotesis": "cuatro"
+  },
+  {
+   "referencia": "cuatro",
+   "hipotesis": "cuatro"
+  },
+  {
+   "referencia": "siete",
+   "hipotesis": "siete"
+  },
+  {
+   "referencia": "cero",
+   "hipotesis": "cero"
+  },
+  {
+   "referencia": "sí",
+   "hipotesis": "sí"
+  },
+  {
+   "referencia": "dos",
+   "hipotesis": "dos"
+  },
+  {
+   "referencia": "cinco",
+   "hipotesis": "cinco"
+  },
+  {
+   "referencia": "sí",
+   "hipotesis": "sí"
+  },
+  {
+   "referencia": "tres",
+   "hipotesis": "tres"
+  },
+  {
+   "referencia": "cinco",
+   "hipotesis": "cinco"
+  },
+  {
+   "referencia": "cuatro",
+   "hipotesis": "cuatro"
+  },
+  {
+   "referencia": "seis",
+   "hipotesis": "seis"
+  },
+  {
+   "referencia": "cinco",
+   "hipotesis": "cinco"
+  },
+  {
+   "referencia": "no",
+   "hipotesis": "no"
+  },
+  {
+   "referencia": "ocho",
+   "hipotesis": "ocho"
+  },
+  {
+   "referencia": "dos",
+   "hipotesis": "dos"
+  },
+  {
+   "referencia": "nueve",
+   "hipotesis": "nueve"
+  },
+  {
+   "referencia": "cero",
+   "hipotesis": "cero"
+  },
+  {
+   "referencia": "cero",
+   "hipotesis": "cedo"
+  },
+  {
+   "referencia": "cero",
+   "hipotesis": "cero"
+  },
+  {
+   "referencia": "no",
+   "hipotesis": "no"
+  },
+  {
+   "referencia": "tres",
+   "hipotesis": "tres"
+  },
+  {
+   "referencia": "cero",
+   "hipotesis": "cero"
+  },
+  {
+   "referencia": "seis",
+   "hipotesis": "seis"
+  },
+  {
+   "referencia": "uno",
+   "hipotesis": "uno"
+  },
+  {
+   "referencia": "tres",
+   "hipotesis": "tres"
+  },
+  {
+   "referencia": "seis",
+   "hipotesis": "seis"
+  },
+  {
+   "referencia": "no",
+   "hipotesis": "no"
+  },
+  {
+   "referencia": "siete",
+   "hipotesis": "siete"
+  },
+  {
+   "referencia": "cero",
+   "hipotesis": "cero"
+  },
+  {
+   "referencia": "ocho",
+   "hipotesis": "ocho"
+  },
+  {
+   "referencia": "tres",
+   "hipotesis": "tres"
+  },
+  {
+   "referencia": "sí",
+   "hipotesis": "sí"
+  },
+  {
+   "referencia": "cinco",
+   "hipotesis": "cinco"
+  },
+  {
+   "referencia": "cinco",
+   "hipotesis": "cinco"
+  },
+  {
+   "referencia": "cero",
+   "hipotesis": "sero"
+  },
+  {
+   "referencia": "uno",
+   "hipotesis": "uno"
+  },
+  {
+   "referencia": "sí",
+   "hipotesis": "sí"
+  },
+  {
+   "referencia": "nueve",
+   "hipotesis": "no e v"
+  },
+  {
+   "referencia": "dos",
+   "hipotesis": "dos"
+  },
+  {
+   "referencia": "siete",
+   "hipotesis": "siete"
+  },
+  {
+   "referencia": "siete",
+   "hipotesis": "siete"
+  },
+  {
+   "referencia": "ocho",
+   "hipotesis": "ocho"
+  },
+  {
+   "referencia": "seis",
+   "hipotesis": "seis"
+  },
+  {
+   "referencia": "cuatro",
+   "hipotesis": "cuatro"
+  },
+  {
+   "referencia": "sí",
+   "hipotesis": "sí"
+  },
+  {
+   "referencia": "no",
+   "hipotesis": "no"
+  },
+  {
+   "referencia": "cuatro",
+   "hipotesis": "cuatro"
+  },
+  {
+   "referencia": "uno",
+   "hipotesis": "una"
+  },
+  {
+   "referencia": "nueve",
+   "hipotesis": "nueve"
+  },
+  {
+   "referencia": "dos",
+   "hipotesis": "dos"
+  },
+  {
+   "referencia": "sí",
+   "hipotesis": "sí"
+  },
+  {
+   "referencia": "cero",
+   "hipotesis": "sero"
+  },
+  {
+   "referencia": "nueve",
+   "hipotesis": "nueve"
+  },
+  {
+   "referencia": "cero",
+   "hipotesis": "cero"
+  },
+  {
+   "referencia": "cero",
+   "hipotesis": "sero"
+  },
+  {
+   "referencia": "seis",
+   "hipotesis": "seis"
+  },
+  {
+   "referencia": "tres",
+   "hipotesis": "tres"
+  },
+  {
+   "referencia": "cuatro",
+   "hipotesis": "cuatro"
+  },
+  {
+   "referencia": "tres",
+   "hipotesis": "tres"
+  },
+  {
+   "referencia": "seis",
+   "hipotesis": "seis"
+  },
+  {
+   "referencia": "nueve",
+   "hipotesis": "nueve"
+  },
+  {
+   "referencia": "tres",
+   "hipotesis": "tres"
+  },
+  {
+   "referencia": "cero",
+   "hipotesis": "ceero"
+  },
+  {
+   "referencia": "no",
+   "hipotesis": "no"
+  },
+  {
+   "referencia": "dos",
+   "hipotesis": "dos"
+  },
+  {
+   "referencia": "seis",
+   "hipotesis": "seis"
+  },
+  {
+   "referencia": "sí",
+   "hipotesis": "sí"
+  },
+  {
+   "referencia": "siete",
+   "hipotesis": "siete"
+  },
+  {
+   "referencia": "uno",
+   "hipotesis": "uno"
+  },
+  {
+   "referencia": "cinco",
+   "hipotesis": "cinco"
+  },
+  {
+   "referencia": "no",
+   "hipotesis": "no"
+  },
+  {
+   "referencia": "no",
+   "hipotesis": "no"
+  },
+  {
+   "referencia": "seis",
+   "hipotesis": "seis"
+  },
+  {
+   "referencia": "sí",
+   "hipotesis": "sí"
+  },
+  {
+   "referencia": "cuatro",
+   "hipotesis": "cuatro"
+  },
+  {
+   "referencia": "siete",
+   "hipotesis": "siete"
+  },
+  {
+   "referencia": "dos",
+   "hipotesis": "dos"
+  },
+  {
+   "referencia": "cero",
+   "hipotesis": "cero"
+  },
+  {
+   "referencia": "cero",
+   "hipotesis": "cero"
+  },
+  {
+   "referencia": "seis",
+   "hipotesis": "seis"
+  },
+  {
+   "referencia": "uno",
+   "hipotesis": "uno"
+  },
+  {
+   "referencia": "cinco",
+   "hipotesis": "cinco"
+  },
+  {
+   "referencia": "cero",
+   "hipotesis": "serbo"
+  },
+  {
+   "referencia": "nueve",
+   "hipotesis": "nueve"
+  },
+  {
+   "referencia": "seis",
+   "hipotesis": "seis"
+  },
+  {
+   "referencia": "no",
+   "hipotesis": "no"
+  },
+  {
+   "referencia": "dos",
+   "hipotesis": "dos"
+  },
+  {
+   "referencia": "cinco",
+   "hipotesis": "cinco"
+  },
+  {
+   "referencia": "cero",
+   "hipotesis": "cero"
+  },
+  {
+   "referencia": "cuatro",
+   "hipotesis": "cuatro"
+  },
+  {
+   "referencia": "cuatro",
+   "hipotesis": "cuatro"
+  },
+  {
+   "referencia": "cinco",
+   "hipotesis": "cinco"
+  },
+  {
+   "referencia": "sí",
+   "hipotesis": "sí"
+  },
+  {
+   "referencia": "cero",
+   "hipotesis": "cero"
+  },
+  {
+   "referencia": "sí",
+   "hipotesis": "sí"
+  },
+  {
+   "referencia": "sí",
+   "hipotesis": "sí"
+  },
+  {
+   "referencia": "siete",
+   "hipotesis": "siete"
+  },
+  {
+   "referencia": "cero",
+   "hipotesis": "cero"
+  },
+  {
+   "referencia": "no",
+   "hipotesis": "no"
+  },
+  {
+   "referencia": "uno",
+   "hipotesis": "uno"
+  },
+  {
+   "referencia": "siete",
+   "hipotesis": "siete"
+  },
+  {
+   "referencia": "siete",
+   "hipotesis": "siete"
+  },
+  {
+   "referencia": "sí",
+   "hipotesis": "sí"
+  },
+  {
+   "referencia": "no",
+   "hipotesis": "no"
+  },
+  {
+   "referencia": "dos",
+   "hipotesis": "dos"
+  },
+  {
+   "referencia": "dos",
+   "hipotesis": "dos"
+  },
+  {
+   "referencia": "siete",
+   "hipotesis": "siete"
+  },
+  {
+   "referencia": "uno",
+   "hipotesis": "uno"
+  },
+  {
+   "referencia": "tres",
+   "hipotesis": "stres"
+  },
+  {
+   "referencia": "siete",
+   "hipotesis": "siete"
+  },
+  {
+   "referencia": "cinco",
+   "hipotesis": "cinco"
+  },
+  {
+   "referencia": "seis",
+   "hipotesis": "almamedia seis"
+  },
+  {
+   "referencia": "cinco",
+   "hipotesis": "cinco"
+  },
+  {
+   "referencia": "siete",
+   "hipotesis": "siete"
+  },
+  {
+   "referencia": "no",
+   "hipotesis": "no"
+  },
+  {
+   "referencia": "uno",
+   "hipotesis": "uno"
+  },
+  {
+   "referencia": "dos",
+   "hipotesis": "toss"
+  },
+  {
+   "referencia": "uno",
+   "hipotesis": "uno"
+  },
+  {
+   "referencia": "tres",
+   "hipotesis": "tres"
+  },
+  {
+   "referencia": "seis",
+   "hipotesis": "seis"
+  },
+  {
+   "referencia": "nueve",
+   "hipotesis": "no av"
+  },
+  {
+   "referencia": "tres",
+   "hipotesis": "tres tres"
+  },
+  {
+   "referencia": "tres",
+   "hipotesis": "tres"
+  },
+  {
+   "referencia": "sí",
+   "hipotesis": "así"
+  },
+  {
+   "referencia": "ocho",
+   "hipotesis": "ocho"
+  },
+  {
+   "referencia": "tres",
+   "hipotesis": "tres"
+  },
+  {
+   "referencia": "cuatro",
+   "hipotesis": "cuatro"
+  },
+  {
+   "referencia": "tres",
+   "hipotesis": "tres"
+  },
+  {
+   "referencia": "uno",
+   "hipotesis": "uno"
+  },
+  {
+   "referencia": "cero",
+   "hipotesis": "cero"
+  },
+  {
+   "referencia": "no",
+   "hipotesis": "no"
+  },
+  {
+   "referencia": "seis",
+   "hipotesis": "seis"
+  },
+  {
+   "referencia": "cuatro",
+   "hipotesis": "cuatro"
+  },
+  {
+   "referencia": "seis",
+   "hipotesis": "seis"
+  },
+  {
+   "referencia": "cuatro",
+   "hipotesis": "cuatro"
+  },
+  {
+   "referencia": "tres",
+   "hipotesis": "tres"
+  },
+  {
+   "referencia": "sí",
+   "hipotesis": "sí"
+  },
+  {
+   "referencia": "cuatro",
+   "hipotesis": "cuatro"
+  },
+  {
+   "referencia": "uno",
+   "hipotesis": "uno"
+  },
+  {
+   "referencia": "sí",
+   "hipotesis": "sí"
+  },
+  {
+   "referencia": "siete",
+   "hipotesis": "siete"
+  },
+  {
+   "referencia": "siete",
+   "hipotesis": "siete"
+  },
+  {
+   "referencia": "no",
+   "hipotesis": "no"
+  },
+  {
+   "referencia": "siete",
+   "hipotesis": "siete"
+  },
+  {
+   "referencia": "cero",
+   "hipotesis": "cero"
+  },
+  {
+   "referencia": "nueve",
+   "hipotesis": "nueve"
+  },
+  {
+   "referencia": "sí",
+   "hipotesis": "sí"
+  },
+  {
+   "referencia": "dos",
+   "hipotesis": "dos"
+  },
+  {
+   "referencia": "tres",
+   "hipotesis": "tres"
+  },
+  {
+   "referencia": "nueve",
+   "hipotesis": "nueve nuve"
+  },
+  {
+   "referencia": "cuatro",
+   "hipotesis": "cuatro"
+  },
+  {
+   "referencia": "ocho",
+   "hipotesis": "ocho"
+  },
+  {
+   "referencia": "tres",
+   "hipotesis": "tres"
+  },
+  {
+   "referencia": "cuatro",
+   "hipotesis": "cuatro"
+  },
+  {
+   "referencia": "nueve",
+   "hipotesis": "nueve nueve"
+  },
+  {
+   "referencia": "siete",
+   "hipotesis": "siete"
+  },
+  {
+   "referencia": "ocho",
+   "hipotesis": "ocho"
+  },
+  {
+   "referencia": "nueve",
+   "hipotesis": "no ave"
+  },
+  {
+   "referencia": "cero",
+   "hipotesis": "cero"
+  },
+  {
+   "referencia": "no",
+   "hipotesis": "no"
+  },
+  {
+   "referencia": "seis",
+   "hipotesis": "seis"
+  },
+  {
+   "referencia": "sí",
+   "hipotesis": "sí"
+  },
+  {
+   "referencia": "ocho",
+   "hipotesis": "ocho"
+  },
+  {
+   "referencia": "cinco",
+   "hipotesis": "cinco"
+  },
+  {
+   "referencia": "siete",
+   "hipotesis": "siete"
+  },
+  {
+   "referencia": "cuatro",
+   "hipotesis": "cuatro"
+  },
+  {
+   "referencia": "dos",
+   "hipotesis": "dos"
+  },
+  {
+   "referencia": "cero",
+   "hipotesis": "cero"
+  },
+  {
+   "referencia": "nueve",
+   "hipotesis": "nueve"
+  },
+  {
+   "referencia": "uno",
+   "hipotesis": "uno"
+  },
+  {
+   "referencia": "cero",
+   "hipotesis": "cero"
+  },
+  {
+   "referencia": "no",
+   "hipotesis": "no"
+  },
+  {
+   "referencia": "uno",
+   "hipotesis": "uno"
+  },
+  {
+   "referencia": "ocho",
+   "hipotesis": "ocho"
+  },
+  {
+   "referencia": "tres",
+   "hipotesis": "tres"
+  },
+  {
+   "referencia": "cero",
+   "hipotesis": "sehero"
+  },
+  {
+   "referencia": "nueve",
+   "hipotesis": "nueve"
+  },
+  {
+   "referencia": "ocho",
+   "hipotesis": "ocho"
+  },
+  {
+   "referencia": "seis",
+   "hipotesis": "seis"
+  },
+  {
+   "referencia": "cuatro",
+   "hipotesis": "cuatro"
+  },
+  {
+   "referencia": "dos",
+   "hipotesis": "dos"
+  },
+  {
+   "referencia": "dos",
+   "hipotesis": "dos"
+  },
+  {
+   "referencia": "nueve",
+   "hipotesis": "nueve"
+  },
+  {
+   "referencia": "no",
+   "hipotesis": "la"
+  },
+  {
+   "referencia": "uno",
+   "hipotesis": "uno"
+  },
+  {
+   "referencia": "ocho",
+   "hipotesis": "ocho"
+  },
+  {
+   "referencia": "dos",
+   "hipotesis": "das"
+  },
+  {
+   "referencia": "siete",
+   "hipotesis": "siete"
+  },
+  {
+   "referencia": "sí",
+   "hipotesis": "sí"
+  },
+  {
+   "referencia": "no",
+   "hipotesis": "no"
+  },
+  {
+   "referencia": "nueve",
+   "hipotesis": "nueve"
+  },
+  {
+   "referencia": "dos",
+   "hipotesis": "dos"
+  },
+  {
+   "referencia": "cinco",
+   "hipotesis": "cinco"
+  },
+  {
+   "referencia": "cuatro",
+   "hipotesis": "cuatro"
+  },
+  {
+   "referencia": "ocho",
+   "hipotesis": "ocho"
+  },
+  {
+   "referencia": "nueve",
+   "hipotesis": "nueve"
+  },
+  {
+   "referencia": "dos",
+   "hipotesis": "dos"
+  },
+  {
+   "referencia": "tres",
+   "hipotesis": "tres"
+  },
+  {
+   "referencia": "siete",
+   "hipotesis": "sietsiete"
+  },
+  {
+   "referencia": "no",
+   "hipotesis": "no"
+  },
+  {
+   "referencia": "seis",
+   "hipotesis": "seis"
+  },
+  {
+   "referencia": "seis",
+   "hipotesis": "seis"
+  },
+  {
+   "referencia": "sí",
+   "hipotesis": "tenería a demas de en vehícul iinques estaba partemoso"
+  },
+  {
+   "referencia": "cuatro",
+   "hipotesis": "cuatro"
+  },
+  {
+   "referencia": "dos",
+   "hipotesis": "dos"
+  },
+  {
+   "referencia": "tres",
+   "hipotesis": "tres"
+  },
+  {
+   "referencia": "no",
+   "hipotesis": "no"
+  },
+  {
+   "referencia": "nueve",
+   "hipotesis": "nueve"
+  },
+  {
+   "referencia": "seis",
+   "hipotesis": "seis"
+  },
+  {
+   "referencia": "ocho",
+   "hipotesis": "ocho"
+  },
+  {
+   "referencia": "no",
+   "hipotesis": "no"
+  },
+  {
+   "referencia": "ocho",
+   "hipotesis": "ocho"
+  },
+  {
+   "referencia": "seis",
+   "hipotesis": "jace"
+  },
+  {
+   "referencia": "tres",
+   "hipotesis": "tres"
+  },
+  {
+   "referencia": "cinco",
+   "hipotesis": "cinco"
+  },
+  {
+   "referencia": "cuatro",
+   "hipotesis": "cuatro"
+  },
+  {
+   "referencia": "dos",
+   "hipotesis": "dos"
+  },
+  {
+   "referencia": "siete",
+   "hipotesis": "siete"
+  },
+  {
+   "referencia": "no",
+   "hipotesis": "no"
+  },
+  {
+   "referencia": "siete",
+   "hipotesis": "siete"
+  },
+  {
+   "referencia": "cinco",
+   "hipotesis": "cinco"
+  },
+  {
+   "referencia": "nueve",
+   "hipotesis": "nueve"
+  },
+  {
+   "referencia": "uno",
+   "hipotesis": "uno"
+  },
+  {
+   "referencia": "dos",
+   "hipotesis": "dos"
+  },
+  {
+   "referencia": "nueve",
+   "hipotesis": "no ev"
+  },
+  {
+   "referencia": "ocho",
+   "hipotesis": "ocho"
+  },
+  {
+   "referencia": "tres",
+   "hipotesis": "tres"
+  },
+  {
+   "referencia": "no",
+   "hipotesis": "no"
+  },
+  {
+   "referencia": "cuatro",
+   "hipotesis": "cuatro"
+  },
+  {
+   "referencia": "dos",
+   "hipotesis": "dos"
+  },
+  {
+   "referencia": "no",
+   "hipotesis": "no"
+  },
+  {
+   "referencia": "dos",
+   "hipotesis": "dos"
+  },
+  {
+   "referencia": "nueve",
+   "hipotesis": "nueve"
+  },
+  {
+   "referencia": "no",
+   "hipotesis": "no"
+  },
+  {
+   "referencia": "ocho",
+   "hipotesis": "ocho"
+  },
+  {
+   "referencia": "no",
+   "hipotesis": "no"
+  },
+  {
+   "referencia": "cero",
+   "hipotesis": "cero"
+  },
+  {
+   "referencia": "dos",
+   "hipotesis": "dos"
+  },
+  {
+   "referencia": "tres",
+   "hipotesis": "tres"
+  },
+  {
+   "referencia": "sí",
+   "hipotesis": "sí"
+  },
+  {
+   "referencia": "cuatro",
+   "hipotesis": "cuatro"
+  },
+  {
+   "referencia": "cero",
+   "hipotesis": "serubivetro ótic"
+  },
+  {
+   "referencia": "cinco",
+   "hipotesis": "cinco"
+  },
+  {
+   "referencia": "seis",
+   "hipotesis": "seis"
+  },
+  {
+   "referencia": "ocho",
+   "hipotesis": "ocho"
+  },
+  {
+   "referencia": "ocho",
+   "hipotesis": "ocho"
+  },
+  {
+   "referencia": "cinco",
+   "hipotesis": "cinco"
+  },
+  {
+   "referencia": "siete",
+   "hipotesis": "siete"
+  },
+  {
+   "referencia": "seis",
+   "hipotesis": "seis"
+  },
+  {
+   "referencia": "ocho",
+   "hipotesis": "ocho"
+  },
+  {
+   "referencia": "dos",
+   "hipotesis": "dos"
+  },
+  {
+   "referencia": "nueve",
+   "hipotesis": "nueve"
+  },
+  {
+   "referencia": "dos",
+   "hipotesis": "dos"
+  },
+  {
+   "referencia": "cuatro",
+   "hipotesis": "cuatro"
+  },
+  {
+   "referencia": "sí",
+   "hipotesis": "sí"
+  },
+  {
+   "referencia": "ocho",
+   "hipotesis": "ocho"
+  },
+  {
+   "referencia": "cuatro",
+   "hipotesis": "cuatro"
+  },
+  {
+   "referencia": "dos",
+   "hipotesis": "dos"
+  },
+  {
+   "referencia": "no",
+   "hipotesis": "no"
+  },
+  {
+   "referencia": "tres",
+   "hipotesis": "tres"
+  },
+  {
+   "referencia": "uno",
+   "hipotesis": "uno"
+  },
+  {
+   "referencia": "dos",
+   "hipotesis": "dos"
+  },
+  {
+   "referencia": "sí",
+   "hipotesis": "sí"
+  },
+  {
+   "referencia": "cinco",
+   "hipotesis": "cinco"
+  },
+  {
+   "referencia": "cinco",
+   "hipotesis": "cinco"
+  },
+  {
+   "referencia": "seis",
+   "hipotesis": "seis"
+  },
+  {
+   "referencia": "uno",
+   "hipotesis": "uno"
+  },
+  {
+   "referencia": "cuatro",
+   "hipotesis": "cuatro"
+  },
+  {
+   "referencia": "cinco",
+   "hipotesis": "cinco"
+  },
+  {
+   "referencia": "cinco",
+   "hipotesis": "shinko"
+  },
+  {
+   "referencia": "tres",
+   "hipotesis": "tres"
+  },
+  {
+   "referencia": "nueve",
+   "hipotesis": "nueve"
+  },
+  {
+   "referencia": "cinco",
+   "hipotesis": "cinco"
+  },
+  {
+   "referencia": "sí",
+   "hipotesis": "sí"
+  },
+  {
+   "referencia": "tres",
+   "hipotesis": "tresuu"
+  },
+  {
+   "referencia": "siete",
+   "hipotesis": "siete"
+  },
+  {
+   "referencia": "sí",
+   "hipotesis": "free"
+  },
+  {
+   "referencia": "siete",
+   "hipotesis": "siete"
+  },
+  {
+   "referencia": "seis",
+   "hipotesis": "seis"
+  },
+  {
+   "referencia": "cuatro",
+   "hipotesis": "cuatro"
+  },
+  {
+   "referencia": "no",
+   "hipotesis": "no"
+  },
+  {
+   "referencia": "tres",
+   "hipotesis": "tres"
+  },
+  {
+   "referencia": "uno",
+   "hipotesis": "uno"
+  },
+  {
+   "referencia": "tres",
+   "hipotesis": "tres"
+  },
+  {
+   "referencia": "sí",
+   "hipotesis": "se u"
+  },
+  {
+   "referencia": "sí",
+   "hipotesis": "sí"
+  },
+  {
+   "referencia": "tres",
+   "hipotesis": "tres"
+  },
+  {
+   "referencia": "sí",
+   "hipotesis": "sí"
+  },
+  {
+   "referencia": "no",
+   "hipotesis": "no"
+  },
+  {
+   "referencia": "ocho",
+   "hipotesis": "ocho"
+  },
+  {
+   "referencia": "seis",
+   "hipotesis": "seis"
+  },
+  {
+   "referencia": "ocho",
+   "hipotesis": "ocho"
+  },
+  {
+   "referencia": "cinco",
+   "hipotesis": "cinco"
+  },
+  {
+   "referencia": "dos",
+   "hipotesis": "dos"
+  },
+  {
+   "referencia": "sí",
+   "hipotesis": "sí"
+  },
+  {
+   "referencia": "uno",
+   "hipotesis": "uno"
+  },
+  {
+   "referencia": "cuatro",
+   "hipotesis": "cuatro"
+  },
+  {
+   "referencia": "cero",
+   "hipotesis": "celo"
+  },
+  {
+   "referencia": "dos",
+   "hipotesis": "dos"
+  },
+  {
+   "referencia": "cero",
+   "hipotesis": "cero"
+  },
+  {
+   "referencia": "cinco",
+   "hipotesis": "cinco"
+  },
+  {
+   "referencia": "no",
+   "hipotesis": "no"
+  },
+  {
+   "referencia": "siete",
+   "hipotesis": "siete"
+  },
+  {
+   "referencia": "tres",
+   "hipotesis": "tres"
+  },
+  {
+   "referencia": "cinco",
+   "hipotesis": "cinco"
+  },
+  {
+   "referencia": "no",
+   "hipotesis": "no"
+  },
+  {
+   "referencia": "cinco",
+   "hipotesis": "cinco"
+  },
+  {
+   "referencia": "cero",
+   "hipotesis": "cero"
+  },
+  {
+   "referencia": "nueve",
+   "hipotesis": "nueve"
+  },
+  {
+   "referencia": "cuatro",
+   "hipotesis": "cuatro"
+  },
+  {
+   "referencia": "no",
+   "hipotesis": "no"
+  },
+  {
+   "referencia": "uno",
+   "hipotesis": "uno"
+  },
+  {
+   "referencia": "tres",
+   "hipotesis": "tres"
+  },
+  {
+   "referencia": "nueve",
+   "hipotesis": "nueve"
+  },
+  {
+   "referencia": "seis",
+   "hipotesis": "seis"
+  },
+  {
+   "referencia": "cuatro",
+   "hipotesis": "cuatro"
+  },
+  {
+   "referencia": "no",
+   "hipotesis": "no"
+  },
+  {
+   "referencia": "seis",
+   "hipotesis": "seis"
+  },
+  {
+   "referencia": "no",
+   "hipotesis": "no"
+  },
+  {
+   "referencia": "sí",
+   "hipotesis": "sí"
+  },
+  {
+   "referencia": "no",
+   "hipotesis": "no"
+  },
+  {
+   "referencia": "cero",
+   "hipotesis": "cero"
+  },
+  {
+   "referencia": "cero",
+   "hipotesis": "cero"
+  },
+  {
+   "referencia": "seis",
+   "hipotesis": "seis"
+  },
+  {
+   "referencia": "uno",
+   "hipotesis": "uno"
+  },
+  {
+   "referencia": "sí",
+   "hipotesis": "sí"
+  },
+  {
+   "referencia": "no",
+   "hipotesis": "no"
+  },
+  {
+   "referencia": "siete",
+   "hipotesis": "siete"
+  },
+  {
+   "referencia": "tres",
+   "hipotesis": "tres"
+  },
+  {
+   "referencia": "sí",
+   "hipotesis": "sí"
+  },
+  {
+   "referencia": "no",
+   "hipotesis": "no"
+  },
+  {
+   "referencia": "cuatro",
+   "hipotesis": "cuatro"
+  },
+  {
+   "referencia": "uno",
+   "hipotesis": "ulo"
+  },
+  {
+   "referencia": "siete",
+   "hipotesis": "siete"
+  },
+  {
+   "referencia": "ocho",
+   "hipotesis": "ochupochu"
+  },
+  {
+   "referencia": "nueve",
+   "hipotesis": "noev"
+  },
+  {
+   "referencia": "cinco",
+   "hipotesis": "cinco"
+  },
+  {
+   "referencia": "seis",
+   "hipotesis": "seis"
+  },
+  {
+   "referencia": "ocho",
+   "hipotesis": "o shol"
+  },
+  {
+   "referencia": "cinco",
+   "hipotesis": "cinco"
+  },
+  {
+   "referencia": "nueve",
+   "hipotesis": "nueve"
+  },
+  {
+   "referencia": "cuatro",
+   "hipotesis": "cuatro"
+  },
+  {
+   "referencia": "cero",
+   "hipotesis": "cero"
+  },
+  {
+   "referencia": "ocho",
+   "hipotesis": "ocho"
+  },
+  {
+   "referencia": "cinco",
+   "hipotesis": "cinco"
+  },
+  {
+   "referencia": "nueve",
+   "hipotesis": "nueve"
+  },
+  {
+   "referencia": "uno",
+   "hipotesis": "uno"
+  },
+  {
+   "referencia": "seis",
+   "hipotesis": "seis"
+  },
+  {
+   "referencia": "sí",
+   "hipotesis": "sí"
+  },
+  {
+   "referencia": "sí",
+   "hipotesis": "sí"
+  },
+  {
+   "referencia": "nueve",
+   "hipotesis": "nueve"
+  },
+  {
+   "referencia": "tres",
+   "hipotesis": "tres"
+  },
+  {
+   "referencia": "no",
+   "hipotesis": "no"
+  },
+  {
+   "referencia": "uno",
+   "hipotesis": "uno"
+  },
+  {
+   "referencia": "seis",
+   "hipotesis": "seis"
+  },
+  {
+   "referencia": "cuatro",
+   "hipotesis": "cuatro"
+  },
+  {
+   "referencia": "cero",
+   "hipotesis": "cero"
+  },
+  {
+   "referencia": "cuatro",
+   "hipotesis": "cuatro"
+  },
+  {
+   "referencia": "uno",
+   "hipotesis": "uno rupo"
+  },
+  {
+   "referencia": "cuatro",
+   "hipotesis": "cuatro"
+  },
+  {
+   "referencia": "seis",
+   "hipotesis": "seis"
+  },
+  {
+   "referencia": "ocho",
+   "hipotesis": "ocho"
+  },
+  {
+   "referencia": "seis",
+   "hipotesis": "seis"
+  },
+  {
+   "referencia": "cinco",
+   "hipotesis": "cinco"
+  },
+  {
+   "referencia": "no",
+   "hipotesis": "no"
+  },
+  {
+   "referencia": "sí",
+   "hipotesis": "sí"
+  },
+  {
+   "referencia": "tres",
+   "hipotesis": "tres"
+  },
+  {
+   "referencia": "sí",
+   "hipotesis": "sí"
+  },
+  {
+   "referencia": "ocho",
+   "hipotesis": "ocho"
+  },
+  {
+   "referencia": "uno",
+   "hipotesis": "uno"
+  },
+  {
+   "referencia": "sí",
+   "hipotesis": "sí"
+  },
+  {
+   "referencia": "seis",
+   "hipotesis": "seis"
+  },
+  {
+   "referencia": "sí",
+   "hipotesis": "sí"
+  },
+  {
+   "referencia": "cero",
+   "hipotesis": "seru"
+  },
+  {
+   "referencia": "tres",
+   "hipotesis": "tres"
+  },
+  {
+   "referencia": "siete",
+   "hipotesis": "siete"
+  },
+  {
+   "referencia": "uno",
+   "hipotesis": "uno"
+  },
+  {
+   "referencia": "no",
+   "hipotesis": "no"
+  },
+  {
+   "referencia": "siete",
+   "hipotesis": "sieto"
+  },
+  {
+   "referencia": "uno",
+   "hipotesis": "puno"
+  },
+  {
+   "referencia": "sí",
+   "hipotesis": "sí"
+  },
+  {
+   "referencia": "siete",
+   "hipotesis": "siete"
+  },
+  {
+   "referencia": "cinco",
+   "hipotesis": "cinco"
+  },
+  {
+   "referencia": "nueve",
+   "hipotesis": "nueve"
+  },
+  {
+   "referencia": "no",
+   "hipotesis": "no"
+  },
+  {
+   "referencia": "siete",
+   "hipotesis": "siete"
+  },
+  {
+   "referencia": "seis",
+   "hipotesis": "seis"
+  },
+  {
+   "referencia": "siete",
+   "hipotesis": "siete"
+  },
+  {
+   "referencia": "tres",
+   "hipotesis": "tres"
+  },
+  {
+   "referencia": "cero",
+   "hipotesis": "cero"
+  },
+  {
+   "referencia": "seis",
+   "hipotesis": "seis"
+  },
+  {
+   "referencia": "sí",
+   "hipotesis": "sí"
+  },
+  {
+   "referencia": "cuatro",
+   "hipotesis": "cuatro"
+  },
+  {
+   "referencia": "siete",
+   "hipotesis": "siete"
+  },
+  {
+   "referencia": "seis",
+   "hipotesis": "seis"
+  },
+  {
+   "referencia": "nueve",
+   "hipotesis": "nueve"
+  },
+  {
+   "referencia": "tres",
+   "hipotesis": "tres"
+  },
+  {
+   "referencia": "uno",
+   "hipotesis": "uno"
+  },
+  {
+   "referencia": "uno",
+   "hipotesis": "uno"
+  },
+  {
+   "referencia": "tres",
+   "hipotesis": "tres"
+  },
+  {
+   "referencia": "dos",
+   "hipotesis": "dos"
+  },
+  {
+   "referencia": "ocho",
+   "hipotesis": "ocho"
+  },
+  {
+   "referencia": "nueve",
+   "hipotesis": "nueve"
+  },
+  {
+   "referencia": "cinco",
+   "hipotesis": "cinco"
+  },
+  {
+   "referencia": "cinco",
+   "hipotesis": "cinco"
+  },
+  {
+   "referencia": "tres",
+   "hipotesis": "tres"
+  },
+  {
+   "referencia": "uno",
+   "hipotesis": "u no"
+  },
+  {
+   "referencia": "tres",
+   "hipotesis": "tres"
+  },
+  {
+   "referencia": "cero",
+   "hipotesis": "setle"
+  },
+  {
+   "referencia": "siete",
+   "hipotesis": "siete"
+  },
+  {
+   "referencia": "tres",
+   "hipotesis": "tres"
+  },
+  {
+   "referencia": "cinco",
+   "hipotesis": "cinco"
+  },
+  {
+   "referencia": "siete",
+   "hipotesis": "siete"
+  },
+  {
+   "referencia": "dos",
+   "hipotesis": "dos"
+  },
+  {
+   "referencia": "uno",
+   "hipotesis": "un"
+  },
+  {
+   "referencia": "dos",
+   "hipotesis": "dos"
+  },
+  {
+   "referencia": "cuatro",
+   "hipotesis": "cuatro"
+  },
+  {
+   "referencia": "nueve",
+   "hipotesis": "muere"
+  },
+  {
+   "referencia": "uno",
+   "hipotesis": "u no"
+  },
+  {
+   "referencia": "cero",
+   "hipotesis": "cero"
+  },
+  {
+   "referencia": "siete",
+   "hipotesis": "siete"
+  },
+  {
+   "referencia": "cuatro",
+   "hipotesis": "cuatro"
+  },
+  {
+   "referencia": "tres",
+   "hipotesis": "tres"
+  },
+  {
+   "referencia": "nueve",
+   "hipotesis": "nueve"
+  },
+  {
+   "referencia": "no",
+   "hipotesis": "no"
+  },
+  {
+   "referencia": "seis",
+   "hipotesis": "seis"
+  },
+  {
+   "referencia": "no",
+   "hipotesis": "no"
+  },
+  {
+   "referencia": "cero",
+   "hipotesis": "cero"
+  },
+  {
+   "referencia": "siete",
+   "hipotesis": "siete paj"
+  },
+  {
+   "referencia": "siete",
+   "hipotesis": "siete"
+  },
+  {
+   "referencia": "cinco",
+   "hipotesis": "cinco"
+  },
+  {
+   "referencia": "no",
+   "hipotesis": "no"
+  },
+  {
+   "referencia": "siete",
+   "hipotesis": "siete"
+  },
+  {
+   "referencia": "tres",
+   "hipotesis": "tres"
+  },
+  {
+   "referencia": "cuatro",
+   "hipotesis": "cuatro"
+  },
+  {
+   "referencia": "cuatro",
+   "hipotesis": "cuatro"
+  },
+  {
+   "referencia": "cero",
+   "hipotesis": "cero"
+  },
+  {
+   "referencia": "no",
+   "hipotesis": "no"
+  },
+  {
+   "referencia": "ocho",
+   "hipotesis": "ocho"
+  },
+  {
+   "referencia": "ocho",
+   "hipotesis": "ocho"
+  },
+  {
+   "referencia": "cinco",
+   "hipotesis": "cinco"
+  },
+  {
+   "referencia": "siete",
+   "hipotesis": "siete"
+  },
+  {
+   "referencia": "uno",
+   "hipotesis": "uno"
+  },
+  {
+   "referencia": "siete",
+   "hipotesis": "siete"
+  },
+  {
+   "referencia": "cinco",
+   "hipotesis": "cinco"
+  },
+  {
+   "referencia": "dos",
+   "hipotesis": "dos"
+  },
+  {
+   "referencia": "sí",
+   "hipotesis": "sy"
+  },
+  {
+   "referencia": "nueve",
+   "hipotesis": "nueve"
+  },
+  {
+   "referencia": "siete",
+   "hipotesis": "siete"
+  },
+  {
+   "referencia": "cero",
+   "hipotesis": "sero"
+  },
+  {
+   "referencia": "ocho",
+   "hipotesis": "otho"
+  },
+  {
+   "referencia": "nueve",
+   "hipotesis": "nueve"
+  },
+  {
+   "referencia": "cinco",
+   "hipotesis": "cinco"
+  },
+  {
+   "referencia": "cinco",
+   "hipotesis": "cinco"
+  },
+  {
+   "referencia": "dos",
+   "hipotesis": "dos sabe"
+  },
+  {
+   "referencia": "cuatro",
+   "hipotesis": "cuatro"
+  },
+  {
+   "referencia": "cero",
+   "hipotesis": "cero"
+  },
+  {
+   "referencia": "ocho",
+   "hipotesis": "ocho"
+  },
+  {
+   "referencia": "uno",
+   "hipotesis": "uno"
+  },
+  {
+   "referencia": "dos",
+   "hipotesis": "dos"
+  },
+  {
+   "referencia": "uno",
+   "hipotesis": "uno"
+  },
+  {
+   "referencia": "cinco",
+   "hipotesis": "cinco"
+  },
+  {
+   "referencia": "ocho",
+   "hipotesis": "ocho"
+  },
+  {
+   "referencia": "no",
+   "hipotesis": "no"
+  },
+  {
+   "referencia": "nueve",
+   "hipotesis": "nueve"
+  },
+  {
+   "referencia": "dos",
+   "hipotesis": "doos"
+  },
+  {
+   "referencia": "uno",
+   "hipotesis": "uno uno"
+  },
+  {
+   "referencia": "dos",
+   "hipotesis": "dos"
+  },
+  {
+   "referencia": "cuatro",
+   "hipotesis": "cuatro"
+  },
+  {
+   "referencia": "siete",
+   "hipotesis": "siete"
+  },
+  {
+   "referencia": "uno",
+   "hipotesis": "uno"
+  },
+  {
+   "referencia": "cinco",
+   "hipotesis": "cinco"
+  },
+  {
+   "referencia": "sí",
+   "hipotesis": "sí"
+  },
+  {
+   "referencia": "cinco",
+   "hipotesis": "cinco"
+  },
+  {
+   "referencia": "tres",
+   "hipotesis": "tres"
+  },
+  {
+   "referencia": "cinco",
+   "hipotesis": "cinco"
+  },
+  {
+   "referencia": "seis",
+   "hipotesis": "seis"
+  },
+  {
+   "referencia": "cuatro",
+   "hipotesis": "cuatro"
+  },
+  {
+   "referencia": "uno",
+   "hipotesis": "uno"
+  },
+  {
+   "referencia": "cuatro",
+   "hipotesis": "cuatro"
+  },
+  {
+   "referencia": "seis",
+   "hipotesis": "seis"
+  },
+  {
+   "referencia": "no",
+   "hipotesis": "no"
+  },
+  {
+   "referencia": "dos",
+   "hipotesis": "dos"
+  },
+  {
+   "referencia": "uno",
+   "hipotesis": "uno"
+  },
+  {
+   "referencia": "ocho",
+   "hipotesis": "ocho"
+  },
+  {
+   "referencia": "uno",
+   "hipotesis": "uno"
+  },
+  {
+   "referencia": "siete",
+   "hipotesis": "siete"
+  },
+  {
+   "referencia": "cinco",
+   "hipotesis": "cinco"
+  },
+  {
+   "referencia": "no",
+   "hipotesis": "no"
+  },
+  {
+   "referencia": "seis",
+   "hipotesis": "seis"
+  },
+  {
+   "referencia": "cuatro",
+   "hipotesis": "cuatro"
+  },
+  {
+   "referencia": "cinco",
+   "hipotesis": "cinco"
+  },
+  {
+   "referencia": "siete",
+   "hipotesis": "sietre"
+  },
+  {
+   "referencia": "ocho",
+   "hipotesis": "ocho"
+  },
+  {
+   "referencia": "nueve",
+   "hipotesis": "nueve"
+  },
+  {
+   "referencia": "no",
+   "hipotesis": "no"
+  },
+  {
+   "referencia": "cero",
+   "hipotesis": "sero"
+  },
+  {
+   "referencia": "nueve",
+   "hipotesis": "nueve"
+  },
+  {
+   "referencia": "uno",
+   "hipotesis": "uno"
+  },
+  {
+   "referencia": "no",
+   "hipotesis": "no"
+  },
+  {
+   "referencia": "no",
+   "hipotesis": "no"
+  },
+  {
+   "referencia": "seis",
+   "hipotesis": "seis"
+  },
+  {
+   "referencia": "sí",
+   "hipotesis": "sí"
+  },
+  {
+   "referencia": "ocho",
+   "hipotesis": "ocho"
+  },
+  {
+   "referencia": "uno",
+   "hipotesis": "uno"
+  },
+  {
+   "referencia": "cero",
+   "hipotesis": "cero"
+  },
+  {
+   "referencia": "nueve",
+   "hipotesis": "no de"
+  },
+  {
+   "referencia": "uno",
+   "hipotesis": "uno"
+  },
+  {
+   "referencia": "nueve",
+   "hipotesis": "nueve"
+  },
+  {
+   "referencia": "no",
+   "hipotesis": "no"
+  },
+  {
+   "referencia": "uno",
+   "hipotesis": "u no"
+  },
+  {
+   "referencia": "seis",
+   "hipotesis": "seis"
+  },
+  {
+   "referencia": "uno",
+   "hipotesis": "buno"
+  },
+  {
+   "referencia": "seis",
+   "hipotesis": "seis"
+  },
+  {
+   "referencia": "dos",
+   "hipotesis": "dos"
+  },
+  {
+   "referencia": "nueve",
+   "hipotesis": "nueve"
+  },
+  {
+   "referencia": "cinco",
+   "hipotesis": "cinco"
+  },
+  {
+   "referencia": "seis",
+   "hipotesis": "seis"
+  },
+  {
+   "referencia": "sí",
+   "hipotesis": "sí"
+  },
+  {
+   "referencia": "nueve",
+   "hipotesis": "nuev"
+  },
+  {
+   "referencia": "seis",
+   "hipotesis": "seis"
+  },
+  {
+   "referencia": "seis",
+   "hipotesis": "seis"
+  },
+  {
+   "referencia": "seis",
+   "hipotesis": "seis"
+  },
+  {
+   "referencia": "siete",
+   "hipotesis": "siete"
+  },
+  {
+   "referencia": "uno",
+   "hipotesis": "uno"
+  },
+  {
+   "referencia": "no",
+   "hipotesis": "no"
+  },
+  {
+   "referencia": "sí",
+   "hipotesis": "sí"
+  },
+  {
+   "referencia": "uno",
+   "hipotesis": "uno"
+  },
+  {
+   "referencia": "tres",
+   "hipotesis": "tres"
+  },
+  {
+   "referencia": "nueve",
+   "hipotesis": "nueve"
+  },
+  {
+   "referencia": "sí",
+   "hipotesis": "sí"
+  },
+  {
+   "referencia": "sí",
+   "hipotesis": "sí"
+  },
+  {
+   "referencia": "seis",
+   "hipotesis": "seis"
+  },
+  {
+   "referencia": "cuatro",
+   "hipotesis": "cuatro"
+  },
+  {
+   "referencia": "no",
+   "hipotesis": "no"
+  },
+  {
+   "referencia": "cero",
+   "hipotesis": "cero"
+  },
+  {
+   "referencia": "siete",
+   "hipotesis": "siete"
+  },
+  {
+   "referencia": "no",
+   "hipotesis": "no"
+  },
+  {
+   "referencia": "cinco",
+   "hipotesis": "cinco"
+  },
+  {
+   "referencia": "cero",
+   "hipotesis": "cero"
+  },
+  {
+   "referencia": "siete",
+   "hipotesis": "siete"
+  },
+  {
+   "referencia": "siete",
+   "hipotesis": "siete"
+  },
+  {
+   "referencia": "no",
+   "hipotesis": "no"
+  },
+  {
+   "referencia": "nueve",
+   "hipotesis": "nueve"
+  },
+  {
+   "referencia": "cero",
+   "hipotesis": "cero"
+  },
+  {
+   "referencia": "cero",
+   "hipotesis": "cero"
+  },
+  {
+   "referencia": "cero",
+   "hipotesis": "cero"
+  },
+  {
+   "referencia": "cuatro",
+   "hipotesis": "watro"
+  },
+  {
+   "referencia": "siete",
+   "hipotesis": "siete"
+  },
+  {
+   "referencia": "seis",
+   "hipotesis": "seis"
+  },
+  {
+   "referencia": "cero",
+   "hipotesis": "cero"
+  },
+  {
+   "referencia": "tres",
+   "hipotesis": "tres"
+  },
+  {
+   "referencia": "tres",
+   "hipotesis": "tres"
+  },
+  {
+   "referencia": "cuatro",
+   "hipotesis": "cuatro"
+  },
+  {
+   "referencia": "cinco",
+   "hipotesis": "cinco"
+  },
+  {
+   "referencia": "seis",
+   "hipotesis": "seis"
+  },
+  {
+   "referencia": "sí",
+   "hipotesis": "sí"
+  },
+  {
+   "referencia": "sí",
+   "hipotesis": "sí"
+  },
+  {
+   "referencia": "uno",
+   "hipotesis": "uno"
+  },
+  {
+   "referencia": "uno",
+   "hipotesis": "una sabenes el gatamo pero alí"
+  },
+  {
+   "referencia": "uno",
+   "hipotesis": "uno"
+  },
+  {
+   "referencia": "no",
+   "hipotesis": "no"
+  },
+  {
+   "referencia": "no",
+   "hipotesis": "no"
+  },
+  {
+   "referencia": "sí",
+   "hipotesis": "sí"
+  },
+  {
+   "referencia": "seis",
+   "hipotesis": "seis"
+  },
+  {
+   "referencia": "uno",
+   "hipotesis": "una"
+  },
+  {
+   "referencia": "nueve",
+   "hipotesis": "nueve"
+  },
+  {
+   "referencia": "no",
+   "hipotesis": "no"
+  },
+  {
+   "referencia": "no",
+   "hipotesis": "no"
+  },
+  {
+   "referencia": "sí",
+   "hipotesis": "sí"
+  },
+  {
+   "referencia": "siete",
+   "hipotesis": "syet"
+  },
+  {
+   "referencia": "cuatro",
+   "hipotesis": "cuatro"
+  },
+  {
+   "referencia": "nueve",
+   "hipotesis": "nueve"
+  },
+  {
+   "referencia": "tres",
+   "hipotesis": "tres"
+  },
+  {
+   "referencia": "seis",
+   "hipotesis": "faic"
+  },
+  {
+   "referencia": "tres",
+   "hipotesis": "tres"
+  },
+  {
+   "referencia": "tres",
+   "hipotesis": "tres"
+  },
+  {
+   "referencia": "nueve",
+   "hipotesis": "nueve"
+  },
+  {
+   "referencia": "siete",
+   "hipotesis": "siete"
+  },
+  {
+   "referencia": "seis",
+   "hipotesis": "seis"
+  },
+  {
+   "referencia": "dos",
+   "hipotesis": "dos"
+  },
+  {
+   "referencia": "tres",
+   "hipotesis": "tres"
+  },
+  {
+   "referencia": "cinco",
+   "hipotesis": "cinco"
+  },
+  {
+   "referencia": "cero",
+   "hipotesis": "cero"
+  },
+  {
+   "referencia": "cinco",
+   "hipotesis": "cinco"
+  },
+  {
+   "referencia": "ocho",
+   "hipotesis": "ocho"
+  },
+  {
+   "referencia": "siete",
+   "hipotesis": "siete"
+  },
+  {
+   "referencia": "cuatro",
+   "hipotesis": "cuatro"
+  },
+  {
+   "referencia": "no",
+   "hipotesis": "no"
+  },
+  {
+   "referencia": "dos",
+   "hipotesis": "dos"
+  },
+  {
+   "referencia": "tres",
+   "hipotesis": "tres"
+  },
+  {
+   "referencia": "seis",
+   "hipotesis": "seis"
+  },
+  {
+   "referencia": "seis",
+   "hipotesis": "seis"
+  },
+  {
+   "referencia": "tres",
+   "hipotesis": "tres"
+  },
+  {
+   "referencia": "tres",
+   "hipotesis": "tres"
+  },
+  {
+   "referencia": "tres",
+   "hipotesis": "tres"
+  },
+  {
+   "referencia": "dos",
+   "hipotesis": "dos"
+  },
+  {
+   "referencia": "cero",
+   "hipotesis": "cero"
+  },
+  {
+   "referencia": "nueve",
+   "hipotesis": "nueve"
+  },
+  {
+   "referencia": "no",
+   "hipotesis": "no"
+  },
+  {
+   "referencia": "seis",
+   "hipotesis": "seis"
+  },
+  {
+   "referencia": "nueve",
+   "hipotesis": "nueves"
+  },
+  {
+   "referencia": "cero",
+   "hipotesis": "ciro"
+  },
+  {
+   "referencia": "cuatro",
+   "hipotesis": "cuatro"
+  },
+  {
+   "referencia": "no",
+   "hipotesis": "no"
+  },
+  {
+   "referencia": "cero",
+   "hipotesis": "cero"
+  },
+  {
+   "referencia": "tres",
+   "hipotesis": "tres"
+  },
+  {
+   "referencia": "cuatro",
+   "hipotesis": "cuatro"
+  },
+  {
+   "referencia": "tres",
+   "hipotesis": "tres"
+  },
+  {
+   "referencia": "uno",
+   "hipotesis": "una"
+  },
+  {
+   "referencia": "tres",
+   "hipotesis": "tres"
+  },
+  {
+   "referencia": "tres",
+   "hipotesis": "tres"
+  },
+  {
+   "referencia": "nueve",
+   "hipotesis": "nueve"
+  },
+  {
+   "referencia": "cinco",
+   "hipotesis": "cinco"
+  },
+  {
+   "referencia": "no",
+   "hipotesis": "no"
+  },
+  {
+   "referencia": "sí",
+   "hipotesis": "sí"
+  },
+  {
+   "referencia": "sí",
+   "hipotesis": "sí"
+  },
+  {
+   "referencia": "nueve",
+   "hipotesis": "nueve"
+  },
+  {
+   "referencia": "cero",
+   "hipotesis": "cero"
+  },
+  {
+   "referencia": "tres",
+   "hipotesis": "tres"
+  },
+  {
+   "referencia": "ocho",
+   "hipotesis": "ochum"
+  },
+  {
+   "referencia": "sí",
+   "hipotesis": "sí"
+  },
+  {
+   "referencia": "seis",
+   "hipotesis": "seis"
+  },
+  {
+   "referencia": "tres",
+   "hipotesis": "tres"
+  },
+  {
+   "referencia": "tres",
+   "hipotesis": "tres"
+  },
+  {
+   "referencia": "nueve",
+   "hipotesis": "nueve"
+  },
+  {
+   "referencia": "cinco",
+   "hipotesis": "cinco"
+  },
+  {
+   "referencia": "ocho",
+   "hipotesis": "ocho"
+  },
+  {
+   "referencia": "seis",
+   "hipotesis": "seis"
+  },
+  {
+   "referencia": "cuatro",
+   "hipotesis": "cuatro"
+  },
+  {
+   "referencia": "cuatro",
+   "hipotesis": "cuatro"
+  },
+  {
+   "referencia": "siete",
+   "hipotesis": "siete"
+  },
+  {
+   "referencia": "seis",
+   "hipotesis": "faks"
+  },
+  {
+   "referencia": "cero",
+   "hipotesis": "cero"
+  },
+  {
+   "referencia": "tres",
+   "hipotesis": "tres"
+  },
+  {
+   "referencia": "seis",
+   "hipotesis": "seis"
+  },
+  {
+   "referencia": "dos",
+   "hipotesis": "dos"
+  },
+  {
+   "referencia": "ocho",
+   "hipotesis": "ocho"
+  },
+  {
+   "referencia": "cuatro",
+   "hipotesis": "cuatro"
+  },
+  {
+   "referencia": "ocho",
+   "hipotesis": "ocho"
+  },
+  {
+   "referencia": "nueve",
+   "hipotesis": "nueve"
+  },
+  {
+   "referencia": "sí",
+   "hipotesis": "sí"
+  },
+  {
+   "referencia": "uno",
+   "hipotesis": "uno"
+  },
+  {
+   "referencia": "ocho",
+   "hipotesis": "ocho"
+  },
+  {
+   "referencia": "cinco",
+   "hipotesis": "cinco"
+  },
+  {
+   "referencia": "dos",
+   "hipotesis": "dos"
+  },
+  {
+   "referencia": "nueve",
+   "hipotesis": "nueve"
+  },
+  {
+   "referencia": "siete",
+   "hipotesis": "siete"
+  },
+  {
+   "referencia": "cinco",
+   "hipotesis": "cinco"
+  },
+  {
+   "referencia": "cero",
+   "hipotesis": "sero"
+  },
+  {
+   "referencia": "cinco",
+   "hipotesis": "cinco"
+  },
+  {
+   "referencia": "seis",
+   "hipotesis": "seis"
+  },
+  {
+   "referencia": "ocho",
+   "hipotesis": "ocho"
+  },
+  {
+   "referencia": "cinco",
+   "hipotesis": "cinco"
+  },
+  {
+   "referencia": "no",
+   "hipotesis": "no"
+  },
+  {
+   "referencia": "seis",
+   "hipotesis": "seis"
+  },
+  {
+   "referencia": "dos",
+   "hipotesis": "dos"
+  },
+  {
+   "referencia": "nueve",
+   "hipotesis": "nueve"
+  },
+  {
+   "referencia": "no",
+   "hipotesis": "no"
+  },
+  {
+   "referencia": "uno",
+   "hipotesis": "uno"
+  },
+  {
+   "referencia": "cinco",
+   "hipotesis": "cinco"
+  },
+  {
+   "referencia": "dos",
+   "hipotesis": "dos"
+  },
+  {
+   "referencia": "siete",
+   "hipotesis": "siete"
+  },
+  {
+   "referencia": "dos",
+   "hipotesis": "dos"
+  },
+  {
+   "referencia": "siete",
+   "hipotesis": "me hacíe ter"
+  },
+  {
+   "referencia": "no",
+   "hipotesis": "no"
+  },
+  {
+   "referencia": "no",
+   "hipotesis": "no"
+  },
+  {
+   "referencia": "cinco",
+   "hipotesis": "cinco"
+  },
+  {
+   "referencia": "no",
+   "hipotesis": "no"
+  },
+  {
+   "referencia": "nueve",
+   "hipotesis": "noeve"
+  },
+  {
+   "referencia": "sí",
+   "hipotesis": "sí"
+  },
+  {
+   "referencia": "sí",
+   "hipotesis": "síb"
+  },
+  {
+   "referencia": "dos",
+   "hipotesis": "dos"
+  },
+  {
+   "referencia": "dos",
+   "hipotesis": "dos"
+  },
+  {
+   "referencia": "cuatro",
+   "hipotesis": "cuatro"
+  },
+  {
+   "referencia": "no",
+   "hipotesis": "no"
+  },
+  {
+   "referencia": "cero",
+   "hipotesis": "cero"
+  },
+  {
+   "referencia": "sí",
+   "hipotesis": "sí"
+  },
+  {
+   "referencia": "tres",
+   "hipotesis": "tres"
+  },
+  {
+   "referencia": "dos",
+   "hipotesis": "dos"
+  },
+  {
+   "referencia": "tres",
+   "hipotesis": "tres"
+  },
+  {
+   "referencia": "seis",
+   "hipotesis": "seis"
+  },
+  {
+   "referencia": "nueve",
+   "hipotesis": "mueve"
+  },
+  {
+   "referencia": "no",
+   "hipotesis": "nooee"
+  },
+  {
+   "referencia": "cinco",
+   "hipotesis": "cinco"
+  },
+  {
+   "referencia": "sí",
+   "hipotesis": "sí"
+  },
+  {
+   "referencia": "seis",
+   "hipotesis": "seis"
+  },
+  {
+   "referencia": "uno",
+   "hipotesis": "u yon"
+  },
+  {
+   "referencia": "cero",
+   "hipotesis": "serom"
+  },
+  {
+   "referencia": "uno",
+   "hipotesis": "uno"
+  },
+  {
+   "referencia": "uno",
+   "hipotesis": "uno"
+  },
+  {
+   "referencia": "cero",
+   "hipotesis": "sero"
+  },
+  {
+   "referencia": "ocho",
+   "hipotesis": "ocho"
+  },
+  {
+   "referencia": "sí",
+   "hipotesis": "sí"
+  },
+  {
+   "referencia": "ocho",
+   "hipotesis": "ocho"
+  },
+  {
+   "referencia": "no",
+   "hipotesis": "no"
+  },
+  {
+   "referencia": "ocho",
+   "hipotesis": "ocho"
+  },
+  {
+   "referencia": "cuatro",
+   "hipotesis": "cuatro"
+  },
+  {
+   "referencia": "cinco",
+   "hipotesis": "cinco"
+  },
+  {
+   "referencia": "sí",
+   "hipotesis": "sí"
+  },
+  {
+   "referencia": "sí",
+   "hipotesis": "sí"
+  },
+  {
+   "referencia": "tres",
+   "hipotesis": "tres"
+  },
+  {
+   "referencia": "seis",
+   "hipotesis": "seis"
+  },
+  {
+   "referencia": "dos",
+   "hipotesis": "dos"
+  },
+  {
+   "referencia": "cinco",
+   "hipotesis": "cinco"
+  },
+  {
+   "referencia": "sí",
+   "hipotesis": "sí"
+  },
+  {
+   "referencia": "dos",
+   "hipotesis": "dos"
+  },
+  {
+   "referencia": "cuatro",
+   "hipotesis": "cuatro"
+  },
+  {
+   "referencia": "nueve",
+   "hipotesis": "nueves"
+  },
+  {
+   "referencia": "uno",
+   "hipotesis": "uno"
+  },
+  {
+   "referencia": "ocho",
+   "hipotesis": "ocho"
+  },
+  {
+   "referencia": "siete",
+   "hipotesis": "siete"
+  },
+  {
+   "referencia": "cuatro",
+   "hipotesis": "cuatro"
+  },
+  {
+   "referencia": "dos",
+   "hipotesis": "dos"
+  },
+  {
+   "referencia": "dos",
+   "hipotesis": "dos"
+  },
+  {
+   "referencia": "nueve",
+   "hipotesis": "nueve"
+  },
+  {
+   "referencia": "dos",
+   "hipotesis": "dos"
+  },
+  {
+   "referencia": "ocho",
+   "hipotesis": "ocho"
+  },
+  {
+   "referencia": "cuatro",
+   "hipotesis": "cuatro"
+  },
+  {
+   "referencia": "cuatro",
+   "hipotesis": "cuatro"
+  },
+  {
+   "referencia": "tres",
+   "hipotesis": "tres"
+  },
+  {
+   "referencia": "dos",
+   "hipotesis": "dos"
+  },
+  {
+   "referencia": "uno",
+   "hipotesis": "uno"
+  },
+  {
+   "referencia": "siete",
+   "hipotesis": "siete"
+  },
+  {
+   "referencia": "no",
+   "hipotesis": "no"
+  },
+  {
+   "referencia": "sí",
+   "hipotesis": "shin"
+  },
+  {
+   "referencia": "seis",
+   "hipotesis": "seis"
+  },
+  {
+   "referencia": "nueve",
+   "hipotesis": "mueve"
+  },
+  {
+   "referencia": "cuatro",
+   "hipotesis": "cuatro"
+  },
+  {
+   "referencia": "seis",
+   "hipotesis": "seis"
+  },
+  {
+   "referencia": "dos",
+   "hipotesis": "no esoso"
+  },
+  {
+   "referencia": "dos",
+   "hipotesis": "dos"
+  },
+  {
+   "referencia": "cero",
+   "hipotesis": "cero"
+  },
+  {
+   "referencia": "sí",
+   "hipotesis": "sí"
+  },
+  {
+   "referencia": "cero",
+   "hipotesis": "cero"
+  },
+  {
+   "referencia": "no",
+   "hipotesis": "no"
+  },
+  {
+   "referencia": "siete",
+   "hipotesis": "siete"
+  },
+  {
+   "referencia": "nueve",
+   "hipotesis": "nueve"
+  },
+  {
+   "referencia": "uno",
+   "hipotesis": "uno"
+  },
+  {
+   "referencia": "cuatro",
+   "hipotesis": "water"
+  },
+  {
+   "referencia": "dos",
+   "hipotesis": "dos"
+  },
+  {
+   "referencia": "siete",
+   "hipotesis": "siete"
+  },
+  {
+   "referencia": "cero",
+   "hipotesis": "seru"
+  },
+  {
+   "referencia": "uno",
+   "hipotesis": "uno"
+  },
+  {
+   "referencia": "ocho",
+   "hipotesis": "ocho"
+  },
+  {
+   "referencia": "uno",
+   "hipotesis": "uno"
+  },
+  {
+   "referencia": "tres",
+   "hipotesis": "tres"
+  },
+  {
+   "referencia": "sí",
+   "hipotesis": "sí"
+  },
+  {
+   "referencia": "no",
+   "hipotesis": "no"
+  },
+  {
+   "referencia": "sí",
+   "hipotesis": "seye"
+  },
+  {
+   "referencia": "ocho",
+   "hipotesis": "ocho"
+  },
+  {
+   "referencia": "tres",
+   "hipotesis": "tres"
+  },
+  {
+   "referencia": "uno",
+   "hipotesis": "uno"
+  },
+  {
+   "referencia": "no",
+   "hipotesis": "no"
+  },
+  {
+   "referencia": "cero",
+   "hipotesis": "cero"
+  },
+  {
+   "referencia": "dos",
+   "hipotesis": "dos"
+  },
+  {
+   "referencia": "uno",
+   "hipotesis": "uno"
+  },
+  {
+   "referencia": "sí",
+   "hipotesis": "sí"
+  },
+  {
+   "referencia": "sí",
+   "hipotesis": "sí"
+  },
+  {
+   "referencia": "dos",
+   "hipotesis": "dos"
+  },
+  {
+   "referencia": "uno",
+   "hipotesis": "uno"
+  },
+  {
+   "referencia": "tres",
+   "hipotesis": "tres"
+  },
+  {
+   "referencia": "siete",
+   "hipotesis": "siete"
+  },
+  {
+   "referencia": "seis",
+   "hipotesis": "seis"
+  },
+  {
+   "referencia": "no",
+   "hipotesis": "no"
+  },
+  {
+   "referencia": "ocho",
+   "hipotesis": "ocho"
+  },
+  {
+   "referencia": "sí",
+   "hipotesis": "sí"
+  },
+  {
+   "referencia": "dos",
+   "hipotesis": "dos"
+  },
+  {
+   "referencia": "ocho",
+   "hipotesis": "ocho"
+  },
+  {
+   "referencia": "seis",
+   "hipotesis": "seis"
+  },
+  {
+   "referencia": "siete",
+   "hipotesis": "siete"
+  },
+  {
+   "referencia": "cero",
+   "hipotesis": "cero"
+  },
+  {
+   "referencia": "tres",
+   "hipotesis": "tres"
+  },
+  {
+   "referencia": "siete",
+   "hipotesis": "siete"
+  },
+  {
+   "referencia": "ocho",
+   "hipotesis": "ocho"
+  },
+  {
+   "referencia": "siete",
+   "hipotesis": "siete"
+  },
+  {
+   "referencia": "cuatro",
+   "hipotesis": "cuatro"
+  },
+  {
+   "referencia": "ocho",
+   "hipotesis": "ocho"
+  },
+  {
+   "referencia": "seis",
+   "hipotesis": "seis"
+  },
+  {
+   "referencia": "no",
+   "hipotesis": "no"
+  },
+  {
+   "referencia": "nueve",
+   "hipotesis": "nueve"
+  },
+  {
+   "referencia": "tres",
+   "hipotesis": "tres"
+  },
+  {
+   "referencia": "cero",
+   "hipotesis": "cero"
+  },
+  {
+   "referencia": "tres",
+   "hipotesis": "tres"
+  },
+  {
+   "referencia": "sí",
+   "hipotesis": "sí"
+  },
+  {
+   "referencia": "cuatro",
+   "hipotesis": "cuatro"
+  },
+  {
+   "referencia": "ocho",
+   "hipotesis": "ocho"
+  },
+  {
+   "referencia": "siete",
+   "hipotesis": "siete"
+  },
+  {
+   "referencia": "uno",
+   "hipotesis": "uno"
+  },
+  {
+   "referencia": "sí",
+   "hipotesis": "ssi"
+  },
+  {
+   "referencia": "cero",
+   "hipotesis": "cero"
+  },
+  {
+   "referencia": "seis",
+   "hipotesis": "seis"
+  },
+  {
+   "referencia": "seis",
+   "hipotesis": "seis"
+  },
+  {
+   "referencia": "dos",
+   "hipotesis": "dos"
+  },
+  {
+   "referencia": "tres",
+   "hipotesis": "tres"
+  },
+  {
+   "referencia": "siete",
+   "hipotesis": "siete"
+  },
+  {
+   "referencia": "no",
+   "hipotesis": "no"
+  },
+  {
+   "referencia": "cero",
+   "hipotesis": "cero"
+  },
+  {
+   "referencia": "uno",
+   "hipotesis": "uno"
+  },
+  {
+   "referencia": "seis",
+   "hipotesis": "seis"
+  },
+  {
+   "referencia": "dos",
+   "hipotesis": "dositos"
+  },
+  {
+   "referencia": "dos",
+   "hipotesis": "dos"
+  },
+  {
+   "referencia": "uno",
+   "hipotesis": "uno"
+  },
+  {
+   "referencia": "sí",
+   "hipotesis": "sí"
+  },
+  {
+   "referencia": "sí",
+   "hipotesis": "sí"
+  },
+  {
+   "referencia": "uno",
+   "hipotesis": "uno"
+  },
+  {
+   "referencia": "siete",
+   "hipotesis": "siete"
+  },
+  {
+   "referencia": "sí",
+   "hipotesis": "sí"
+  },
+  {
+   "referencia": "nueve",
+   "hipotesis": "nueve"
+  },
+  {
+   "referencia": "uno",
+   "hipotesis": "uno"
+  },
+  {
+   "referencia": "ocho",
+   "hipotesis": "ocho"
+  },
+  {
+   "referencia": "no",
+   "hipotesis": "no"
+  },
+  {
+   "referencia": "cuatro",
+   "hipotesis": "cuatro"
+  },
+  {
+   "referencia": "no",
+   "hipotesis": "no"
+  },
+  {
+   "referencia": "seis",
+   "hipotesis": "seis"
+  },
+  {
+   "referencia": "dos",
+   "hipotesis": "dos"
+  },
+  {
+   "referencia": "cuatro",
+   "hipotesis": "cuatro"
+  },
+  {
+   "referencia": "uno",
+   "hipotesis": "uno"
+  },
+  {
+   "referencia": "ocho",
+   "hipotesis": "ocho"
+  },
+  {
+   "referencia": "dos",
+   "hipotesis": "dos"
+  },
+  {
+   "referencia": "ocho",
+   "hipotesis": "ocho"
+  },
+  {
+   "referencia": "seis",
+   "hipotesis": "seis"
+  },
+  {
+   "referencia": "cinco",
+   "hipotesis": "cinco"
+  },
+  {
+   "referencia": "ocho",
+   "hipotesis": "ocho"
+  },
+  {
+   "referencia": "dos",
+   "hipotesis": "dos"
+  },
+  {
+   "referencia": "cinco",
+   "hipotesis": "cinco"
+  },
+  {
+   "referencia": "siete",
+   "hipotesis": "siete"
+  },
+  {
+   "referencia": "seis",
+   "hipotesis": "seis"
+  },
+  {
+   "referencia": "no",
+   "hipotesis": "no"
+  },
+  {
+   "referencia": "cero",
+   "hipotesis": "cero"
+  },
+  {
+   "referencia": "cinco",
+   "hipotesis": "cinco"
+  },
+  {
+   "referencia": "nueve",
+   "hipotesis": "nueve"
+  },
+  {
+   "referencia": "no",
+   "hipotesis": "no"
+  },
+  {
+   "referencia": "sí",
+   "hipotesis": "sí"
+  },
+  {
+   "referencia": "uno",
+   "hipotesis": "uno uya"
+  },
+  {
+   "referencia": "nueve",
+   "hipotesis": "nueve"
+  },
+  {
+   "referencia": "seis",
+   "hipotesis": "seis"
+  },
+  {
+   "referencia": "tres",
+   "hipotesis": "tres"
+  },
+  {
+   "referencia": "uno",
+   "hipotesis": "uno"
+  },
+  {
+   "referencia": "nueve",
+   "hipotesis": "nueve"
+  },
+  {
+   "referencia": "sí",
+   "hipotesis": "sí"
+  },
+  {
+   "referencia": "seis",
+   "hipotesis": "seis"
+  },
+  {
+   "referencia": "ocho",
+   "hipotesis": "ocho"
+  },
+  {
+   "referencia": "tres",
+   "hipotesis": "tres"
+  },
+  {
+   "referencia": "tres",
+   "hipotesis": "tres"
+  },
+  {
+   "referencia": "cinco",
+   "hipotesis": "cinco"
+  },
+  {
+   "referencia": "no",
+   "hipotesis": "no"
+  },
+  {
+   "referencia": "cuatro",
+   "hipotesis": "cuatro"
+  },
+  {
+   "referencia": "cinco",
+   "hipotesis": "cinco"
+  },
+  {
+   "referencia": "nueve",
+   "hipotesis": "nueve"
+  },
+  {
+   "referencia": "seis",
+   "hipotesis": "seis"
+  },
+  {
+   "referencia": "no",
+   "hipotesis": "no"
+  },
+  {
+   "referencia": "cero",
+   "hipotesis": "cero"
+  },
+  {
+   "referencia": "cuatro",
+   "hipotesis": "cuatro"
+  },
+  {
+   "referencia": "siete",
+   "hipotesis": "seate"
+  },
+  {
+   "referencia": "ocho",
+   "hipotesis": "ocho"
+  },
+  {
+   "referencia": "uno",
+   "hipotesis": "uno"
+  },
+  {
+   "referencia": "seis",
+   "hipotesis": "seis"
+  },
+  {
+   "referencia": "no",
+   "hipotesis": "no"
+  },
+  {
+   "referencia": "no",
+   "hipotesis": "no"
+  },
+  {
+   "referencia": "seis",
+   "hipotesis": "seis"
+  },
+  {
+   "referencia": "nueve",
+   "hipotesis": "nueve"
+  },
+  {
+   "referencia": "cero",
+   "hipotesis": "lhero"
+  },
+  {
+   "referencia": "sí",
+   "hipotesis": "sí"
+  },
+  {
+   "referencia": "seis",
+   "hipotesis": "seis"
+  },
+  {
+   "referencia": "no",
+   "hipotesis": "no"
+  },
+  {
+   "referencia": "nueve",
+   "hipotesis": "nueve"
+  },
+  {
+   "referencia": "seis",
+   "hipotesis": "seis"
+  },
+  {
+   "referencia": "sí",
+   "hipotesis": "sí"
+  },
+  {
+   "referencia": "uno",
+   "hipotesis": "uno"
+  },
+  {
+   "referencia": "tres",
+   "hipotesis": "teres"
+  },
+  {
+   "referencia": "ocho",
+   "hipotesis": "o choocho"
+  },
+  {
+   "referencia": "sí",
+   "hipotesis": "sí"
+  },
+  {
+   "referencia": "no",
+   "hipotesis": "no"
+  },
+  {
+   "referencia": "nueve",
+   "hipotesis": "nueve"
+  },
+  {
+   "referencia": "uno",
+   "hipotesis": "uno"
+  },
+  {
+   "referencia": "no",
+   "hipotesis": "no"
+  },
+  {
+   "referencia": "seis",
+   "hipotesis": "seis"
+  },
+  {
+   "referencia": "dos",
+   "hipotesis": "dos"
+  },
+  {
+   "referencia": "seis",
+   "hipotesis": "seis"
+  },
+  {
+   "referencia": "cinco",
+   "hipotesis": "cinco"
+  },
+  {
+   "referencia": "dos",
+   "hipotesis": "dos"
+  },
+  {
+   "referencia": "cero",
+   "hipotesis": "cero"
+  },
+  {
+   "referencia": "uno",
+   "hipotesis": "uno"
+  },
+  {
+   "referencia": "uno",
+   "hipotesis": "uno"
+  },
+  {
+   "referencia": "nueve",
+   "hipotesis": "nueve"
+  },
+  {
+   "referencia": "uno",
+   "hipotesis": "uno"
+  },
+  {
+   "referencia": "cinco",
+   "hipotesis": "cinco"
+  },
+  {
+   "referencia": "no",
+   "hipotesis": "no"
+  },
+  {
+   "referencia": "no",
+   "hipotesis": "no"
+  },
+  {
+   "referencia": "no",
+   "hipotesis": "no"
+  },
+  {
+   "referencia": "tres",
+   "hipotesis": "tres"
+  },
+  {
+   "referencia": "seis",
+   "hipotesis": "seis"
+  },
+  {
+   "referencia": "cero",
+   "hipotesis": "sero"
+  },
+  {
+   "referencia": "tres",
+   "hipotesis": "tres"
+  },
+  {
+   "referencia": "sí",
+   "hipotesis": "sí"
+  },
+  {
+   "referencia": "cero",
+   "hipotesis": "cero"
+  },
+  {
+   "referencia": "no",
+   "hipotesis": "no"
+  },
+  {
+   "referencia": "dos",
+   "hipotesis": "dos"
+  },
+  {
+   "referencia": "uno",
+   "hipotesis": "u no"
+  },
+  {
+   "referencia": "uno",
+   "hipotesis": "uno"
+  },
+  {
+   "referencia": "nueve",
+   "hipotesis": "nueve"
+  },
+  {
+   "referencia": "cinco",
+   "hipotesis": "cinco"
+  },
+  {
+   "referencia": "ocho",
+   "hipotesis": "po chu"
+  },
+  {
+   "referencia": "cuatro",
+   "hipotesis": "cuatro"
+  },
+  {
+   "referencia": "tres",
+   "hipotesis": "tres"
+  },
+  {
+   "referencia": "nueve",
+   "hipotesis": "nuev"
+  },
+  {
+   "referencia": "dos",
+   "hipotesis": "dos"
+  },
+  {
+   "referencia": "seis",
+   "hipotesis": "seis"
+  },
+  {
+   "referencia": "dos",
+   "hipotesis": "dos"
+  },
+  {
+   "referencia": "cinco",
+   "hipotesis": "cinco"
+  },
+  {
+   "referencia": "ocho",
+   "hipotesis": "ocho"
+  },
+  {
+   "referencia": "nueve",
+   "hipotesis": "nueve"
+  },
+  {
+   "referencia": "nueve",
+   "hipotesis": "nueve"
+  },
+  {
+   "referencia": "cinco",
+   "hipotesis": "cinco"
+  },
+  {
+   "referencia": "nueve",
+   "hipotesis": "nueve"
+  },
+  {
+   "referencia": "cero",
+   "hipotesis": "cero"
+  },
+  {
+   "referencia": "siete",
+   "hipotesis": "siete"
+  },
+  {
+   "referencia": "tres",
+   "hipotesis": "greb"
+  },
+  {
+   "referencia": "nueve",
+   "hipotesis": "nueve"
+  },
+  {
+   "referencia": "cinco",
+   "hipotesis": "cinco"
+  },
+  {
+   "referencia": "dos",
+   "hipotesis": "dos"
+  },
+  {
+   "referencia": "ocho",
+   "hipotesis": "o cho"
+  },
+  {
+   "referencia": "cuatro",
+   "hipotesis": "cuatro"
+  },
+  {
+   "referencia": "seis",
+   "hipotesis": "seis"
+  },
+  {
+   "referencia": "cinco",
+   "hipotesis": "cinco"
+  },
+  {
+   "referencia": "nueve",
+   "hipotesis": "nueve"
+  },
+  {
+   "referencia": "tres",
+   "hipotesis": "tres"
+  },
+  {
+   "referencia": "cero",
+   "hipotesis": "cero"
+  },
+  {
+   "referencia": "tres",
+   "hipotesis": "tres"
+  },
+  {
+   "referencia": "uno",
+   "hipotesis": "uno"
+  },
+  {
+   "referencia": "no",
+   "hipotesis": "no"
+  },
+  {
+   "referencia": "sí",
+   "hipotesis": "sí"
+  },
+  {
+   "referencia": "seis",
+   "hipotesis": "seis"
+  },
+  {
+   "referencia": "cuatro",
+   "hipotesis": "cuatro"
+  },
+  {
+   "referencia": "no",
+   "hipotesis": "no"
+  },
+  {
+   "referencia": "sí",
+   "hipotesis": "sí"
+  },
+  {
+   "referencia": "uno",
+   "hipotesis": "uno"
+  },
+  {
+   "referencia": "tres",
+   "hipotesis": "treis"
+  },
+  {
+   "referencia": "seis",
+   "hipotesis": "seis"
+  },
+  {
+   "referencia": "sí",
+   "hipotesis": "sí"
+  },
+  {
+   "referencia": "nueve",
+   "hipotesis": "nueve"
+  },
+  {
+   "referencia": "uno",
+   "hipotesis": "uno"
+  },
+  {
+   "referencia": "no",
+   "hipotesis": "no"
+  },
+  {
+   "referencia": "sí",
+   "hipotesis": "shy"
+  },
+  {
+   "referencia": "nueve",
+   "hipotesis": "nueve"
+  },
+  {
+   "referencia": "cero",
+   "hipotesis": "cero"
+  },
+  {
+   "referencia": "no",
+   "hipotesis": "no"
+  },
+  {
+   "referencia": "sí",
+   "hipotesis": "sí"
+  },
+  {
+   "referencia": "dos",
+   "hipotesis": "dos"
+  },
+  {
+   "referencia": "sí",
+   "hipotesis": "sí"
+  },
+  {
+   "referencia": "ocho",
+   "hipotesis": "ocho"
+  },
+  {
+   "referencia": "sí",
+   "hipotesis": "sí"
+  },
+  {
+   "referencia": "dos",
+   "hipotesis": "dos"
+  },
+  {
+   "referencia": "no",
+   "hipotesis": "no"
+  },
+  {
+   "referencia": "ocho",
+   "hipotesis": "ocho"
+  },
+  {
+   "referencia": "dos",
+   "hipotesis": "dos"
+  },
+  {
+   "referencia": "cinco",
+   "hipotesis": "cinco"
+  },
+  {
+   "referencia": "seis",
+   "hipotesis": "seis"
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{"train": {"grabaciones": 359382, "hablantes": 5105}, "dev": {"grabaciones": 15840, "hablantes": 3258}, "coincidencias_textuales": [{"particiones": ["train", "dev"], "textos_compartidos": 352}]}
+Preparando train: 10048/359382
+Preparando train: 20032/359382
+Preparando train: 30016/359382
+Preparando train: 40000/359382
+Preparando train: 50048/359382
+Preparando train: 60032/359382
+Preparando train: 70016/359382
+Preparando train: 80000/359382
+Preparando train: 90048/359382
+Preparando train: 100032/359382
+Preparando train: 110016/359382
+Preparando train: 120000/359382
+Preparando train: 130048/359382
+Preparando train: 140032/359382
+Preparando train: 150016/359382
+Preparando train: 160000/359382
+Preparando train: 170048/359382
+Preparando train: 180032/359382
+Preparando train: 190016/359382
+Preparando train: 200000/359382
+Preparando train: 210048/359382
+Preparando train: 220032/359382
+Preparando train: 230016/359382
+Preparando train: 240000/359382
+Preparando train: 250048/359382
+Preparando train: 260032/359382
+Preparando train: 270016/359382
+Preparando train: 280000/359382
+Preparando train: 290048/359382
+Preparando train: 300032/359382
+Preparando train: 310016/359382
+Preparando train: 320000/359382
+Preparando train: 330048/359382
+Preparando train: 340032/359382
+Preparando train: 350016/359382
+Preparando train: 359382/359382
+Preparando dev: 10048/15840
+Preparando dev: 15840/15840
+Época 1: 1000/11231 lotes | pérdida media 1.956 | 3.3 min
+Época 1: 2000/11231 lotes | pérdida media 1.559 | 5.7 min
+Época 1: 3000/11231 lotes | pérdida media 1.381 | 8.1 min
+Época 1: 4000/11231 lotes | pérdida media 1.275 | 10.6 min
+Época 1: 5000/11231 lotes | pérdida media 1.201 | 13.1 min
+Época 1: 6000/11231 lotes | pérdida media 1.146 | 15.5 min
+Época 1: 7000/11231 lotes | pérdida media 1.103 | 18.0 min
+Época 1: 8000/11231 lotes | pérdida media 1.068 | 20.4 min
+Época 1: 9000/11231 lotes | pérdida media 1.038 | 22.9 min
+Época 1: 10000/11231 lotes | pérdida media 1.013 | 25.4 min
+Época 1: 11000/11231 lotes | pérdida media 0.991 | 27.8 min
+{"epoch": 1, "train_loss": 0.9859437113056583, "dev_loss": 0.7283142012177092, "dev_wer": 0.6781145770769171, "dev_cer": 0.21606344024918073, "minutes": 29.7}
+Época 2: 1000/11231 lotes | pérdida media 0.752 | 2.4 min
+Época 2: 2000/11231 lotes | pérdida media 0.747 | 4.8 min

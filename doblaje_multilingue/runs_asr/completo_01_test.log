@@ -1,0 +1,9 @@
+{
+  "metricas": {
+    "wer": 0.5513921697218207,
+    "cer": 0.17406274358430268,
+    "loss": 0.6058697107239128
+  },
+  "resultados": "C:\\Users\\monte\\doblaje-multilingue-main\\runs_asr\\completo_01\\test.json"
+}
+salida: 0

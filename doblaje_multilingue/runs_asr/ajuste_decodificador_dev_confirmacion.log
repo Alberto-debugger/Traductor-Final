@@ -1,0 +1,24 @@
+{"decodificador": "greedy", "wer": 0.5150620801954, "cer": 0.15258432336474123}
+{"decodificador": "beam", "beam_width": 16, "wer": 0.5069204152249135, "cer": 0.1489655878738222}
+{"decodificador": "beam+lm", "beam_width": 16, "lm_smoothing": "kneser-ney", "lm_weight": 0.15, "word_bonus": 0.5, "wer": 0.43384897211479745, "cer": 0.14029427830124266}
+{"decodificador": "beam+lm", "beam_width": 16, "lm_smoothing": "kneser-ney", "lm_weight": 0.15, "word_bonus": 1.0, "wer": 0.43089761856299613, "cer": 0.13892871773863172}
+{"decodificador": "beam+lm", "beam_width": 16, "lm_smoothing": "kneser-ney", "lm_weight": 0.15, "word_bonus": 1.5, "wer": 0.4378180337879096, "cer": 0.1390140652737949}
+{"decodificador": "beam+lm", "beam_width": 16, "lm_smoothing": "kneser-ney", "lm_weight": 0.2, "word_bonus": 0.5, "wer": 0.42784449419906373, "cer": 0.14051618189266693}
+{"decodificador": "beam+lm", "beam_width": 16, "lm_smoothing": "kneser-ney", "lm_weight": 0.2, "word_bonus": 1.0, "wer": 0.42214532871972316, "cer": 0.13904820428786016}
+{"decodificador": "beam+lm", "beam_width": 16, "lm_smoothing": "kneser-ney", "lm_weight": 0.2, "word_bonus": 1.5, "wer": 0.42397720333808264, "cer": 0.1386385361190769}
+{"decodificador": "beam+lm", "beam_width": 16, "lm_smoothing": "kneser-ney", "lm_weight": 0.25, "word_bonus": 0.5, "wer": 0.43751272135151636, "cer": 0.14372524921480268}
+{"decodificador": "beam+lm", "beam_width": 16, "lm_smoothing": "kneser-ney", "lm_weight": 0.25, "word_bonus": 1.0, "wer": 0.4258090779564421, "cer": 0.14121603168100505}
+{"decodificador": "beam+lm", "beam_width": 16, "lm_smoothing": "kneser-ney", "lm_weight": 0.25, "word_bonus": 1.5, "wer": 0.4253002238957867, "cer": 0.1404991123856343}
+{
+  "mejor": {
+    "decodificador": "beam+lm",
+    "beam_width": 16,
+    "lm_smoothing": "kneser-ney",
+    "lm_weight": 0.2,
+    "word_bonus": 1.0,
+    "wer": 0.42214532871972316,
+    "cer": 0.13904820428786016
+  },
+  "resultados": "C:\\Users\\monte\\doblaje-multilingue-main\\runs_asr\\ajuste_decodificador_dev_confirmacion.json"
+}
+salida: 0

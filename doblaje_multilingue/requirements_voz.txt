@@ -1,0 +1,11 @@
+# Entorno aparte para la voz clonada (Chatterbox necesita torch 2.6 y numpy 1.26).
+# uv venv --python 3.11 C:\Users\monte\venvs\voz_clonada
+# uv pip install --python C:\Users\monte\venvs\voz_clonada\Scripts\python.exe -r requirements_voz.txt --extra-index-url https://download.pytorch.org/whl/cu124 --index-strategy unsafe-best-match
+torch==2.6.0+cu124
+torchaudio==2.6.0+cu124
+chatterbox-tts==0.1.7
+numpy==1.26.4
+librosa==0.11.0
+transformers==5.2.0
+resemble-perth==1.0.1
+setuptools<81

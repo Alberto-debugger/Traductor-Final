@@ -1,0 +1,11 @@
+venv/
+.venv/
+.venv_asr/
+__pycache__/
+*.py[cod]
+data_asr/
+grabaciones/
+voces/
+voz_generada/
+prueba_clonacion/
+.vscode/

@@ -1,0 +1,1479 @@
+{
+  "metrics": {
+    "wer": 0.5519287833827893,
+    "cer": 0.23403284671532848,
+    "loss": 0.9682964449040374,
+    "desglose": {
+      "acento": {
+        "desconocido": {
+          "grabaciones": 171,
+          "wer": 0.5519287833827893,
+          "cer": 0.23403284671532848
+        }
+      },
+      "ambiente": {
+        "desconocido": {
+          "grabaciones": 171,
+          "wer": 0.5519287833827893,
+          "cer": 0.23403284671532848
+        }
+      },
+      "microfono": {
+        "desconocido": {
+          "grabaciones": 171,
+          "wer": 0.5519287833827893,
+          "cer": 0.23403284671532848
+        }
+      },
+      "duracion": {
+        "media_3-8s": {
+          "grabaciones": 116,
+          "wer": 0.591304347826087,
+          "cer": 0.24232527759634226
+        },
+        "corta_<3s": {
+          "grabaciones": 52,
+          "wer": 0.48514851485148514,
+          "cer": 0.22617124394184168
+        },
+        "larga_>8s": {
+          "grabaciones": 3,
+          "wer": 0.16666666666666666,
+          "cer": 0.047619047619047616
+        }
+      }
+    }
+  },
+  "audit": {
+    "train": {
+      "grabaciones": 359382,
+      "hablantes": 5105
+    },
+    "dev": {
+      "grabaciones": 1132,
+      "hablantes": 300
+    },
+    "test": {
+      "grabaciones": 171,
+      "hablantes": 170
+    },
+    "coincidencias_textuales": [
+      {
+        "particiones": [
+          "train",
+          "dev"
+        ],
+        "textos_compartidos": 1
+      },
+      {
+        "particiones": [
+          "train",
+          "test"
+        ],
+        "textos_compartidos": 11
+      },
+      {
+        "particiones": [
+          "dev",
+          "test"
+        ],
+        "textos_compartidos": 2
+      }
+    ]
+  },
+  "checkpoint": {
+    "path": "C:\\Users\\monte\\doblaje-multilingue-main\\actualizacion\\modelo\\best.pt",
+    "sha256": "aedc4e2750a519b30abc71572ae9f0c6dd62e74fd2db979610197b25166157bd",
+    "epoch": 13,
+    "model_config": {
+      "n_mels": 40,
+      "conv_channels": 16,
+      "hidden_size": 128,
+      "recurrent_layers": 2,
+      "dropout": 0.1
+    }
+  },
+  "test_manifest": {
+    "path": "C:\\Users\\monte\\doblaje-multilingue-main\\data_asr\\manifiestos_palabras\\dev_cortas.csv",
+    "sha256": "79236b1f4ad7114dfe16cb751b0edaf10e6b2b545dc212af6e363e897743e9b5"
+  },
+  "decoder": {
+    "beam_width": 16,
+    "language_model": "runs_asr/lm_train_kn3.json",
+    "lm_weight": 0.6,
+    "word_bonus": 2.0,
+    "lm_smoothing": null,
+    "prefix_penalty": 15.0,
+    "phonetic": true
+  },
+  "predictions": [
+    {
+      "referencia": "diminutivo moni",
+      "hipotesis": "diminutivo mon",
+      "duracion": 3.3,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "manuel belgrano",
+      "hipotesis": "manuel belgrano",
+      "duracion": 3.42,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "masayuki omori",
+      "hipotesis": "masayuki omori",
+      "duracion": 3.88,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "segunda serie",
+      "hipotesis": "segunda serie",
+      "duracion": 2.75,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "sin bordón",
+      "hipotesis": "se gordon",
+      "duracion": 3.9,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "torneos nacionales",
+      "hipotesis": "torneos nacionales",
+      "duracion": 2.55,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "école bot",
+      "hipotesis": "eco bot",
+      "duracion": 2.89,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "mayo fr",
+      "hipotesis": "mayo es o",
+      "duracion": 5.25,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "louis st",
+      "hipotesis": "los stret",
+      "duracion": 3.37,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "nada",
+      "hipotesis": "nada",
+      "duracion": 2.27,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "parten",
+      "hipotesis": "parten",
+      "duracion": 3.85,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "no",
+      "hipotesis": "no",
+      "duracion": 2.41,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "tiraba lentamente",
+      "hipotesis": "tiraba lentamente",
+      "duracion": 5.61,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "eh joe",
+      "hipotesis": "es joe",
+      "duracion": 3.11,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "rika matsumoto",
+      "hipotesis": "erica masso",
+      "duracion": 3.59,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "gómez diana",
+      "hipotesis": "goles diana",
+      "duracion": 3.47,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cunningham i",
+      "hipotesis": "un ingram y",
+      "duracion": 3.04,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "luciano durón",
+      "hipotesis": "los amadora",
+      "duracion": 3.9,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "pesca deportiva",
+      "hipotesis": "pesca deportiva",
+      "duracion": 3.78,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "ellos parten",
+      "hipotesis": "eso parten",
+      "duracion": 2.85,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "capítulos pequeños",
+      "hipotesis": "capítulos pequeños",
+      "duracion": 4.05,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "capítulo diez",
+      "hipotesis": "capítulo días",
+      "duracion": 2.46,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "orlando mora",
+      "hipotesis": "orlando mora",
+      "duracion": 3.57,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "esper dream",
+      "hipotesis": "a face",
+      "duracion": 1.81,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "manabu minami",
+      "hipotesis": "manami a mi",
+      "duracion": 6.42,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "rodrigo hernandez",
+      "hipotesis": "rodrigo hermanda",
+      "duracion": 2.94,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "the professional",
+      "hipotesis": "de profesional",
+      "duracion": 3.73,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "airplane pt",
+      "hipotesis": "el plan pt",
+      "duracion": 3.93,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "grete mostny",
+      "hipotesis": "grete mose",
+      "duracion": 4.62,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "plant breed",
+      "hipotesis": "langre",
+      "duracion": 3.33,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "raquel chan",
+      "hipotesis": "rake chan",
+      "duracion": 2.99,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "craig pittman",
+      "hipotesis": "cripta",
+      "duracion": 2.77,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "triste error",
+      "hipotesis": "ristr",
+      "duracion": 3.57,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "el cerco",
+      "hipotesis": "el cerco",
+      "duracion": 3.45,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "la folie",
+      "hipotesis": "la folie",
+      "duracion": 5.13,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "la iglesia",
+      "hipotesis": "la iglesia",
+      "duracion": 3.71,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "arte militar",
+      "hipotesis": "arte militar",
+      "duracion": 2.65,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "baila tango",
+      "hipotesis": "bala",
+      "duracion": 5.01,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "conceptualmente simple",
+      "hipotesis": "conceptualmente simple",
+      "duracion": 4.14,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "inflorescencia axilar",
+      "hipotesis": "inflorescencia asilad",
+      "duracion": 3.4,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "kiki denis",
+      "hipotesis": "citiban",
+      "duracion": 2.49,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "son concurrentes",
+      "hipotesis": "son concurrentes",
+      "duracion": 4.72,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "kosuke uchida",
+      "hipotesis": "costa uchida",
+      "duracion": 3.11,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "las velas",
+      "hipotesis": "las velas",
+      "duracion": 2.73,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "ryota nakamura",
+      "hipotesis": "río tama capura",
+      "duracion": 4.19,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "valencia cano",
+      "hipotesis": "valencia cano",
+      "duracion": 4.12,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "víctor herrera",
+      "hipotesis": "victor regra",
+      "duracion": 2.4,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "ganador antofagasta",
+      "hipotesis": "ganador antofagasta",
+      "duracion": 4.77,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "come algas",
+      "hipotesis": "come algas",
+      "duracion": 3.25,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "es raro",
+      "hipotesis": "estado",
+      "duracion": 2.49,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "conozcan",
+      "hipotesis": "aconca",
+      "duracion": 3.85,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "nabonido huyó",
+      "hipotesis": "no gondo huyó",
+      "duracion": 4.55,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "tú partiste",
+      "hipotesis": "tu partís",
+      "duracion": 3.49,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "hiroto mogi",
+      "hipotesis": "groto molly",
+      "duracion": 2.73,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "yo también",
+      "hipotesis": "yo también",
+      "duracion": 1.67,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "son carnívoros",
+      "hipotesis": "son carnívoros",
+      "duracion": 2.44,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "kai miki",
+      "hipotesis": "kim",
+      "duracion": 2.97,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "droz ed",
+      "hipotesis": "droz",
+      "duracion": 3.13,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "venezuela cat",
+      "hipotesis": "venezuela ca",
+      "duracion": 4.05,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "cubiertas originales",
+      "hipotesis": "cubiertas originales",
+      "duracion": 2.89,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "shinya uehara",
+      "hipotesis": "sin ya ara",
+      "duracion": 2.92,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "ecuador tall",
+      "hipotesis": "ecuador tal",
+      "duracion": 4.69,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "sarah essen",
+      "hipotesis": "sara es",
+      "duracion": 3.49,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "otros comics",
+      "hipotesis": "otros comens",
+      "duracion": 3.04,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "s novel",
+      "hipotesis": "es no",
+      "duracion": 3.71,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "madame st",
+      "hipotesis": "strunz",
+      "duracion": 1.77,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "ryuji sugimoto",
+      "hipotesis": "huyendo",
+      "duracion": 3.06,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "jorge velázquez",
+      "hipotesis": "horge velas",
+      "duracion": 3.16,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "con chambao",
+      "hipotesis": "con camba",
+      "duracion": 4.33,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "nuevo testamento",
+      "hipotesis": "nuevo testamento",
+      "duracion": 8.87,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "hispania citerior",
+      "hipotesis": "hispana fiterior",
+      "duracion": 4.62,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "gobernador interino",
+      "hipotesis": "gobernador interino",
+      "duracion": 9.78,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "no no",
+      "hipotesis": "no no",
+      "duracion": 3.3,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "capítulo quince",
+      "hipotesis": "capítulo quince",
+      "duracion": 3.76,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "es fantástico",
+      "hipotesis": "es fantástico",
+      "duracion": 2.85,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "gabriel posada",
+      "hipotesis": "gabriel posada",
+      "duracion": 4.33,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "tercera edición",
+      "hipotesis": "tercera edición",
+      "duracion": 4.36,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "el gato",
+      "hipotesis": "el dado",
+      "duracion": 8.27,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "agapito vallmitjana",
+      "hipotesis": "mayap panhan",
+      "duracion": 5.29,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "dai sato",
+      "hipotesis": "disto",
+      "duracion": 3.45,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "santiago orígenes",
+      "hipotesis": "santiago origins",
+      "duracion": 4.55,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "sorbus subg",
+      "hipotesis": "sordos su",
+      "duracion": 3.97,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "mizuki hayashi",
+      "hipotesis": "mi supies",
+      "duracion": 5.92,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "órdenes fósiles",
+      "hipotesis": "tardes fáciles",
+      "duracion": 2.94,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "sí",
+      "hipotesis": "se",
+      "duracion": 1.89,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "hubieron partido",
+      "hipotesis": "hubieron partido",
+      "duracion": 3.06,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "toru yoshida",
+      "hipotesis": "toru yoshida",
+      "duracion": 4.43,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "hi mom",
+      "hipotesis": "ramon",
+      "duracion": 4.17,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "capítulo uno",
+      "hipotesis": "capítulo un",
+      "duracion": 2.58,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "por contra",
+      "hipotesis": "por contra",
+      "duracion": 2.65,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "magnolia subg",
+      "hipotesis": "magnolia su",
+      "duracion": 4.09,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "semillas negras",
+      "hipotesis": "semillas negras",
+      "duracion": 3.83,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "morirían rápidamente",
+      "hipotesis": "moriría rápidamente",
+      "duracion": 5.49,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "fue no",
+      "hipotesis": "fue no",
+      "duracion": 2.17,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "a gould",
+      "hipotesis": "a bowl",
+      "duracion": 3.18,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "especie invasora",
+      "hipotesis": "especie invasora",
+      "duracion": 3.49,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "estigma capitado",
+      "hipotesis": "es titánica do",
+      "duracion": 3.33,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "ediciones omega",
+      "hipotesis": "edición mega",
+      "duracion": 4.12,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "roberto camacho",
+      "hipotesis": "roberto camacho",
+      "duracion": 2.22,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "shinya aikawa",
+      "hipotesis": "sin la hay kaga",
+      "duracion": 3.06,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "e schulz",
+      "hipotesis": "sus",
+      "duracion": 3.06,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "capítulo dieciséis",
+      "hipotesis": "capítulo dieciséis",
+      "duracion": 2.97,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "hubieran partido",
+      "hipotesis": "hubieran petiso",
+      "duracion": 2.87,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "editorial pirámide",
+      "hipotesis": "editorial pirámide",
+      "duracion": 3.55,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "no vivimos",
+      "hipotesis": "no dimos",
+      "duracion": 3.09,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "ruíz goya",
+      "hipotesis": "roscos",
+      "duracion": 3.93,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "sin fragancia",
+      "hipotesis": "se fragancia",
+      "duracion": 3.18,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "viola lyttelton",
+      "hipotesis": "viola niceto",
+      "duracion": 3.64,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "walt jr",
+      "hipotesis": "walt jr",
+      "duracion": 3.28,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "byakuya desaparece",
+      "hipotesis": "viaja desaparece",
+      "duracion": 4.38,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "tallo rígido",
+      "hipotesis": "dado rico",
+      "duracion": 5.63,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "y humilde",
+      "hipotesis": "humilde",
+      "duracion": 2.99,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "son beneficios",
+      "hipotesis": "son beneficios",
+      "duracion": 3.57,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "grietas ausentes",
+      "hipotesis": "grietas ausentes",
+      "duracion": 3.21,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "es católico",
+      "hipotesis": "es católico",
+      "duracion": 2.41,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "doll elements",
+      "hipotesis": "don el mes",
+      "duracion": 3.66,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "hotels international",
+      "hipotesis": "forense nacional",
+      "duracion": 2.77,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "jódete alcaudón",
+      "hipotesis": "jules al caudal",
+      "duracion": 3.69,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "inmunidad celular",
+      "hipotesis": "inmunidad celular",
+      "duracion": 5.13,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "seychelles madagascar",
+      "hipotesis": "si shell madagascar",
+      "duracion": 4.19,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "parís francia",
+      "hipotesis": "parís francia",
+      "duracion": 2.34,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "nomenclator botanicus",
+      "hipotesis": "no mente lator botanis",
+      "duracion": 3.13,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "selena live",
+      "hipotesis": "el en el al",
+      "duracion": 4.26,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "escritora alemana",
+      "hipotesis": "escritora lenta",
+      "duracion": 3.25,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "eulalio garcía",
+      "hipotesis": "el huyó garcía",
+      "duracion": 2.87,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "kosuke matsuda",
+      "hipotesis": "consue masud",
+      "duracion": 3.25,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "semitono diatónico",
+      "hipotesis": "semitono diatónico",
+      "duracion": 3.71,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "trovador huasteco",
+      "hipotesis": "trovador watc",
+      "duracion": 3.3,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "banco industrial",
+      "hipotesis": "banco industrial",
+      "duracion": 2.7,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "lo sabremos",
+      "hipotesis": "los sabremos",
+      "duracion": 2.29,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "primera ley",
+      "hipotesis": "primera me",
+      "duracion": 5.2,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "hiroki bandai",
+      "hipotesis": "pero kemal",
+      "duracion": 2.61,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "pintor español",
+      "hipotesis": "pintor español",
+      "duracion": 4.65,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "puedo luchar",
+      "hipotesis": "puedo luchar",
+      "duracion": 6.97,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "todos abstractos",
+      "hipotesis": "todos astra",
+      "duracion": 3.93,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "lo cumpliría",
+      "hipotesis": "la comería",
+      "duracion": 4.19,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "oficial oficial",
+      "hipotesis": "posición oficial",
+      "duracion": 4.69,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "principios amargos",
+      "hipotesis": "principios amargos",
+      "duracion": 2.87,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "soy capitán",
+      "hipotesis": "soy capitán",
+      "duracion": 3.45,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "es nutricionista",
+      "hipotesis": "es nutricionista",
+      "duracion": 2.98,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "guardia chalaca",
+      "hipotesis": "warricka",
+      "duracion": 3.01,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "válgame dios",
+      "hipotesis": "valga medias",
+      "duracion": 2.65,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "no podía",
+      "hipotesis": "no podía",
+      "duracion": 2.85,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "me presento",
+      "hipotesis": "me presento",
+      "duracion": 3.25,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "regimiento panzer",
+      "hipotesis": "regimiento ense",
+      "duracion": 3.97,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "william white",
+      "hipotesis": "williams",
+      "duracion": 2.55,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "además fun",
+      "hipotesis": "además fun",
+      "duracion": 3.27,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "segunda enmienda",
+      "hipotesis": "se hunde enmienda",
+      "duracion": 3.73,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "migrador parcial",
+      "hipotesis": "migrador parcial",
+      "duracion": 3.47,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "condition roy",
+      "hipotesis": "pondicherry",
+      "duracion": 2.41,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "etapa contemporánea",
+      "hipotesis": "etapa contemporánea",
+      "duracion": 4.17,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "flores blanquecinas",
+      "hipotesis": "flores blanquecinas",
+      "duracion": 3.78,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "steven gerrard",
+      "hipotesis": "esteban legarda",
+      "duracion": 4.24,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "dios mío",
+      "hipotesis": "dios mío",
+      "duracion": 2.27,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "ciudad real",
+      "hipotesis": "ciudad real",
+      "duracion": 2.41,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "darwin gonzález",
+      "hipotesis": "atemorizadon sales",
+      "duracion": 3.49,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "poco riego",
+      "hipotesis": "poco riego",
+      "duracion": 3.21,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "complicaciones comentadas",
+      "hipotesis": "complicaciones comentadas",
+      "duracion": 3.73,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "los vikingos",
+      "hipotesis": "lo vikingos",
+      "duracion": 2.03,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "u illia",
+      "hipotesis": "liam",
+      "duracion": 3.45,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "humbert fam",
+      "hipotesis": "humberto",
+      "duracion": 3.09,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "yasushi matsumoto",
+      "hipotesis": "yasushi mazmo",
+      "duracion": 4.81,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "hikaru ozawa",
+      "hipotesis": "hikaru ozawa",
+      "duracion": 2.8,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "keisuke makino",
+      "hipotesis": "teseo",
+      "duracion": 3.64,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "antes no",
+      "hipotesis": "antes no",
+      "duracion": 3.16,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "marks inc",
+      "hipotesis": "marx y ence",
+      "duracion": 2.49,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "syst ark",
+      "hipotesis": "sistar",
+      "duracion": 3.49,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "qué va",
+      "hipotesis": "ted",
+      "duracion": 4.02,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "ryo kobayashi",
+      "hipotesis": "río kobayashi",
+      "duracion": 3.35,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "merino urrutia",
+      "hipotesis": "leno rubia",
+      "duracion": 6.9,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    },
+    {
+      "referencia": "shinji otsuka",
+      "hipotesis": "sigue oscar",
+      "duracion": 2.82,
+      "acento": "desconocido",
+      "ambiente": "desconocido",
+      "microfono": "desconocido"
+    }
+  ]
+}

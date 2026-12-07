@@ -1,0 +1,176 @@
+{"train": {"grabaciones": 359382, "hablantes": 5105}, "dev": {"grabaciones": 15840, "hablantes": 3258}, "coincidencias_textuales": [{"particiones": ["train", "dev"], "textos_compartidos": 352}]}
+Reanudando después de la época 1 desde best.pt (solo pesos; optimizador nuevo)
+Se omite la verificación previa: ya se hizo al iniciar esta corrida con los mismos datos
+Época 2: 1000/11231 lotes | pérdida media 0.748 | 3.3 min
+Época 2: 2000/11231 lotes | pérdida media 0.745 | 5.7 min
+Época 2: 3000/11231 lotes | pérdida media 0.741 | 8.0 min
+Época 2: 4000/11231 lotes | pérdida media 0.737 | 10.3 min
+Época 2: 5000/11231 lotes | pérdida media 0.733 | 12.7 min
+Época 2: 6000/11231 lotes | pérdida media 0.730 | 15.0 min
+Época 2: 7000/11231 lotes | pérdida media 0.726 | 17.3 min
+Época 2: 8000/11231 lotes | pérdida media 0.723 | 19.7 min
+Época 2: 9000/11231 lotes | pérdida media 0.719 | 22.0 min
+Época 2: 10000/11231 lotes | pérdida media 0.716 | 24.4 min
+Época 2: 11000/11231 lotes | pérdida media 0.713 | 26.7 min
+{"epoch": 2, "train_loss": 0.712100232749619, "dev_loss": 0.6470697661842962, "dev_wer": 0.626346593740815, "dev_cer": 0.19007507039184438, "minutes": 28.6}
+Época 3: 1000/11231 lotes | pérdida media 0.667 | 2.3 min
+Época 3: 2000/11231 lotes | pérdida media 0.669 | 4.7 min
+Época 3: 3000/11231 lotes | pérdida media 0.667 | 7.0 min
+Época 3: 4000/11231 lotes | pérdida media 0.665 | 9.4 min
+Época 3: 5000/11231 lotes | pérdida media 0.664 | 11.8 min
+Época 3: 6000/11231 lotes | pérdida media 0.662 | 14.1 min
+Época 3: 7000/11231 lotes | pérdida media 0.660 | 16.5 min
+Época 3: 8000/11231 lotes | pérdida media 0.659 | 18.9 min
+Época 3: 9000/11231 lotes | pérdida media 0.658 | 21.2 min
+Época 3: 10000/11231 lotes | pérdida media 0.656 | 23.6 min
+Época 3: 11000/11231 lotes | pérdida media 0.654 | 26.0 min
+{"epoch": 3, "train_loss": 0.6541029355701523, "dev_loss": 0.6171949180087658, "dev_wer": 0.6025711474320473, "dev_cer": 0.18166970736646912, "minutes": 27.5}
+Época 4: 1000/11231 lotes | pérdida media 0.632 | 2.3 min
+Época 4: 2000/11231 lotes | pérdida media 0.630 | 4.6 min
+Época 4: 3000/11231 lotes | pérdida media 0.628 | 7.0 min
+Época 4: 4000/11231 lotes | pérdida media 0.627 | 9.3 min
+Época 4: 5000/11231 lotes | pérdida media 0.626 | 11.7 min
+Época 4: 6000/11231 lotes | pérdida media 0.626 | 14.1 min
+Época 4: 7000/11231 lotes | pérdida media 0.625 | 16.4 min
+Época 4: 8000/11231 lotes | pérdida media 0.624 | 18.8 min
+Época 4: 9000/11231 lotes | pérdida media 0.623 | 21.1 min
+Época 4: 10000/11231 lotes | pérdida media 0.623 | 23.5 min
+Época 4: 11000/11231 lotes | pérdida media 0.622 | 25.9 min
+{"epoch": 4, "train_loss": 0.6219786490858324, "dev_loss": 0.6184785267921409, "dev_wer": 0.5928462806537769, "dev_cer": 0.1807895422714241, "minutes": 27.4}
+Época 5: 1000/11231 lotes | pérdida media 0.602 | 2.4 min
+Época 5: 2000/11231 lotes | pérdida media 0.606 | 4.7 min
+Época 5: 3000/11231 lotes | pérdida media 0.606 | 7.1 min
+Época 5: 4000/11231 lotes | pérdida media 0.606 | 9.5 min
+Época 5: 5000/11231 lotes | pérdida media 0.605 | 11.8 min
+Época 5: 6000/11231 lotes | pérdida media 0.605 | 14.2 min
+Época 5: 7000/11231 lotes | pérdida media 0.604 | 16.6 min
+Época 5: 8000/11231 lotes | pérdida media 0.604 | 19.0 min
+Época 5: 9000/11231 lotes | pérdida media 0.604 | 21.3 min
+Época 5: 10000/11231 lotes | pérdida media 0.603 | 23.7 min
+Época 5: 11000/11231 lotes | pérdida media 0.602 | 26.1 min
+{"epoch": 5, "train_loss": 0.6022149260978276, "dev_loss": 0.5744762974556046, "dev_wer": 0.5656332664562381, "dev_cer": 0.16853238879370383, "minutes": 27.6}
+Época 6: 1000/11231 lotes | pérdida media 0.590 | 2.4 min
+Época 6: 2000/11231 lotes | pérdida media 0.590 | 4.7 min
+Época 6: 3000/11231 lotes | pérdida media 0.590 | 7.1 min
+Época 6: 4000/11231 lotes | pérdida media 0.589 | 9.5 min
+Época 6: 5000/11231 lotes | pérdida media 0.588 | 11.8 min
+Época 6: 6000/11231 lotes | pérdida media 0.587 | 14.2 min
+Época 6: 7000/11231 lotes | pérdida media 0.588 | 16.6 min
+Época 6: 8000/11231 lotes | pérdida media 0.588 | 19.0 min
+Época 6: 9000/11231 lotes | pérdida media 0.588 | 21.4 min
+Época 6: 10000/11231 lotes | pérdida media 0.588 | 23.7 min
+Época 6: 11000/11231 lotes | pérdida media 0.588 | 26.1 min
+{"epoch": 6, "train_loss": 0.5873483294073142, "dev_loss": 0.5634548678542628, "dev_wer": 0.5586431191136442, "dev_cer": 0.16582673565565892, "minutes": 27.7}
+Época 7: 1000/11231 lotes | pérdida media 0.575 | 2.4 min
+Época 7: 2000/11231 lotes | pérdida media 0.579 | 4.8 min
+Época 7: 3000/11231 lotes | pérdida media 0.580 | 7.1 min
+Época 7: 4000/11231 lotes | pérdida media 0.579 | 9.5 min
+Época 7: 5000/11231 lotes | pérdida media 0.579 | 11.9 min
+Época 7: 6000/11231 lotes | pérdida media 0.578 | 14.3 min
+Época 7: 7000/11231 lotes | pérdida media 0.578 | 16.7 min
+Época 7: 8000/11231 lotes | pérdida media 0.578 | 19.0 min
+Época 7: 9000/11231 lotes | pérdida media 0.577 | 21.4 min
+Época 7: 10000/11231 lotes | pérdida media 0.577 | 23.8 min
+Época 7: 11000/11231 lotes | pérdida media 0.576 | 26.2 min
+{"epoch": 7, "train_loss": 0.5762770083633231, "dev_loss": 0.5574712380616352, "dev_wer": 0.5428098603248438, "dev_cer": 0.16109478010826886, "minutes": 27.7}
+Época 8: 1000/11231 lotes | pérdida media 0.563 | 2.3 min
+Época 8: 2000/11231 lotes | pérdida media 0.567 | 4.7 min
+Época 8: 3000/11231 lotes | pérdida media 0.567 | 7.0 min
+Época 8: 4000/11231 lotes | pérdida media 0.567 | 9.4 min
+Época 8: 5000/11231 lotes | pérdida media 0.567 | 11.8 min
+Época 8: 6000/11231 lotes | pérdida media 0.568 | 14.2 min
+Época 8: 7000/11231 lotes | pérdida media 0.567 | 16.5 min
+Época 8: 8000/11231 lotes | pérdida media 0.568 | 18.9 min
+Época 8: 9000/11231 lotes | pérdida media 0.567 | 21.3 min
+Época 8: 10000/11231 lotes | pérdida media 0.568 | 23.7 min
+Época 8: 11000/11231 lotes | pérdida media 0.568 | 26.0 min
+{"epoch": 8, "train_loss": 0.5674573341751324, "dev_loss": 0.5489921442788057, "dev_wer": 0.5442794525449504, "dev_cer": 0.16105632629343677, "minutes": 27.6}
+Época 9: 1000/11231 lotes | pérdida media 0.556 | 2.3 min
+Época 9: 2000/11231 lotes | pérdida media 0.558 | 4.7 min
+Época 9: 3000/11231 lotes | pérdida media 0.558 | 7.0 min
+Época 9: 4000/11231 lotes | pérdida media 0.559 | 9.4 min
+Época 9: 5000/11231 lotes | pérdida media 0.559 | 11.8 min
+Época 9: 6000/11231 lotes | pérdida media 0.559 | 14.1 min
+Época 9: 7000/11231 lotes | pérdida media 0.559 | 16.5 min
+Época 9: 8000/11231 lotes | pérdida media 0.559 | 18.9 min
+Época 9: 9000/11231 lotes | pérdida media 0.559 | 21.2 min
+Época 9: 10000/11231 lotes | pérdida media 0.559 | 23.6 min
+Época 9: 11000/11231 lotes | pérdida media 0.559 | 26.0 min
+{"epoch": 9, "train_loss": 0.5590670311544035, "dev_loss": 0.5406083375516564, "dev_wer": 0.5358580501706005, "dev_cer": 0.15892000324721103, "minutes": 27.5}
+Época 10: 1000/11231 lotes | pérdida media 0.551 | 2.4 min
+Época 10: 2000/11231 lotes | pérdida media 0.552 | 4.7 min
+Época 10: 3000/11231 lotes | pérdida media 0.552 | 7.1 min
+Época 10: 4000/11231 lotes | pérdida media 0.553 | 9.4 min
+Época 10: 5000/11231 lotes | pérdida media 0.553 | 11.8 min
+Época 10: 6000/11231 lotes | pérdida media 0.553 | 14.1 min
+Época 10: 7000/11231 lotes | pérdida media 0.554 | 16.5 min
+Época 10: 8000/11231 lotes | pérdida media 0.554 | 18.9 min
+Época 10: 9000/11231 lotes | pérdida media 0.554 | 21.2 min
+Época 10: 10000/11231 lotes | pérdida media 0.554 | 23.6 min
+Época 10: 11000/11231 lotes | pérdida media 0.554 | 26.0 min
+{"epoch": 10, "train_loss": 0.5544484413765894, "dev_loss": 0.5353093036497483, "dev_wer": 0.5297943848798129, "dev_cer": 0.15691292774528193, "minutes": 27.5}
+Época 11: 1000/11231 lotes | pérdida media 0.548 | 2.4 min
+Época 11: 2000/11231 lotes | pérdida media 0.548 | 4.7 min
+Época 11: 3000/11231 lotes | pérdida media 0.547 | 7.1 min
+Época 11: 4000/11231 lotes | pérdida media 0.546 | 9.5 min
+Época 11: 5000/11231 lotes | pérdida media 0.547 | 11.8 min
+Época 11: 6000/11231 lotes | pérdida media 0.547 | 14.2 min
+Época 11: 7000/11231 lotes | pérdida media 0.548 | 16.5 min
+Época 11: 8000/11231 lotes | pérdida media 0.549 | 18.9 min
+Época 11: 9000/11231 lotes | pérdida media 0.549 | 21.3 min
+Época 11: 10000/11231 lotes | pérdida media 0.549 | 23.7 min
+Época 11: 11000/11231 lotes | pérdida media 0.549 | 26.0 min
+{"epoch": 11, "train_loss": 0.5486759868477834, "dev_loss": 0.5307657141878147, "dev_wer": 0.5271363398208375, "dev_cer": 0.15466231141608308, "minutes": 27.5}
+Época 12: 1000/11231 lotes | pérdida media 0.542 | 2.3 min
+Época 12: 2000/11231 lotes | pérdida media 0.541 | 4.7 min
+Época 12: 3000/11231 lotes | pérdida media 0.541 | 7.0 min
+Época 12: 4000/11231 lotes | pérdida media 0.542 | 9.3 min
+Época 12: 5000/11231 lotes | pérdida media 0.543 | 11.6 min
+Época 12: 6000/11231 lotes | pérdida media 0.542 | 14.0 min
+Época 12: 7000/11231 lotes | pérdida media 0.543 | 16.3 min
+Época 12: 8000/11231 lotes | pérdida media 0.543 | 18.6 min
+Época 12: 9000/11231 lotes | pérdida media 0.543 | 20.9 min
+Época 12: 10000/11231 lotes | pérdida media 0.544 | 23.3 min
+Época 12: 11000/11231 lotes | pérdida media 0.543 | 25.6 min
+{"epoch": 12, "train_loss": 0.5434801783104933, "dev_loss": 0.5426861091093583, "dev_wer": 0.5334939235556464, "dev_cer": 0.1595886723606797, "minutes": 27.1}
+Época 13: 1000/11231 lotes | pérdida media 0.531 | 2.3 min
+Época 13: 2000/11231 lotes | pérdida media 0.533 | 4.7 min
+Época 13: 3000/11231 lotes | pérdida media 0.536 | 7.0 min
+Época 13: 4000/11231 lotes | pérdida media 0.537 | 9.3 min
+Época 13: 5000/11231 lotes | pérdida media 0.537 | 11.7 min
+Época 13: 6000/11231 lotes | pérdida media 0.538 | 14.0 min
+Época 13: 7000/11231 lotes | pérdida media 0.539 | 16.3 min
+Época 13: 8000/11231 lotes | pérdida media 0.539 | 18.7 min
+Época 13: 9000/11231 lotes | pérdida media 0.539 | 21.1 min
+Época 13: 10000/11231 lotes | pérdida media 0.539 | 23.4 min
+Época 13: 11000/11231 lotes | pérdida media 0.540 | 25.7 min
+{"epoch": 13, "train_loss": 0.53977615071761, "dev_loss": 0.5278924646401646, "dev_wer": 0.5150153987706542, "dev_cer": 0.15279302875063555, "minutes": 27.2}
+Época 14: 1000/11231 lotes | pérdida media 0.531 | 2.3 min
+Época 14: 2000/11231 lotes | pérdida media 0.533 | 4.7 min
+Época 14: 3000/11231 lotes | pérdida media 0.532 | 7.0 min
+Época 14: 4000/11231 lotes | pérdida media 0.533 | 9.3 min
+Época 14: 5000/11231 lotes | pérdida media 0.534 | 11.7 min
+Época 14: 6000/11231 lotes | pérdida media 0.534 | 14.0 min
+Época 14: 7000/11231 lotes | pérdida media 0.535 | 16.3 min
+Época 14: 8000/11231 lotes | pérdida media 0.535 | 18.7 min
+Época 14: 9000/11231 lotes | pérdida media 0.535 | 21.0 min
+Época 14: 10000/11231 lotes | pérdida media 0.536 | 23.4 min
+Época 14: 11000/11231 lotes | pérdida media 0.536 | 25.7 min
+{"epoch": 14, "train_loss": 0.5361037486116621, "dev_loss": 0.5244420206305956, "dev_wer": 0.5157438053493156, "dev_cer": 0.15194384033976083, "minutes": 27.2}
+Época 15: 1000/11231 lotes | pérdida media 0.529 | 2.3 min
+Época 15: 2000/11231 lotes | pérdida media 0.531 | 4.7 min
+Época 15: 3000/11231 lotes | pérdida media 0.532 | 7.0 min
+Época 15: 4000/11231 lotes | pérdida media 0.533 | 9.4 min
+Época 15: 5000/11231 lotes | pérdida media 0.534 | 11.8 min
+Época 15: 6000/11231 lotes | pérdida media 0.534 | 14.1 min
+Época 15: 7000/11231 lotes | pérdida media 0.534 | 16.5 min
+Época 15: 8000/11231 lotes | pérdida media 0.534 | 18.8 min
+Época 15: 9000/11231 lotes | pérdida media 0.534 | 21.2 min
+Época 15: 10000/11231 lotes | pérdida media 0.534 | 23.5 min
+Época 15: 11000/11231 lotes | pérdida media 0.535 | 25.9 min
+{"epoch": 15, "train_loss": 0.5346559269008141, "dev_loss": 0.5294566333895981, "dev_wer": 0.5254047768136685, "dev_cer": 0.1557731994001205, "minutes": 27.4}
+{
+  "checkpoint": "C:\\Users\\monte\\doblaje-multilingue-main\\runs_asr\\completo_01\\best.pt",
+  "mejor_dev_wer": 0.5150153987706542,
+  "nota": "Resultado de validación; falta evaluación final en test y micrófono"
+}

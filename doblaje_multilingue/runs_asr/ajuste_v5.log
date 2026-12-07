@@ -1,0 +1,57 @@
+{"decodificador": "greedy", "wer": 0.5335296041871116, "cer": 0.15615991297253196}
+{"decodificador": "beam", "beam_width": 16, "wer": 0.5188092901537456, "cer": 0.15186293173782975}
+{"decodificador": "beam+lm", "beam_width": 16, "lm_smoothing": "kneser-ney", "lm_weight": 0.4, "word_bonus": 2.0, "prefix_penalty": 4.0, "phonetic": false, "wer": 0.35557736342819757, "cer": 0.12406853413108512}
+{"decodificador": "beam+lm", "beam_width": 16, "lm_smoothing": "kneser-ney", "lm_weight": 0.4, "word_bonus": 2.0, "prefix_penalty": 4.0, "phonetic": true, "wer": 0.3519790644422637, "cer": 0.12325265161816698}
+{"decodificador": "beam+lm", "beam_width": 16, "lm_smoothing": "kneser-ney", "lm_weight": 0.4, "word_bonus": 2.0, "prefix_penalty": 6.0, "phonetic": false, "wer": 0.3457638207392869, "cer": 0.12270872994288823}
+{"decodificador": "beam+lm", "beam_width": 16, "lm_smoothing": "kneser-ney", "lm_weight": 0.4, "word_bonus": 2.0, "prefix_penalty": 6.0, "phonetic": true, "wer": 0.34249263984298334, "cer": 0.12216480826760946}
+{"decodificador": "beam+lm", "beam_width": 16, "lm_smoothing": "kneser-ney", "lm_weight": 0.4, "word_bonus": 2.0, "prefix_penalty": 8.0, "phonetic": false, "wer": 0.3388943408570494, "cer": 0.11971716072885505}
+{"decodificador": "beam+lm", "beam_width": 16, "lm_smoothing": "kneser-ney", "lm_weight": 0.4, "word_bonus": 2.0, "prefix_penalty": 8.0, "phonetic": true, "wer": 0.3356231599607458, "cer": 0.11922763122110416}
+{"decodificador": "beam+lm", "beam_width": 16, "lm_smoothing": "kneser-ney", "lm_weight": 0.4, "word_bonus": 2.0, "prefix_penalty": 10.0, "phonetic": false, "wer": 0.31959437356885834, "cer": 0.11792221920043514}
+{"decodificador": "beam+lm", "beam_width": 16, "lm_smoothing": "kneser-ney", "lm_weight": 0.4, "word_bonus": 2.0, "prefix_penalty": 10.0, "phonetic": true, "wer": 0.31828590121033695, "cer": 0.11781343486537939}
+{"decodificador": "beam+lm", "beam_width": 16, "lm_smoothing": "kneser-ney", "lm_weight": 0.4, "word_bonus": 2.0, "prefix_penalty": 100.0, "phonetic": false, "wer": 0.3179587831207066, "cer": 0.12423171063366875}
+{"decodificador": "beam+lm", "beam_width": 16, "lm_smoothing": "kneser-ney", "lm_weight": 0.4, "word_bonus": 2.0, "prefix_penalty": 100.0, "phonetic": true, "wer": 0.3169774288518155, "cer": 0.1243404949687245}
+{"decodificador": "beam+lm", "beam_width": 16, "lm_smoothing": "kneser-ney", "lm_weight": 0.4, "word_bonus": 3.0, "prefix_penalty": 4.0, "phonetic": false, "wer": 0.3689892051030422, "cer": 0.12281751427794398}
+{"decodificador": "beam+lm", "beam_width": 16, "lm_smoothing": "kneser-ney", "lm_weight": 0.4, "word_bonus": 3.0, "prefix_penalty": 4.0, "phonetic": true, "wer": 0.3653909061171083, "cer": 0.12216480826760946}
+{"decodificador": "beam+lm", "beam_width": 16, "lm_smoothing": "kneser-ney", "lm_weight": 0.4, "word_bonus": 3.0, "prefix_penalty": 6.0, "phonetic": false, "wer": 0.36375531566895647, "cer": 0.12047865107424531}
+{"decodificador": "beam+lm", "beam_width": 16, "lm_smoothing": "kneser-ney", "lm_weight": 0.4, "word_bonus": 3.0, "prefix_penalty": 6.0, "phonetic": true, "wer": 0.36113837095191365, "cer": 0.12020669023660593}
+{"decodificador": "beam+lm", "beam_width": 16, "lm_smoothing": "kneser-ney", "lm_weight": 0.4, "word_bonus": 3.0, "prefix_penalty": 8.0, "phonetic": false, "wer": 0.35884854432450114, "cer": 0.12047865107424531}
+{"decodificador": "beam+lm", "beam_width": 16, "lm_smoothing": "kneser-ney", "lm_weight": 0.4, "word_bonus": 3.0, "prefix_penalty": 8.0, "phonetic": true, "wer": 0.35590448151782794, "cer": 0.1200435137340223}
+{"decodificador": "beam+lm", "beam_width": 16, "lm_smoothing": "kneser-ney", "lm_weight": 0.4, "word_bonus": 3.0, "prefix_penalty": 10.0, "phonetic": false, "wer": 0.356885835786719, "cer": 0.12194723959749797}
+{"decodificador": "beam+lm", "beam_width": 16, "lm_smoothing": "kneser-ney", "lm_weight": 0.4, "word_bonus": 3.0, "prefix_penalty": 10.0, "phonetic": true, "wer": 0.35525024533856725, "cer": 0.12200163176502583}
+{"decodificador": "beam+lm", "beam_width": 16, "lm_smoothing": "kneser-ney", "lm_weight": 0.4, "word_bonus": 3.0, "prefix_penalty": 100.0, "phonetic": false, "wer": 0.3591756624141315, "cer": 0.12722327984770193}
+{"decodificador": "beam+lm", "beam_width": 16, "lm_smoothing": "kneser-ney", "lm_weight": 0.4, "word_bonus": 3.0, "prefix_penalty": 100.0, "phonetic": true, "wer": 0.3578671900556101, "cer": 0.12760402502039705}
+{"decodificador": "beam+lm", "beam_width": 16, "lm_smoothing": "kneser-ney", "lm_weight": 0.5, "word_bonus": 2.0, "prefix_penalty": 4.0, "phonetic": false, "wer": 0.35884854432450114, "cer": 0.12716888768017406}
+{"decodificador": "beam+lm", "beam_width": 16, "lm_smoothing": "kneser-ney", "lm_weight": 0.5, "word_bonus": 2.0, "prefix_penalty": 4.0, "phonetic": true, "wer": 0.3562315996074583, "cer": 0.12657057383736742}
+{"decodificador": "beam+lm", "beam_width": 16, "lm_smoothing": "kneser-ney", "lm_weight": 0.5, "word_bonus": 2.0, "prefix_penalty": 6.0, "phonetic": false, "wer": 0.34020281321557083, "cer": 0.12211041610008158}
+{"decodificador": "beam+lm", "beam_width": 16, "lm_smoothing": "kneser-ney", "lm_weight": 0.5, "word_bonus": 2.0, "prefix_penalty": 6.0, "phonetic": true, "wer": 0.33758586849852795, "cer": 0.12162088659233071}
+{"decodificador": "beam+lm", "beam_width": 16, "lm_smoothing": "kneser-ney", "lm_weight": 0.5, "word_bonus": 2.0, "prefix_penalty": 8.0, "phonetic": false, "wer": 0.3228655544651619, "cer": 0.12036986673918956}
+{"decodificador": "beam+lm", "beam_width": 16, "lm_smoothing": "kneser-ney", "lm_weight": 0.5, "word_bonus": 2.0, "prefix_penalty": 8.0, "phonetic": true, "wer": 0.3209028459273798, "cer": 0.1200435137340223}
+{"decodificador": "beam+lm", "beam_width": 16, "lm_smoothing": "kneser-ney", "lm_weight": 0.5, "word_bonus": 2.0, "prefix_penalty": 10.0, "phonetic": false, "wer": 0.31043506705920837, "cer": 0.12020669023660593}
+{"decodificador": "beam+lm", "beam_width": 16, "lm_smoothing": "kneser-ney", "lm_weight": 0.5, "word_bonus": 2.0, "prefix_penalty": 10.0, "phonetic": true, "wer": 0.30912659470068693, "cer": 0.1200435137340223}
+{"decodificador": "beam+lm", "beam_width": 16, "lm_smoothing": "kneser-ney", "lm_weight": 0.5, "word_bonus": 2.0, "prefix_penalty": 100.0, "phonetic": false, "wer": 0.3048740595354923, "cer": 0.1286374762034267}
+{"decodificador": "beam+lm", "beam_width": 16, "lm_smoothing": "kneser-ney", "lm_weight": 0.5, "word_bonus": 2.0, "prefix_penalty": 100.0, "phonetic": true, "wer": 0.3042198233562316, "cer": 0.1286918683709546}
+{"decodificador": "beam+lm", "beam_width": 16, "lm_smoothing": "kneser-ney", "lm_weight": 0.5, "word_bonus": 3.0, "prefix_penalty": 4.0, "phonetic": false, "wer": 0.3493621197252208, "cer": 0.12118574925210769}
+{"decodificador": "beam+lm", "beam_width": 16, "lm_smoothing": "kneser-ney", "lm_weight": 0.5, "word_bonus": 3.0, "prefix_penalty": 4.0, "phonetic": true, "wer": 0.3464180569185476, "cer": 0.12058743540930106}
+{"decodificador": "beam+lm", "beam_width": 16, "lm_smoothing": "kneser-ney", "lm_weight": 0.5, "word_bonus": 3.0, "prefix_penalty": 6.0, "phonetic": false, "wer": 0.3379129865881583, "cer": 0.11770465053032364}
+{"decodificador": "beam+lm", "beam_width": 16, "lm_smoothing": "kneser-ney", "lm_weight": 0.5, "word_bonus": 3.0, "prefix_penalty": 6.0, "phonetic": true, "wer": 0.3356231599607458, "cer": 0.11737829752515638}
+{"decodificador": "beam+lm", "beam_width": 16, "lm_smoothing": "kneser-ney", "lm_weight": 0.5, "word_bonus": 3.0, "prefix_penalty": 8.0, "phonetic": false, "wer": 0.3303892705266601, "cer": 0.117106336687517}
+{"decodificador": "beam+lm", "beam_width": 16, "lm_smoothing": "kneser-ney", "lm_weight": 0.5, "word_bonus": 3.0, "prefix_penalty": 8.0, "phonetic": true, "wer": 0.328426561988878, "cer": 0.11683437584987762}
+{"decodificador": "beam+lm", "beam_width": 16, "lm_smoothing": "kneser-ney", "lm_weight": 0.5, "word_bonus": 3.0, "prefix_penalty": 10.0, "phonetic": false, "wer": 0.3254824991822048, "cer": 0.1186837095458254}
+{"decodificador": "beam+lm", "beam_width": 16, "lm_smoothing": "kneser-ney", "lm_weight": 0.5, "word_bonus": 3.0, "prefix_penalty": 10.0, "phonetic": true, "wer": 0.32417402682368335, "cer": 0.11857492521076965}
+{"decodificador": "beam+lm", "beam_width": 16, "lm_smoothing": "kneser-ney", "lm_weight": 0.5, "word_bonus": 3.0, "prefix_penalty": 100.0, "phonetic": false, "wer": 0.32875368007850836, "cer": 0.1261354364971444}
+{"decodificador": "beam+lm", "beam_width": 16, "lm_smoothing": "kneser-ney", "lm_weight": 0.5, "word_bonus": 3.0, "prefix_penalty": 100.0, "phonetic": true, "wer": 0.3277723258096173, "cer": 0.12624422083220016}
+{
+  "mejor": {
+    "decodificador": "beam+lm",
+    "beam_width": 16,
+    "lm_smoothing": "kneser-ney",
+    "lm_weight": 0.5,
+    "word_bonus": 2.0,
+    "prefix_penalty": 100.0,
+    "phonetic": true,
+    "wer": 0.3042198233562316,
+    "cer": 0.1286918683709546
+  },
+  "resultados": "C:\\Users\\monte\\doblaje-multilingue-main\\runs_asr\\ajuste_v5_prefijos.json"
+}
+salida: 0

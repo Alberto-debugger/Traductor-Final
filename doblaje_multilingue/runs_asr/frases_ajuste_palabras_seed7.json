@@ -1,0 +1,55 @@
+{
+  "checkpoint": "C:\\Users\\monte\\doblaje-multilingue-main\\runs_asr\\ajuste_palabras_01\\best.pt",
+  "sha256": "3b5712165c8c15b65977aab09eb9f159a06e2f59b786162db45054f241d310e4",
+  "dev_manifest": "C:\\Users\\monte\\doblaje-multilingue-main\\data_asr\\manifiestos_completos\\dev.csv",
+  "language_model": "C:\\Users\\monte\\doblaje-multilingue-main\\runs_asr\\lm_train_kn3.json",
+  "clips": 1000,
+  "seed": 7,
+  "mejor": {
+    "decodificador": "beam+lm",
+    "beam_width": 16,
+    "lm_smoothing": "kneser-ney",
+    "lm_weight": 0.6,
+    "word_bonus": 2.0,
+    "prefix_penalty": 15.0,
+    "phonetic": true,
+    "wer": 0.28083224444667804,
+    "cer": 0.12715823684745073
+  },
+  "resultados": [
+    {
+      "decodificador": "greedy",
+      "wer": 0.5054779374811539,
+      "cer": 0.14977317353916988
+    },
+    {
+      "decodificador": "beam",
+      "beam_width": 16,
+      "wer": 0.4915066840888532,
+      "cer": 0.14520278962692126
+    },
+    {
+      "decodificador": "beam+lm",
+      "beam_width": 16,
+      "lm_smoothing": "kneser-ney",
+      "lm_weight": 0.6,
+      "word_bonus": 2.0,
+      "prefix_penalty": 15.0,
+      "phonetic": false,
+      "wer": 0.28133480751834355,
+      "cer": 0.126836617238811
+    },
+    {
+      "decodificador": "beam+lm",
+      "beam_width": 16,
+      "lm_smoothing": "kneser-ney",
+      "lm_weight": 0.6,
+      "word_bonus": 2.0,
+      "prefix_penalty": 15.0,
+      "phonetic": true,
+      "wer": 0.28083224444667804,
+      "cer": 0.12715823684745073
+    }
+  ],
+  "nota": "Seleccionado solo con dev; medir la configuración elegida en test una única vez"
+}

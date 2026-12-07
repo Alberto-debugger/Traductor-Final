@@ -1,0 +1,37 @@
+{
+  "feature_config": {
+    "sample_rate": 16000,
+    "window_ms": 25,
+    "hop_ms": 10,
+    "n_fft": 512,
+    "n_mels": 40
+  },
+  "model_config": {
+    "n_mels": 40,
+    "conv_channels": 16,
+    "hidden_size": 128,
+    "recurrent_layers": 2,
+    "dropout": 0.1
+  },
+  "seed": 42,
+  "epochs": 10,
+  "batch_size": 8,
+  "learning_rate": 0.001,
+  "device": "cuda",
+  "torch_version": "2.11.0+cu128",
+  "audit": {
+    "train": {
+      "grabaciones": 500,
+      "hablantes": 246
+    },
+    "dev": {
+      "grabaciones": 500,
+      "hablantes": 474
+    },
+    "coincidencias_textuales": []
+  },
+  "parameters": 549731,
+  "train_manifest": "C:\\Users\\monte\\doblaje-multilingue-main\\data_asr\\manifiestos_piloto\\train.csv",
+  "dev_manifest": "C:\\Users\\monte\\doblaje-multilingue-main\\data_asr\\manifiestos_piloto\\dev.csv",
+  "pretrained_weights": false
+}

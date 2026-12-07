@@ -1,0 +1,49 @@
+{
+  "metricas": {
+    "wer": 0.46146940282827253,
+    "cer": 0.1615251163073393,
+    "loss": 0.6058697107239128,
+    "desglose": {
+      "acento": {
+        "desconocido": {
+          "grabaciones": 15837,
+          "wer": 0.46146940282827253,
+          "cer": 0.1615251163073393
+        }
+      },
+      "ambiente": {
+        "desconocido": {
+          "grabaciones": 15837,
+          "wer": 0.46146940282827253,
+          "cer": 0.1615251163073393
+        }
+      },
+      "microfono": {
+        "desconocido": {
+          "grabaciones": 15837,
+          "wer": 0.46146940282827253,
+          "cer": 0.1615251163073393
+        }
+      },
+      "duracion": {
+        "media_3-8s": {
+          "grabaciones": 13545,
+          "wer": 0.4609577353201085,
+          "cer": 0.16244402499851934
+        },
+        "larga_>8s": {
+          "grabaciones": 2064,
+          "wer": 0.4601001001001001,
+          "cer": 0.15483587002283658
+        },
+        "corta_<3s": {
+          "grabaciones": 228,
+          "wer": 0.585995085995086,
+          "cer": 0.23825887743413515
+        }
+      }
+    }
+  },
+  "resultados": "C:\\Users\\monte\\doblaje-multilingue-main\\runs_asr\\test_beam_lm_kn.json"
+}
+salida: 0

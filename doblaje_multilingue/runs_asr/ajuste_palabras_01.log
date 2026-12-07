@@ -1,0 +1,28 @@
+{"train": {"grabaciones": 94912, "hablantes": 6532}, "dev": {"grabaciones": 3132, "hablantes": 1860}, "coincidencias_textuales": [{"particiones": ["train", "dev"], "textos_compartidos": 25}]}
+Inicializando pesos desde C:\Users\monte\doblaje-multilingue-main\actualizacion\modelo\best.pt; optimizador nuevo
+Preparando train: 10048/94912
+Preparando train: 20032/94912
+Preparando train: 30016/94912
+Preparando train: 40000/94912
+Preparando train: 50048/94912
+Preparando train: 60032/94912
+Preparando train: 70016/94912
+Preparando train: 80000/94912
+Preparando train: 90048/94912
+Preparando train: 94912/94912
+Preparando dev: 3132/3132
+Época 1: 1000/2966 lotes | pérdida media 0.510 | 2.5 min
+Época 1: 2000/2966 lotes | pérdida media 0.488 | 4.6 min
+{"epoch": 1, "train_loss": 0.4798136612228341, "dev_loss": 0.4255371712633476, "dev_wer": 0.4802865660159631, "dev_cer": 0.1444350944845222, "learning_rate": 0.0001, "minutes": 7.1}
+Época 2: 1000/2966 lotes | pérdida media 0.447 | 2.0 min
+Época 2: 2000/2966 lotes | pérdida media 0.447 | 4.0 min
+{"epoch": 2, "train_loss": 0.4482048348155041, "dev_loss": 0.4082996038907941, "dev_wer": 0.4748052697374748, "dev_cer": 0.14181256689079338, "learning_rate": 7.625e-05, "minutes": 6.3}
+Época 3: 1000/2966 lotes | pérdida media 0.446 | 2.1 min
+Época 3: 2000/2966 lotes | pérdida media 0.439 | 4.4 min
+{"epoch": 3, "train_loss": 0.4368960745205609, "dev_loss": 0.4025990109686118, "dev_wer": 0.4729781709779787, "dev_cer": 0.14092205129043064, "learning_rate": 2.8750000000000008e-05, "minutes": 6.6}
+{
+  "checkpoint": "C:\\Users\\monte\\doblaje-multilingue-main\\runs_asr\\ajuste_palabras_01\\best.pt",
+  "mejor_dev_wer": 0.4729781709779787,
+  "nota": "Resultado de validación; falta evaluación final en test y micrófono"
+}
+salida: 127

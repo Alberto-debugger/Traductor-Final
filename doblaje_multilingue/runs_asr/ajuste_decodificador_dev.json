@@ -1,0 +1,319 @@
+{
+  "checkpoint": "C:\\Users\\monte\\doblaje-multilingue-main\\actualizacion\\modelo\\best.pt",
+  "sha256": "aedc4e2750a519b30abc71572ae9f0c6dd62e74fd2db979610197b25166157bd",
+  "dev_manifest": "C:\\Users\\monte\\doblaje-multilingue-main\\data_asr\\manifiestos_completos\\dev.csv",
+  "language_model": "C:\\Users\\monte\\doblaje-multilingue-main\\runs_asr\\lm_train_bigrama.json",
+  "clips": 300,
+  "seed": 13,
+  "mejor": {
+    "decodificador": "beam+lm",
+    "beam_width": 16,
+    "lm_smoothing": "kneser-ney",
+    "lm_weight": 0.2,
+    "word_bonus": 1.0,
+    "wer": 0.42950605168465816,
+    "cer": 0.1417459885776448
+  },
+  "resultados": [
+    {
+      "decodificador": "greedy",
+      "wer": 0.5335296041871116,
+      "cer": 0.15615991297253196
+    },
+    {
+      "decodificador": "beam",
+      "beam_width": 16,
+      "wer": 0.5188092901537456,
+      "cer": 0.15186293173782975
+    },
+    {
+      "decodificador": "beam+lm",
+      "beam_width": 16,
+      "lm_smoothing": "add-k",
+      "lm_weight": 0.1,
+      "word_bonus": 0.0,
+      "wer": 0.4916584887144259,
+      "cer": 0.1503943432145771
+    },
+    {
+      "decodificador": "beam+lm",
+      "beam_width": 16,
+      "lm_smoothing": "add-k",
+      "lm_weight": 0.1,
+      "word_bonus": 1.0,
+      "wer": 0.48315341838403664,
+      "cer": 0.1468044601577373
+    },
+    {
+      "decodificador": "beam+lm",
+      "beam_width": 16,
+      "lm_smoothing": "add-k",
+      "lm_weight": 0.1,
+      "word_bonus": 2.0,
+      "wer": 0.5011449133137063,
+      "cer": 0.14772912700571117
+    },
+    {
+      "decodificador": "beam+lm",
+      "beam_width": 16,
+      "lm_smoothing": "add-k",
+      "lm_weight": 0.1,
+      "word_bonus": 3.0,
+      "wer": 0.571475302584233,
+      "cer": 0.15615991297253196
+    },
+    {
+      "decodificador": "beam+lm",
+      "beam_width": 16,
+      "lm_smoothing": "add-k",
+      "lm_weight": 0.2,
+      "word_bonus": 0.0,
+      "wer": 0.5155381092574419,
+      "cer": 0.15567038346478107
+    },
+    {
+      "decodificador": "beam+lm",
+      "beam_width": 16,
+      "lm_smoothing": "add-k",
+      "lm_weight": 0.2,
+      "word_bonus": 1.0,
+      "wer": 0.47235852142623486,
+      "cer": 0.14800108784335056
+    },
+    {
+      "decodificador": "beam+lm",
+      "beam_width": 16,
+      "lm_smoothing": "add-k",
+      "lm_weight": 0.2,
+      "word_bonus": 2.0,
+      "wer": 0.46483480536473665,
+      "cer": 0.14457438128909436
+    },
+    {
+      "decodificador": "beam+lm",
+      "beam_width": 16,
+      "lm_smoothing": "add-k",
+      "lm_weight": 0.2,
+      "word_bonus": 3.0,
+      "wer": 0.48053647366699376,
+      "cer": 0.1470220288278488
+    },
+    {
+      "decodificador": "beam+lm",
+      "beam_width": 16,
+      "lm_smoothing": "add-k",
+      "lm_weight": 0.3,
+      "word_bonus": 0.0,
+      "wer": 0.5515210991167812,
+      "cer": 0.1639923850965461
+    },
+    {
+      "decodificador": "beam+lm",
+      "beam_width": 16,
+      "lm_smoothing": "add-k",
+      "lm_weight": 0.3,
+      "word_bonus": 1.0,
+      "wer": 0.502780503761858,
+      "cer": 0.15523524612455805
+    },
+    {
+      "decodificador": "beam+lm",
+      "beam_width": 16,
+      "lm_smoothing": "add-k",
+      "lm_weight": 0.3,
+      "word_bonus": 2.0,
+      "wer": 0.47726529277069024,
+      "cer": 0.14957846070165895
+    },
+    {
+      "decodificador": "beam+lm",
+      "beam_width": 16,
+      "lm_smoothing": "add-k",
+      "lm_weight": 0.3,
+      "word_bonus": 3.0,
+      "wer": 0.46712463199214915,
+      "cer": 0.14810987217840632
+    },
+    {
+      "decodificador": "beam+lm",
+      "beam_width": 16,
+      "lm_smoothing": "add-k",
+      "lm_weight": 0.5,
+      "word_bonus": 0.0,
+      "wer": 0.6983971213608112,
+      "cer": 0.19798748980146857
+    },
+    {
+      "decodificador": "beam+lm",
+      "beam_width": 16,
+      "lm_smoothing": "add-k",
+      "lm_weight": 0.5,
+      "word_bonus": 1.0,
+      "wer": 0.6382073928688257,
+      "cer": 0.18591242861028012
+    },
+    {
+      "decodificador": "beam+lm",
+      "beam_width": 16,
+      "lm_smoothing": "add-k",
+      "lm_weight": 0.5,
+      "word_bonus": 2.0,
+      "wer": 0.5819430814524044,
+      "cer": 0.1742181125917868
+    },
+    {
+      "decodificador": "beam+lm",
+      "beam_width": 16,
+      "lm_smoothing": "add-k",
+      "lm_weight": 0.5,
+      "word_bonus": 3.0,
+      "wer": 0.5469414458619561,
+      "cer": 0.16779983682349742
+    },
+    {
+      "decodificador": "beam+lm",
+      "beam_width": 16,
+      "lm_smoothing": "kneser-ney",
+      "lm_weight": 0.1,
+      "word_bonus": 0.0,
+      "wer": 0.46418056918547596,
+      "cer": 0.14582540114223552
+    },
+    {
+      "decodificador": "beam+lm",
+      "beam_width": 16,
+      "lm_smoothing": "kneser-ney",
+      "lm_weight": 0.1,
+      "word_bonus": 1.0,
+      "wer": 0.45960091593065094,
+      "cer": 0.14267065542561871
+    },
+    {
+      "decodificador": "beam+lm",
+      "beam_width": 16,
+      "lm_smoothing": "kneser-ney",
+      "lm_weight": 0.1,
+      "word_bonus": 2.0,
+      "wer": 0.4962381419692509,
+      "cer": 0.14664128365515366
+    },
+    {
+      "decodificador": "beam+lm",
+      "beam_width": 16,
+      "lm_smoothing": "kneser-ney",
+      "lm_weight": 0.1,
+      "word_bonus": 3.0,
+      "wer": 0.5685312397775597,
+      "cer": 0.15441936361163994
+    },
+    {
+      "decodificador": "beam+lm",
+      "beam_width": 16,
+      "lm_smoothing": "kneser-ney",
+      "lm_weight": 0.2,
+      "word_bonus": 0.0,
+      "wer": 0.4553483807654563,
+      "cer": 0.1474027740005439
+    },
+    {
+      "decodificador": "beam+lm",
+      "beam_width": 16,
+      "lm_smoothing": "kneser-ney",
+      "lm_weight": 0.2,
+      "word_bonus": 1.0,
+      "wer": 0.42950605168465816,
+      "cer": 0.1417459885776448
+    },
+    {
+      "decodificador": "beam+lm",
+      "beam_width": 16,
+      "lm_smoothing": "kneser-ney",
+      "lm_weight": 0.2,
+      "word_bonus": 2.0,
+      "wer": 0.43572129538763493,
+      "cer": 0.14185477291270057
+    },
+    {
+      "decodificador": "beam+lm",
+      "beam_width": 16,
+      "lm_smoothing": "kneser-ney",
+      "lm_weight": 0.2,
+      "word_bonus": 3.0,
+      "wer": 0.46156362446843313,
+      "cer": 0.14462877345662226
+    },
+    {
+      "decodificador": "beam+lm",
+      "beam_width": 16,
+      "lm_smoothing": "kneser-ney",
+      "lm_weight": 0.3,
+      "word_bonus": 0.0,
+      "wer": 0.48086359175662413,
+      "cer": 0.15632308947511558
+    },
+    {
+      "decodificador": "beam+lm",
+      "beam_width": 16,
+      "lm_smoothing": "kneser-ney",
+      "lm_weight": 0.3,
+      "word_bonus": 1.0,
+      "wer": 0.4419365390906117,
+      "cer": 0.14713081316290455
+    },
+    {
+      "decodificador": "beam+lm",
+      "beam_width": 16,
+      "lm_smoothing": "kneser-ney",
+      "lm_weight": 0.3,
+      "word_bonus": 2.0,
+      "wer": 0.43179587831207067,
+      "cer": 0.14392167527875985
+    },
+    {
+      "decodificador": "beam+lm",
+      "beam_width": 16,
+      "lm_smoothing": "kneser-ney",
+      "lm_weight": 0.3,
+      "word_bonus": 3.0,
+      "wer": 0.4360484134772653,
+      "cer": 0.14506391079684525
+    },
+    {
+      "decodificador": "beam+lm",
+      "beam_width": 16,
+      "lm_smoothing": "kneser-ney",
+      "lm_weight": 0.5,
+      "word_bonus": 0.0,
+      "wer": 0.652273470722931,
+      "cer": 0.19755235246124558
+    },
+    {
+      "decodificador": "beam+lm",
+      "beam_width": 16,
+      "lm_smoothing": "kneser-ney",
+      "lm_weight": 0.5,
+      "word_bonus": 1.0,
+      "wer": 0.5924108603205758,
+      "cer": 0.18667391895567037
+    },
+    {
+      "decodificador": "beam+lm",
+      "beam_width": 16,
+      "lm_smoothing": "kneser-ney",
+      "lm_weight": 0.5,
+      "word_bonus": 2.0,
+      "wer": 0.5554465161923454,
+      "cer": 0.17851509382648897
+    },
+    {
+      "decodificador": "beam+lm",
+      "beam_width": 16,
+      "lm_smoothing": "kneser-ney",
+      "lm_weight": 0.5,
+      "word_bonus": 3.0,
+      "wer": 0.5462872096826955,
+      "cer": 0.17606744628773457
+    }
+  ],
+  "nota": "Seleccionado solo con dev; medir la configuración elegida en test una única vez"
+}
